@@ -167,6 +167,13 @@ pub const LANGUAGES: &[Language] = &[
         exts: cccc_sh::DEFAULT_EXTS,
         analyze: cccc_sh::analyze_source,
     },
+    #[cfg(feature = "raku")]
+    Language {
+        name: "raku",
+        aliases: &["p6"],
+        exts: cccc_raku::DEFAULT_EXTS,
+        analyze: cccc_raku::analyze_source,
+    },
 ];
 
 /// Resolve the active languages from an `include` (`--lang`) and an `exclude`
