@@ -1,11 +1,11 @@
 //! Raku adapter: parses source with [mutsu] (a Raku implementation in Rust)
 //! and lowers its RakuAST tree into the language-agnostic [`cccc_core::ir`].
 //!
-//! mutsu renders the source-faithful RakuAST tree that `Str.AST` builds,
-//! without executing anything (no `BEGIN` phaser runs, no `use`d module's
-//! mainline runs), as JSON keyed on Rakudo's own class names
-//! (`mutsu::dump_rakuast_json`). This crate walks that JSON, so it depends on
-//! the RakuAST schema rather than on mutsu's internal AST.
+//! mutsu's parser crate, `mutsu-syntax`, builds the source-faithful RakuAST
+//! tree that `Str.AST` builds, without executing anything (no `BEGIN` phaser
+//! runs, no `use`d module is loaded), and renders it as JSON keyed on Rakudo's
+//! own class names (`Parsed::to_json`). This crate walks that JSON, so it
+//! depends on the RakuAST schema rather than on mutsu's internal AST.
 //!
 //! This crate contains **no scoring logic** — it only recognizes the constructs
 //! the engine cares about and emits the matching IR nodes. All complexity rules
@@ -75,21 +75,13 @@ pub fn analyze_source(path: &Path, source: &str) -> FileReport {
 /// nodes plus any parse-error messages. When mutsu cannot parse a statement it
 /// skips it and the rest is still lowered.
 pub fn to_ir(_path: &Path, source: &str) -> (Vec<Node>, Vec<String>) {
-    // mutsu bounds parser recursion at 32 levels on a thread whose native
-    // stack floor is not armed. `guard::analyze` runs this near the top of a
-    // stack of at least `STACK_SIZE`, so arm the floor for it (less a margin
-    // for the frames already on it) and let mutsu use the real headroom.
-    mutsu::arm_stack_guard(guard::STACK_SIZE - (8 << 20));
-    let rendered = match mutsu::dump_rakuast_json(source) {
-        Ok(json) => json,
-        Err(err) => return (Vec::new(), vec![format!("mutsu: {}", err.message)]),
-    };
-    let mut de = serde_json::Deserializer::from_str(&rendered);
-    de.disable_recursion_limit();
-    let doc: Json = match serde::Deserialize::deserialize(&mut de) {
-        Ok(doc) => doc,
-        Err(err) => return (Vec::new(), vec![format!("mutsu: bad JSON: {err}")]),
-    };
+    // mutsu-syntax bounds parser recursion at a small fixed depth on a thread
+    // whose native stack floor is not armed. `guard::analyze` runs this near
+    // the top of a stack of at least `STACK_SIZE`, so arm the floor for it
+    // (less a margin for the frames already on it) and let the parser use the
+    // real headroom.
+    mutsu_syntax::arm_stack_guard(guard::STACK_SIZE - (8 << 20));
+    let doc = mutsu_syntax::parse(source, &mutsu_syntax::ParseOptions::default()).to_json();
     let errors = doc["errors"]
         .as_array()
         .map(|errs| errs.iter().map(error_message).collect())
