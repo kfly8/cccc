@@ -370,7 +370,6 @@ version = "1.10.2"
 dependencies = [
  "cccc-core",
  "mutsu-syntax",
- "serde_json",
 ]
 
 [[package]]

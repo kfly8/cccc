@@ -17,4 +17,3 @@ cccc-core = { workspace = true }
 # without the interpreter. Not on crates.io yet, so it comes from git, pinned.
 # `native` arms the parser's stack guard with `stacker`.
 mutsu-syntax = { git = "https://github.com/tokuhirom/mutsu", rev = "75935993ff29ccbe6e33d46482eeea465ecf6916", features = ["native"] }
-serde_json = "1"
