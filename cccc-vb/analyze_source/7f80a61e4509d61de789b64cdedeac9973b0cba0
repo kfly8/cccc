@@ -1,0 +1,6 @@
+
+    Raanged(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Foo()
+    Reanged(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Foo()
+    Removenged(If(a/, 2, 2)), S

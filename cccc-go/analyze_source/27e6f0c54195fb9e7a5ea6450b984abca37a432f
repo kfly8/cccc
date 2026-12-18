@@ -1,0 +1,24 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                    retu strucC struct{}
+          BB BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod             retu strucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+           BBucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+           BBBkBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBB       d()BBBBBB ty1e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 2)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBB                }
+            }
+        

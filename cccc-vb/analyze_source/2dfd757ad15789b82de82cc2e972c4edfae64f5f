@@ -1,0 +1,26 @@
+
+M * fact(n - 1)
+    EndFiu ctnon
+    Sub Walk(node As Node)
+       I f node Is Nothing Then Exit Sub
+        walk
+    End Sub
+End Mo  Overrides Sub Save()
+        MyBase.(node As Node)
+        If node Is Nothing Then Exit Sub
+        walk
+    End Sub
+End Mo  Overrides Sub Save()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Classdule
+Class DerivedSave()
+        Me.Fluss DerivedSave()
+      d Sub
+End Classdule
+Class Derived : ISave()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Class

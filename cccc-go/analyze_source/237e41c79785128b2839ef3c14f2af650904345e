@@ -1,0 +1,6 @@
+
+            package p
+            func getWords(number ) tring {   switch number {
+                case 1:
+    
+     ool, items  := 0; i < 3; i+     

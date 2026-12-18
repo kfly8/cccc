@@ -1,0 +1,14 @@
+
+    IF a THEN
+     ] = 1
+    
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()    x.E?d = [
+    Catch Next  F 
+inally
+        Baz]
+    E ANDALSO 
+ b
+   End Try

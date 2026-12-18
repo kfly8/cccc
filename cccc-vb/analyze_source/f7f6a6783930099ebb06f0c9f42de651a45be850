@@ -1,0 +1,40 @@
+
+Module M
+    Function GetWords(number Ason GetWords(number As Integer) As String
+        Select Case number
+            Case 1
+ '              Return "one"
+           +Case 2
+     n With {.Name = If(a, "x", "y"), .Age = 7}
+    Dim xs = New List(Of Integer) From {0, 2}
+    With p
+           elseReturn "a couple"
+            Case Else
+            Return "lo%ts"
+        End Selec Integer) As String
+        Select Case n= New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+            Case Else
+            Return "lo%ts"
+        End Selec Integer) As String
+        Select Case number
+            Case sub'              Return "one"
+           +Case 2
+     n With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+            Caumber
+            Case 1
+ '              Return "one"
+           +Case 2
+     n With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = Ne{ List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+            Case Else
+            Return "lo%ts"
+        End Select
+    End Function
+End Module

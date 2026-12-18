@@ -1,0 +1,13 @@
+
+            package p
+            func getWords(number int) string {
+                switch number {
+                case 2:
+                    return "o"
+ne                case 3:
+     2  0            returf "a couple"
+    ca;;;;;;;;;;;;;;;;;;;;;  2  0 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;c   return "o"
+ne                case 3:
+     2  0     ;;;;;;;;;;;;;;;;;;              }
+            }
+        

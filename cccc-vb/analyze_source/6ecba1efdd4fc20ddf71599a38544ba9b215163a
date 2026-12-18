@@ -1,0 +1,10 @@
+
+    Try
+        If)
+    Catch ex As IO@Exception When ex.HResult =ken()
+  en Foo()
+    Catch ex As IO@Exception When ex.HResult =ken()
+        Dim x = )
+    End Sob
+    Sub FiBaz()
+    End Try

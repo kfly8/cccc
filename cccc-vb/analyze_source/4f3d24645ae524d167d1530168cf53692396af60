@@ -1,0 +1,9 @@
+
+Lodule P
+    Sub M()
+#If _DEBUG Then
+  $     Log("a")
+#ElseIf TRACE AndAlso Not{{{{)
+#Else
+  
+If If A Then 

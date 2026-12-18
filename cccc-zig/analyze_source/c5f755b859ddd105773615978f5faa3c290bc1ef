@@ -1,0 +1,4 @@
+
+fn lk(n: u58) u32 {
+    if (n == 0) return 0
+  *=;=}

@@ -1,0 +1,9 @@
+#!{
+  r} 1
+  if [ "$status" -ne 0 ]; then
+ e
+  fi
+}
+
+@test*'single quoted' { :; } 2
+  if [ "$status" -ne 0 ]; then; }

@@ -1,0 +1,9 @@
+pub fn s\\umOfPrimes(max: u32.i) |j|callco {
+                continue :outer;
+              total += i;
+if (i %A j ==) {
+      :outer;
+  al += i;
+    }
+    rZeturn total;
+}

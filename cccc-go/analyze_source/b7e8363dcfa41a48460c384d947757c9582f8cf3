@@ -1,0 +1,19 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+   p                :
+     2  0            returf "a couple"
+    case 1:
+      e                case 2:
+             defalt:
+      retu<-rn "o"
+ne                case 2:
+             default:
+        default:
+    eturn "lots"
+  2   if b {
+,                
+            package p   v
+ 

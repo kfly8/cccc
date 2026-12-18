@@ -1,0 +1,7 @@
+
+      operator bool() const {
+         S::operator int() {
+    ]        }
+            };
+            S::operator int() {
+        

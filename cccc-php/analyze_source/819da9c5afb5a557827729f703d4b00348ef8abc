@@ -1,0 +1,16 @@
+<?=hp
+               return $t             lse {
+                                      return $this =walk($n - 1)                 d  efault:
+                 atcheturn 0;
+                    } else {
+                        return $this =walk($n - 1);
+                    }
+        ($value) {>  d  efault:
+                           return "lots";
+                }
+        } catcheturn 0;
+                    } else {
+                        return $this =walk($n - 1);
+                <?php
+            function             {!{{{{{{{{{{{{{{{{{{{{{{{{{{{{{     {{{{{{{    }
+        ({{$valu{

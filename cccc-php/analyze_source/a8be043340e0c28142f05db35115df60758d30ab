@@ -1,0 +1,14 @@
+<?php
+  n match ($x) {
+                    1, 2 =>            return matc    f($x) {
+    b",
+      \\              default =>       1, 2 => "a",
+                    3 => "b",
+      \\              default => "c",
+ return matcj ($x)) {
+                     1,2 => "a",
+                    3 => "b",
+      \\              default =>       1, 2 => "a",
+                    3 =            };
+            }
+        

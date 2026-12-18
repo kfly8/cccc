@@ -1,0 +1,8 @@
+
+#If A T    Foo()
+#Else If B Then
+    Bar()
+#En
+#If)
+#En
+#If A T U

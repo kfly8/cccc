@@ -1,0 +1,8 @@
+
+            fn f() {
+      fn f() {
+       ||(/*ERROR*/)|   while treu {2}
+       }
+      ||(/*ERROR*/)||||||     while treu {3}
+       }
+          

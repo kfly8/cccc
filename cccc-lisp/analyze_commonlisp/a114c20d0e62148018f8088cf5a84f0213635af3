@@ -1,0 +1,8 @@
+
+            (defun f (x)
+ )
+              (when x (f    (unless x           (when x (f`oo))
+          (unless x (bar))             (when x (foo))
+              (unless x  (bar))             (when x (foo))
+  1            (unless x (bar)))
+        

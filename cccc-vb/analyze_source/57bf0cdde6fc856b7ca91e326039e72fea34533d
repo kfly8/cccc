@@ -1,0 +1,4 @@
+
+    If c Then
+        Return If(rn I, b)
+

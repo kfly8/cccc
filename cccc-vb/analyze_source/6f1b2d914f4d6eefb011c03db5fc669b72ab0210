@@ -1,0 +1,6 @@
+
+#If Then
+    Foo()
+#Else If B Then
+    Bar()
+#EndI f

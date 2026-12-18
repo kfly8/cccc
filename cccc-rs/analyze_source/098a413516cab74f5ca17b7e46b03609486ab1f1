@@ -1,0 +1,25 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                'out: for i in 1..=max {
+                    for j in 2..i {
+                        if i % j == 0 {
+                              if i % j == 0 {
+                            continue 'out;
+       fn f() {
+{
+                fn inner() { ||||||if true {} }
+             fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+                     if n
+                        }
+               continue 'out;
+                        } }
+                    total += i;
+       !   < 2 { ryyyet }
+               }
+            ; }
+         }
+   }           }
+ 
+               

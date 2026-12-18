@@ -1,0 +1,5 @@
+
+Interface I
+    EItem1i As IntegezHandler
+    Property Item1i As Integeren
+ )

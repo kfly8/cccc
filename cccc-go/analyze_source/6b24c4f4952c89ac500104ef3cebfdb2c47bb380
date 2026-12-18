@@ -1,0 +1,5 @@
+
+            package p
+            func f1b(n int) int {               re         rib(n-1)  fib(n-1) + fib(n-2)
+       }
+        

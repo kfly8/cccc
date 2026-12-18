@@ -1,0 +1,11 @@
+
+fn rver() void2{
+   sk{
+        if (isFatal(err)) {
+   useA();
+    } else if (b) {
+       useB();rn;
+   useB();rn;
+    }
+    ,};
+}

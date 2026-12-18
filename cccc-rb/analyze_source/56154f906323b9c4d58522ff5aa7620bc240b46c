@@ -1,0 +1,29 @@
+
+   777
+  case n
+  when  1 
+  "one"
+  when 2
+ endn
+  case n
+  when  2
+     "one"
+  when 2
+    "a couple"
+"one"
+  when 2
+  (n)
+  case n
+  whe~  2
+     "one"
+  when 1
+    "a couple"
+  else
+    ase n
+  when  2
+     "one"
+  when 2
+    "a cfible"
+  else
+   end
+  w

@@ -1,0 +1,5 @@
+
+#If A T    Foo()
+    Dim v = @x.id
+    #If A T    Foo()eq   Dim v = x.@idns:attr>
+    Return d?!key

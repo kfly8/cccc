@@ -1,0 +1,9 @@
+
+comptime  {
+ comptime A%={
+ i%=comptime  {
+ comptime A%={
+ i-%=}
+i-%=}
+}
+i-%=}

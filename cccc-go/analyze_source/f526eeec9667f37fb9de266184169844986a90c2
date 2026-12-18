@@ -1,0 +1,16 @@
+
+            package p
+            func f1b(n int) int {
+                f  i n<2 {
+        urn fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib       n n
+      z          }
+       eturn fib(n-1)  1fb-ni() + fib(n-2)
+           turn              f  i n fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib                f  i     f  i n<2 {
+            =     z          }
+                re         return fib(n-1)  fib 1(<  ((n-1^=+ 

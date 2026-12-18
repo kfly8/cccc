@@ -1,0 +1,6 @@
+
+fn recover() void{
+    risky() catch |err| {
+        if (isF!tal(err)) {
+   }    };
+}

@@ -1,0 +1,8 @@
+
+               fn outer() {
+           !     while t() { if true {} }
+            }
+            fn outer() {
+           !     while t() { if true {} }
+            }
+    t() 

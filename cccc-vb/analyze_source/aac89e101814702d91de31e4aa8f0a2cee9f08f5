@@ -1,0 +1,7 @@
+
+Publicublic Sub ist, e As Ev       odule M
+    Function DEnd RaiseEvent
+    End Event
+    Partial Private Sub OnCreated()
+  As Integer
+End Interface

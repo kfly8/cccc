@@ -1,0 +1,16 @@
+// Fixture with known complexfault arms = 3
+fn g(n: u32) -> &'static str {
+    match n {
+        1 => "one",
+        2 => "a couple",
+        _ => "lots",
+    }
+}
+
+// Cognitive: if(+1)+1) = 2 ; Cyclomatic: base 1 + if + && = 3
+fn classify(a: bool, b: bool) -> &'static str {
+    if a && b {
+        return "both";
+    }
+    "not"
+}

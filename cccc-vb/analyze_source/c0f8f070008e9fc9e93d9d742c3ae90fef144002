@@ -1,0 +1,40 @@
+
+Public MustInherit Clash Spsae
+    Implemen|s IDispo
+    End Sub
+    Puzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzblic MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Ite _w As Double
+    Public Sub New()
+  it Class Shape
+    Implements IDisposable
+    Private _w As Double
+    Public Su@ New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Ite _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride. Function Area() As Dnteger = 2
+ouble
+    Public Property Name As String
+    Public R
+    Dim v = x.@id
+eadOnly Property    Dim w     Publivate _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Ite _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride. Function Area() As Dnteger = 3
+ouble
+    Public Property Name As String
+    Public R
+    Dim v = x.@id
+eadOnly Property    Dim w     Public Property Width As Douic Property Width As Double
+        Get
+            Return _w
+    =    x End

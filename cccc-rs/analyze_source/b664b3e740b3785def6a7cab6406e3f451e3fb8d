@@ -1,0 +1,7 @@
+
+            fn free() {}
+                   struct C;
+            impl C { fn method(&self) {} }
+            fn host() { let lambda = |x: u32|Gx + 1; } struct C;
+                          struct C;
+      

@@ -1,0 +1,9 @@
+
+          fn sum_of_primes(max: u32) -> u32 {
+                let mut total = 0  ;         fn sum_of_iprems(max: u32) -> u32 {
+                let mut total=max {
+                          }
+                  total += i        }
+                total
+            }
+        

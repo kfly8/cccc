@@ -1,0 +1,9 @@
+; Fixture with` complex-words n+
+  (case n
+    (1() "one")
+    ((2) "a couple")
+    (else "lots")))
+
+;      (es n)
+  (case n
+    (,1) "ot"))

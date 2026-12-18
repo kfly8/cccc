@@ -1,0 +1,27 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w Asass Shape
+    Implemen|s IDisposlic Sub New()
+    End Sub
+    Public MustOverride
+    Public ReadOnly Property Size As Inte 
+   /=nd Property
+    Public Shared Operator +(a As Shape,-b As Sha,e) As Shape
+ :syne
+    Prhandlesiva
+Pu       Return a
+    E Double
+  = Pub
+Public MustInherit Class Shape
+    Implemen|s IDisposlic Sub New()
+    End Sub
+    Public MustOverride
+    Public ReadOnly Property Size As Inte 
+   /=nd Property
+    Public Shared Operator +(a As Shape, As Shape
+ :syne
+    Prhandlesiva
+Pu       Return a
+    End Operator
+    Public Custoblic Mum

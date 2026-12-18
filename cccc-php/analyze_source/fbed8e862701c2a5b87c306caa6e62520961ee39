@@ -1,0 +1,7 @@
+<?php
+            class S {
+          n $n;
+ weld::fib($n - 1) + self::fib(    ] static function fib($n) {
+                    if ($n < 5) {
+               rEturn self::fib($n - 2) + self::fib(b, $c, $d) {
+           

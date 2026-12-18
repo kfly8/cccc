@@ -1,0 +1,7 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+         f             ,lse {
+                P~ 0 ren rtus~walk(n - 1)     

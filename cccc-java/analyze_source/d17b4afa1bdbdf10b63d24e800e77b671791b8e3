@@ -1,0 +1,6 @@
+
+  !         c~(boole, bmolean d) {
+                    if (a && b && c ||d) {
+            if (a && b && c || d) {(b && b && c || d) {
+                    }
+ }      

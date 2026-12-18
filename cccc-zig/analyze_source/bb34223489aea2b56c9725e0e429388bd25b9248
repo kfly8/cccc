@@ -1,0 +1,10 @@
+
+const Service = struct {
+    fn run(ok: bool)d {
+   ork();
+    }
+};
+
+test "servicet" {
+    if (enabled()) work();
+}

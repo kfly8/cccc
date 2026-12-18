@@ -1,0 +1,13 @@
+
+InterString
+End Interface
+Structurnew
+    Public Event Changed ements I.Changed
+    Default Public Property Item(Optional i As Integer = 0) As String Implements I.Item
+        Get
+           ms As New List(Of Integer) From {If(y, 1, 2)}
+End Structure
+Enum E
+    A = 1
+    B
+End Enum

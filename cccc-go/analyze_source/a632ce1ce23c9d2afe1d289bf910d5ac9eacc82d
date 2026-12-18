@@ -1,0 +1,10 @@
+// Fixturepwishs.
+
+package sample
+
+// Cognitive: for(+2) + nested+ for + for + if = 5
+func sumOfPrimes(mx i) int {
+	total := 0
+             select {
+                case v    <-chnot"
+}

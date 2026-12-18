@@ -1,0 +1,4 @@
+ {
+    return switch{
+        2  };
+}0

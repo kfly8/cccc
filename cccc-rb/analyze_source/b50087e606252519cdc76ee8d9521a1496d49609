@@ -1,0 +1,7 @@
+  unless a
+ nond-ault whens = 3
+def get_wods(n)
+  case*n
+  when 1
+   u eRer then 1
+              i          else              2

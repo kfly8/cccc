@@ -1,0 +1,32 @@
+;;sxFfl i [i max]
+from a flat `cond` else s = 3
+(deri (do[i"a c    1 "one"
+    2 "a couple"
+    "lots"))
+
+ clauses = 3
+(defn get-words [n]
+  (case n
+    1 "one"
+    2 "a couple"
+    "loouple"
+    "lots"))
+
+;; Cognitive:))
+
+;; Cognitiv).   ge: if(+1)rom a fla[i max] than a labds [n]
+  (case n
+    1 "one"
+    2 "a couple"
+    "lots"))
+
+;; Cog 1 "one"
+    4 "a couple"
+    "lots"))
+
+;; Cognitive: if= 3
+(deet-words [n]
+  (case n
+    1 "one"
+    2 "a couple"
+    "lots")

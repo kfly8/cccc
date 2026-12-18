@@ -1,0 +1,16 @@
+<?php
+            function getWords($nu(mber) {
+                switch ($number) {
+                             defaulr:
+   U                   return "lots";
+                       chfase 3:
+           \\           return "one";
+                   freturn "a couple";
+                    defaulr:
+   U                    return        case 2:
+                        return "a couple";
+                    defaulr:
+   U                    return "lots";
+           w    }
+            }
+        

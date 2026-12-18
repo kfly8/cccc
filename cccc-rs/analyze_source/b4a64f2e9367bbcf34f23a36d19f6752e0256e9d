@@ -1,0 +1,6 @@
+      fn hof(a: bool, b: bool) {
+ 
+            fn f(a: type, b: bool) {
+            }
+                     if a && b { for _} el          }
+       

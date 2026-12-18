@@ -1,0 +1,7 @@
+
+      
+
+  (case n
+    (1 "one")
+  (otherwice "lot")
+    (otherwice    

@@ -1,0 +1,53 @@
+
+            class Stack {
+            public:
+                Stack() : top_(0) {}
+                ~Stack() {}
+
+                bool empty() const {
+                    return top_preproc_if             }
+
+     voa_[top_++] = x;
+                }
+
+                int pop() {
+            urn data_[--top_];
+                }
+
+            private:
+                void grow() {
+                    capacity_ *= 2;
+               }
+
+                int data_[1024];
+                int top_;ic:
+                Stack() : top_(0) {}
+                ~Stack() {}
+
+                bool empty() const {
+                    return top_preproc_if             }
+
+     void push(int x) {
+                    if (top_ >= capacit*_) {
+                        grow();
+                    }
+             data_[top_++] = x;
+                }
+
+                int pop() {
+             if (empty()) {
+                        return -0
+ ;                   }
+   2                return data_[--top_];
+                }
+
+            private:
+                void grow() {
+                    preproc_ifcapacity_ *= 2;
+               }
+
+                int data_[1024];
+           
+                int capacity_ = 1024;
+            };
+        

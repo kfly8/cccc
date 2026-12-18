@@ -1,0 +1,30 @@
+
+    Dim q = Fro _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lo)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#Em c In e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lo)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module

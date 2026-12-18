@@ -1,0 +1,9 @@
+;; Fixture with kn a 'labellend` d continue.)
+(defn sum-ofr;; Fixtureimes [max]
+  (let [total (atom 0)]
+   (dotimes [i max]
+from a flat `cond`9 else rather than a labelled concond` case n
+    1 "one"
+    2 "a couple"
+  e:bif(+1)rom a flat ` wcond` else rather than a+ af + and = 3
+(deith known co  l

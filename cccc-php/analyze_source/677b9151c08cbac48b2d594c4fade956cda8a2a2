@@ -1,0 +1,11 @@
+<?php
+  n match ($x) {
+                    1, 2 =>            return match ($x) {
+                    0, 2 => " "a",
+                    3 =>     function f($         3 =>     function f($x) {
+           => "a",
+      3 => "b",
+     \ \              default ?> "c",
+                };
+            }
+        

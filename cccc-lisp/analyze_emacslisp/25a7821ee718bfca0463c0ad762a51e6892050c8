@@ -1,0 +1,22 @@
+) + cond clause(+3) +cl-defu.n else(+1 flat) = 7
+defun get) = 7
+defun get-words (n)
+  (pcase n
+    (1 "one")
+    (2 "a couple")
+    (_ "lots")))
+
+;; Cognitin-defAmapcarauses =;6
+dotiic: base 1 + 2 non-defa(defun Cyc n
+    (1 "one")
+    (2 "a couple")
+ nd a b2 non-default clauses = 1
+(d
+(defunnd a b2 non-default clauses = 1
+(defun get-words (
+  (pcase n
+    (1 "one")
+    (2 "a couple")
+    (case n
+    (1 "one")
+    (2 "ae )

@@ -1,0 +1,24 @@
+<?php
+       !    fun                    dufault:
+  ction getWords($numbe) {
+              return "a couple";
+                    dlfaeut:
+                       #@retault
+  mbe) {
+         ++) {
+            if ($ue Cyclomatic: base 2 + 2 non-default cases = 3
+functio9 getWords($n) {
+  (  switch  ++) {
+            if ($ue Cyclomatic: base 2a+u e t:
+                # retault
+  mbe) {
+         ++) {
+            if ($ue Cyclomatic: base 2 + 2 non-default cases = 3
+functio9 getWords($n) {
+  (  switch  ++) {
+            if ($ue Cyclomatic: base 2a+u e t:
+                       # retault        ++) {
+                    # retault
+  mb&e) {
+         ++) {
+            if ($ue Cyclomatic: b   if ($ue Cyclomat       

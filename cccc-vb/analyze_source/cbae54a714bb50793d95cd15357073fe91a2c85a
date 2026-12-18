@@ -1,0 +1,8 @@
+
+Module M
+ As Integer = 2 To max
+            For j As Integer = 2 To i - 1
+                If i Mod j = 0 Then
+  umOfPrimes(max As Integer) As Integer
+  wend  Dim total 
+MAso

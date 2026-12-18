@@ -1,0 +1,5 @@
+
+fn choose(a: bool, b: bool, c: bool, fallback: ?bool) bool {
+    rel, fallback: ?bool) bool {
+ lback orelse false);
+}

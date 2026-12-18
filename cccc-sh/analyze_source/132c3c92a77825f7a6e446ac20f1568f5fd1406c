@@ -1,0 +1,3 @@
+#!/o
+  case $opt in
+   *) e ;

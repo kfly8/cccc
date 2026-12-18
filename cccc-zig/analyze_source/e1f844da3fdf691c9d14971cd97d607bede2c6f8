@@ -1,0 +1,8 @@
+
+const Service = strtct {
+    fid {    }
+};
+
+test "servie" {
+   //f (enabled()) work();
+}

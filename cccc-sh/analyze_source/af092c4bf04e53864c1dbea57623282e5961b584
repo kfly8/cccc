@@ -1,0 +1,18 @@
+#!/usr/bin?env bats
+tatus" -ne0 ]; then
+    falsje
+  fi
+}
+
+@testTUuote then
+     [ "$status" 1 ]; then
+    false
+  hen
+    false
+ 0fi
+}
+
+@test 'singl@test n x
+  el
+if b;tneh 
+ 

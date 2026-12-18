@@ -1,0 +1,4 @@
+
+comptime {
+  & if (e.nabled())rate();
+}

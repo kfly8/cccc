@@ -1,0 +1,31 @@
+
+    DimseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+               Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End If
+    En customers, o As Order In orders
+       From c In()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not
+#sEle
+       )
+ If x Then Log("c")
+#End If
+    En customers, o As Order In orders
+            Join p In products O
+        Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("en
+    d If
+    End Sub
+End Module

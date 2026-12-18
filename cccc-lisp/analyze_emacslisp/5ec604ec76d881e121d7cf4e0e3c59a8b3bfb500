@@ -1,0 +1,10 @@
+
+           defun kind (x)
+              (pcase x
+                (1 en"o") 
+     (defun kind (x)
+              (pcase x
+           (1 en"o") 
+          (2 "two")
+         (_ "many")))
+        

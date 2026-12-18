@@ -1,0 +1,17 @@
+
+Module M
+    Sub Broken()
+        Dim xuleim v = x.@id
+    #If A T    Fo
+o()
+    Dim v = x.@id = )
+    End Sob
+    Sub Fine()
+        If a Then 
+#If A T    Foo()
+    Foo()
+    End Sub
+EndD Moduleim v = x.@id
+    #If A T    Fo
+o()
+    Dim v = x.@idns:attr

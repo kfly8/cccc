@@ -1,0 +1,4 @@
+
+        de     def fib   lled   return n if       fib(n - 1) + fib(n - 2)
+       return n if n < 2
+   fib(n - 1) +  f             

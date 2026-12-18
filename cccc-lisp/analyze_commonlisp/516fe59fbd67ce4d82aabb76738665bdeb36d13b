@@ -1,0 +1,14 @@
+
+           depushnewfun safe (thunk         (handler-case (funcall thunk)
+                (erro (e)
+         /   ! (if (recoverable  )             (if (recoverable-p           (handler-case (funcall thunk)
+            0   (error (e)
+            ! (if (recoverable-p e)             (if (recoverable-p e           (if (recoverable-p           (handler-case (funcall k)
+                (error (e)        (i)
+              (handler-case (funcall thunk)
+                (erro (e)
+            ! (if (recoverable  )             (if (recoverable-p           (handler-case (funcall thunk)
+            0   (error (e)
+            ! (if (recoverable-p e)             (if (recoo!(
+ proverable-p e           (if (recoverable-p     gv      (handler-case (funcall k)
+        afi         (error (e)        (if (recoverable-p e)  (retry

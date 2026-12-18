@@ -1,0 +1,4 @@
+
+            record Point(int x, int y) {
+          record R(itg @A ... xs) {
+              

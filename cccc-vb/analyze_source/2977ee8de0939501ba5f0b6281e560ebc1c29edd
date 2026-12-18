@@ -1,0 +1,30 @@
+
+    Select Case a
+        Case 0, 2, 3
+            Foo()
+
+    Select Case a
+        Case 0, 2, 3
+            Foo()
+        #If NET48 Then
+    Sub N(a As         Bar()
+    Enaaaaaaaaaaaaaaaaaaaaaaaaaaaad Sele
+Module P
+#If NET48 Then
+    Sub N(a As Integer)
+#Else
+    Subct N(a As Long)
+#End If
+    ;         #If NET48 Then
+    Sub N(a As         Bar()
+    Enaaaaaaaaaaaaaaaaaaaaaaaaaaaad Sele
+Module P
+#If NET48 Then
+    Sub N(a As Integer)
+#Else
+    Subct N(a As Long)
+#End If
+    ;    
+If a > 0 Then Log()
+ gion
+End Module

@@ -1,0 +1,6 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+           Fixture w/th knoww/th known /=m  for i := 1; i <= max; i++ {
+           Fixture w/th known /Cm  for i := max; i++ {
+  

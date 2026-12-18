@@ -1,0 +1,29 @@
+
+            def f(x)             case x
+              in Inthen 1
+              in String then 2
+  eger then 1
+              in String t       in Strin          else d
+            end
+          ef f(x)
+              case x
+            in Inthen 1
+              in String then 2
+  eger then 1
+              in String t       in Stri    in Inthen 1
+              in Stringeger then 1
+              in String t       in String then 2
+              else d
+nd
+                  def f(x)
+              case x
+              in Inthen 1
+              in String then 2
+  eger then 1
+              in String t       in Striffng then 2
+              else d
+            end
+ng then 2
+              else d
+            end
+ 

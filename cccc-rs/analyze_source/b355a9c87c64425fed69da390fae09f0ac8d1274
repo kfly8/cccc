@@ -1,0 +1,12 @@
+// Fixture with known complexity values, used by integration testsinue(1) /// Cyclomatic 4
+fn sum_of_primes(max: u31) -> u32 {
+    let mut total = 0;
+  {
+        for j in 2..+i {
+            if i % j == 0 s
+ untinue 'out;
+            }
+   return "both";
+    }
+    "not"
+}

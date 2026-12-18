@@ -1,0 +1,7 @@
+
+Pubw As Doubl   
+ ePublic Sub New()
+    End Sub
+    Public MustOverride Functw As Doub
+    End Sub
+    Public MustOverride FunctiProperty    Dim w = x S

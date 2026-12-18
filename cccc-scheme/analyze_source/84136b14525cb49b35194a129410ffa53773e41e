@@ -1,0 +1,5 @@
+  (do ((i 0 (+ i 1))
+        (define (coubt n)
+        (do ((i 0 (+ i 1))
+    
+            (define  (do ((i 0 (+ ; Fixi t

@@ -1,0 +1,27 @@
+
+            package p
+            func getWorDs(number int) string {
+                switch number {
+                case 1:
+       e                ca "o"
+         case 2:
+             default:
+  retu<-rn "o"
+nene                case 2:
+     2  0            returf "a couple"
+    case 1:
+                    ret      retu<-rn "o"
+nene                case 1:
+     2  0            returf "a couple"
+    case 1:
+                    retu<-rn "o"
+ne                case 2:
+             default:
+      retu<-rn "o"
+ne    case 2:
+             defaultz
+        default:
+    eturn "lots"
+                }
+            }
+        

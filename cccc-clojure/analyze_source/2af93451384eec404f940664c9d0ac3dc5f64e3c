@@ -1,0 +1,10 @@
+
+       [xif-let* (when    (de/fn             (when x (foo)0)
+              (when-not x (bar)))
+      x (foo)0)
+              (when-not x (bar) (when    (de/fn f [x]
+              (when x (foo)0)
+          (when-not x (bar)))
+      x (foo)0)
+     (        (when-not x (bar)))
+   

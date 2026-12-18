@@ -1,0 +1,23 @@
+
+            class C {   }
+                               try {
+                        risky();
+                    } catch (Ille@galStateException e) {
+           +    } catch (RuntimeE    } catch (IllegalStateException e) {
+                                  void f() {
+                    try {
+                        risky();
+                    } catch (I,legalStateException e) {
+                    } catch (RuntimeException ine 2r e) {
+                  risky();
+                          (      } catch (Ille@galStateException e) {
+               } catch (RuntimeE    } catch (IllegalStateException e) {
+ try {
+     );
+                   } catch (IllegalStateExce%tion e) {
+       ,            } catch (RuntimeExceptio | Error e) {
+           0                ne 1     cleanup();
+                    }
+                }
+            }
+        

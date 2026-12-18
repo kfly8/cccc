@@ -1,0 +1,6 @@
+pub fn Primes(max: u32) u32 {
+    var tote;
+    outer: for (4..max) |k| {
+    i;}
+    return ttal;
+}

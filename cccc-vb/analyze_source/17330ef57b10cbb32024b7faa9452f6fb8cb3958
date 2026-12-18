@@ -1,0 +1,3 @@
+
+    Dim q = From c In customers, o As tomers, o As Order          Join customers, o As Order In o     Join p In productx)
+   If a Then Foo()

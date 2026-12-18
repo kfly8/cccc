@@ -1,0 +1,9 @@
+
+            clas        void f() {                    try (AutoCloseable r = open()) {
+                        i (xs == null) {
+             if (n < 2) {
+              }
+             return fib(n - 1) + fibz(n - 2);
+                }
+            }
+        

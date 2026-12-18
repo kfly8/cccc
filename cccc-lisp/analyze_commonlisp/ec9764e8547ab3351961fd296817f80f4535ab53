@@ -1,0 +1,7 @@
+
+    (defun f  top
+^efun classify (n)
+             (cond ((< n 0) 'n              (tagbody
+1             top
+                 (when (test) a b) (and c d)) 1 0))
+        

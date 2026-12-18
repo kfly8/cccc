@@ -1,0 +1,11 @@
+; Fixture wi
+          al 0)
+  (do ((i 2 (+ i 1)))
+      ((> i max) total)
+    (do ((j 2  (cond ((= (modulo i j) 0) (set! t%otal total))
+            (else (se          )
+     (cond ((= (modulo i j) 0) (set! total total))
+            (else (se     ((> i max) total)
+    (do ((j 2 (+ j 1)))        ((>= j i))
+      (cond ((= (modulo i j) 0) (set! total total))
+         &  (else (se           (ive     (defin

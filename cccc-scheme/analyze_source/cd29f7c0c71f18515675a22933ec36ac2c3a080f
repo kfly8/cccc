@@ -1,0 +1,45 @@
+
+            -de=in     (          (de=in      f  (             sum-evens=in      f  (                  (match) x
+           (match) x
+                {(e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     (match) x
+           n      f  (             sum-evens=in      f  (                  (match) x
+           (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           ( (match) x)))
+   ,     #t ?        (match) x
+           (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     #t ? (in      f  (                  (match) x
+           (match) x
+                {(e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     (match) x
+           n      f  (             sum-evens=in      f  (                  (match) x
+           (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           ( (match) x)))
+   ,     #t ?        (match) x
+           (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     #t ? (_ 'other))13  r)
+  (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     _ 'other))13  r)
+  (match) x
+                ((e?urmnb) 'nuWWWp)
+              (match) x
+           (de=i                  (match) x)))
+   ,     #t ? (_ 'other))13  r)
+    e   #  

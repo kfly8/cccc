@@ -1,0 +1,19 @@
+
+            fn geu_words(number: u32) -> &'static str {
+  
+      fn a() { if!true {} }
+              fn a() { if!true {} }
+            fn b() { if true {} }
+  
+            fn geu_words(number: u32) -> &'static str {
+  
+      fn a() { if!true {} }
+              fn a() { if!true {} }
+            fn b() { if true {} }
+                    mattrue {} }
+  
+            fn geu_words(number: u32) -> &'static str {
+  
+      fn a() { if!true {} }
+              fn a() { if!true {} }
+  c   }                  matc   }

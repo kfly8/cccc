@@ -1,0 +1,35 @@
+
+          ect S {
+` f(xs: List[Int]): List[Int] = xs.collect {
+                     case _ =>interpoloperator_identifier 0
+  syntax error at lineist[Int] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+ rror at line 13      def f(xs: List[Int]): List[Int] = xs.collect {
+                    case x if x > 1 && x            case _ => 0    def f(xs: List[Int]): List[Int] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+  }
+     con 13      def f(xs: List[Int]): List[Iption =>
+ y()
+           nt] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+  }
+     con
+  }
+     con 13      def f(xs: List[Int]): List[Iption syntax error at line 13      def f(xs: List[Int]): List[Int] = xs.collect {
+                    case x if x > 1 && x            case _ => 0    def f(xs: List[Int]): List[Int] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+  }
+     con 13      def f(xs: List[Int]): List[Iption =>
+ y()
+           nt] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+  }
+     con
+  }
+     con 13      def f(xs: List[Int]): List[Iption =>
+ y()
+           nt] = xs.collect {
+                    case x if x > 0 && x            case _ => 0
+  }
+     cons   }
+        

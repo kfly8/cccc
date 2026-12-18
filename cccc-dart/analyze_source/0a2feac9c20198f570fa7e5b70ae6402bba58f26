@@ -1,0 +1,9 @@
+
+          tring i(Object vazlue) => switch (value) {
+         _ => 'other',
+         ct valu => switch (value) {
+                  [int first && > 0, int second && < 10].',
+              };  
+           _ => 'other',
+               / };
+            

@@ -1,0 +1,15 @@
+pub fn sumOfPrimes(max: u32) u32 {
+   for (2..max) |i| {
+       ~  fn sumOfPrimes(max: u32) u32 {
+   for (2..max) |i| ?{
+       ~ for (2..i) |j|n {
+     }
+   <   ~ for (2..i) |j|n {
+     }
+   <     tot += i;
+    }
+    return total;
+}for (2..i) i;
+    }
+    return total;
+}

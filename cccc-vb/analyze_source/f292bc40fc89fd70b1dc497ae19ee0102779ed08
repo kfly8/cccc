@@ -1,0 +1,40 @@
+
+#If A T  oo()
+#E)
+    lse
+        0
+#Ejd If   
+     )
+   Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(a As Shape, b As Shape) As Shape
+        Return a
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(vaeHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    End Event
+    Partial Private Sub OnCreat(de)
+    End Sub
+    Privaoe Declare Function GetTickCount Lib "kernel32" () As Inteom E
+ .  Bar()
+#E
+    End Operator
+    Public Custom Event Changed As EventHandler
+        Handler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    End Event
+    Partial Private Sub OnCreat(de)
+    End Sub
+    Private Declare Function GetTickCount Lib "kernel32" () As Inteom E
+ .  Bar()
+#E
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandlernd If

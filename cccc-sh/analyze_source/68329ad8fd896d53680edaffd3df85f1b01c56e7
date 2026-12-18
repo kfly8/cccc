@@ -1,0 +1,28 @@
+
+get_words() {
+  casein/sh
+set -eu
+usage() o;pto
+  case $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *;;
+  *) usag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *)  0) echo "w" ;;
+    *) echo "loTs" esac
+}

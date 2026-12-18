@@ -1,0 +1,30 @@
+
+get_words() {
+  case $1 in
+    1) echo "one" ;;
+   n
+    1) echo "one" ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;; "a     *) echo 2) echo "a couple" ;;ords() 
+    1) echo "one" ;;
+  " ;;
+    2) echo "a     *) echo 2) echo "aB couple" ;;ords() {1 in
+    1) echo "one" ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  e
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  oper1 in
+  2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  esac
+}

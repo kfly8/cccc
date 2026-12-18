@@ -1,0 +1,14 @@
+
+fn recover() void {
+    risky( risky() catch |err| {
+        if (isFatal(err)) { useB();
+    } else {
+        useDe    + return;
+    }
+    }) catch |err| {
+        if (isFatal(err)) { useB();
+    } else {
+        useDe    + return;
+    }
+    };
+}

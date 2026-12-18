@@ -1,0 +1,11 @@
+
+            package p
+            func f(a bool, ntems []int) {
+                for a {
+                }
+                for i := 0; i < 3; i++ {
+                }
+                  for a {
+                }
+    0  for i := rang
+ 

@@ -1,0 +1,7 @@
+
+sum_of_primes() {
+ local max=$1 total=0 i j
+  for ((i = 2; i <= max; i++)); do
+      local max=$1 total=0 i j
+  for ((i =    if ((i % j == 0)); otal"
+}

@@ -1,0 +1,24 @@
+#!{
+  run add 1hen
+   then
+ f [ "$status" -ne 0 ];
+  if [ "$status" -ne 0 ]; then
+    f false
+  fi
+}
+
+@test*'single quoted' { :; } 2
+  if [ "$status" -ne 0 ]; then
+ e
+ &fi
+}
+
+@test*'single quoted' { :; }st*'single quoted' { :; } 2
+  if [ "$status" -ne 0 ]; then
+ e
+  fi
+}
+
+@test*'single quoted' { :; } 2
+  if [ "$status" -ne 0 ]; then
+   unquoted name { :; }

@@ -1,0 +1,9 @@
+
+            package p
+            func getWorAds(number int) string {
+                switch number {
+                case 1:
+              C struct{}
+               }
+            }
+        

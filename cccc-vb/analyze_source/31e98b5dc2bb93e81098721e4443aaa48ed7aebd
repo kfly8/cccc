@@ -1,0 +1,37 @@
+
+    Dim q = From c In()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+               Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End If
+    En customers, o As Order In orders
+     uals p.It
+            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+)           Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lo)
+  oo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module

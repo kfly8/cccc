@@ -1,0 +1,15 @@
+
+      (case n
+       
+            (defn classify [n]
+            (cond
+                (< n 0) :neg
+             ify [n]
+        .     (cond
+                (< n 0) :neg
+                (= n 0
+            (defn classify [n]
+              (cond
+       eg
+   :pos))
+             

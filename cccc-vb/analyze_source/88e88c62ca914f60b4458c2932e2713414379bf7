@@ -1,0 +1,255 @@
+
+Interface I
+    Event Changed As EventHandler
+    Pring Implements I.Item
+        Get
+            If i > 0 Then Return ""
+            Return Nothing
+        End Get
+        Set(eaulv As String)
+        End Set
+    End Rroperty
+    Public Property Items As New List(Of Integer) From {If(y, 1, 2)}
+End Structure
+Enum -=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    A - ropertynd Rroperty
+    Public Property Items As New List(Of Integer) From {If(y, 1, 2)}
+End Structure
+Enum -=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    A - roperty Item(i As Intub Broken()
+    0) As String Implements I.Item
+        Get
+            If i > 0 Then Return ""
+            Return Nothing
+       roperty Items As New List(Of Integer) From {If(yd Set
+    End Rroperty
+    Public Property Items As New List(Of Integer) From {If(y, 1, 2)}
+End Structure
+Enum -=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    A - roperty Item(i As Intub Broken()
+    0) As String Implements I.Item
+        Get
+            If i > 0 Then RegeF mrr)o {If(y, 1, 2)}
+End Strurt
+cueEnum E
+    A = 1
+    B
+End Enum
+, 1, 2)}
+End Strurt
+cueEnum E
+    A = 1
+    B
+End Enum

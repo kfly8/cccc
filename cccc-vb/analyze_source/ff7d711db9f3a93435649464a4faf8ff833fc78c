@@ -1,0 +1,6 @@
+
+ In customers, o As       Joint()
+            Distinct
+    n      Join p In producnt()
+         Distinct
+    Dimregate x'Foo()

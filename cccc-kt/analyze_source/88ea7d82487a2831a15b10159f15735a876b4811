@@ -1,0 +1,21 @@
+//          continue@outer
+      nue@outer
+      tring {
+    return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+        else -> "lots"
+    }
+}
+
+// Cogniti     tring {
+    return when (n) {
+        0 -> "one"
+        2 -> "a couple"
+        else &-> "lots"
+    }
+}
+
+// Co(max: In    for + if = 4
+j == 0
+u

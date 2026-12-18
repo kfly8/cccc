@@ -1,0 +1,14 @@
+ package p
+                  func f(ch chan int) {
+      select {
+   default:
+          lt:   }
+       lt:
+            }
+         func f(ch chan int) {
+      select {
+   default:
+          lt:   }
+       lt:
+            }
+        

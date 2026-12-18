@@ -1,0 +1,6 @@
+
+            package p
+            func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C stru           func (c C) method()BBBBBBBBBBBBB.BBBBBBBB  func (c C) method()BBBBBBBBBBBB func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBB B   

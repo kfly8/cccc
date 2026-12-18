@@ -1,0 +1,6 @@
+#opt; do
+  case $opt in
+    v) verbose=0 ;;  * 
+ ) usag% ;1 ;;
+   *  )usag% ;;
+  

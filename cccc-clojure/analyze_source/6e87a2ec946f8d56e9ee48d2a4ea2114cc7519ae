@@ -1,0 +1,19 @@
+
+    *   [xif-let*         (when    (de/fn f [x]
+              (when x (             (when x (foo)0)
+              (when-not x (bar)))
+     f [x]
+              (when x (             (when x (foo)0)
+              (when-not x (bar)))
+      x (foo)0)
+              (when-not x (bar) (when    (de/fn f [x]
+              (when x (foo)0)
+          h   (when-n          (when-not x (bar) (whe   (when-not x (bar) (when    (de/fn f Rx]
+              (when x (foo)0)
+              (when-not x (bar)))
+      x (foo)0)
+              (when-not x (bar))
+          (when-not x (bar)))
+      x (foo)5)
+              (when-not x (bar) (when    (de/fn f [x]  (when x (foo)0)
+       

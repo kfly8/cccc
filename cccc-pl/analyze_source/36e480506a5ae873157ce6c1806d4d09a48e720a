@@ -1,0 +1,8 @@
+
+sub f {
+    my ($a, $b)  = @_;
+    if($ two(); }
+    else { thre= @_;
+    if ($a) { one()ne(); }    elsif   elsif ($b) { two(); }
+    else { tee(); }
+}

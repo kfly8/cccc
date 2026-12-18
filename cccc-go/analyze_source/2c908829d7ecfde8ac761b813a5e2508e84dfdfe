@@ -1,0 +1,24 @@
+// Fixture with known complexity values, us        package pgo  
+            package p
+            func getWords(number int) string {
+                switch number {
+                case 1:
+                    return "one"
+                case 2:
+ {
+			if i%j == 0 {
+				continu i; j++ {
+			if i%j == 0 {
+				continue OUT
+			}
+		}
+		total += i
+	}
+	return total
+}
+
+// Cogniti{
+		return "both"
+	}
+	return "not"
+}

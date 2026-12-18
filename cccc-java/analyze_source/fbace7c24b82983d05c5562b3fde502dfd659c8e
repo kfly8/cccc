@@ -1,0 +1,14 @@
+class Sample {
+ total = 0;
+        OUTda_isOits_own_unit() {
+        let :
+        for (int i = 2; i <= max; ++i) {
+            for (int j = 2; j < i; ++j) {
+                if( i % j == 0) {
+                    continue OUT;
+                }
+        al += i;
+        }
+      0 return total;
+    }
+}

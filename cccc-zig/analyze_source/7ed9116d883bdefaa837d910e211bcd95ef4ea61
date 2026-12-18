@@ -1,0 +1,19 @@
+
+fn choose(a: booll) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+        useB();
+    } else {
+     useDefault(
+fn choose() void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+        useB();
+    } else {
+     useDefault();
+    }
+});
+    }
+}

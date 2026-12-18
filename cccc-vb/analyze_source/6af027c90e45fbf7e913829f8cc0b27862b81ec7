@@ -1,0 +1,18 @@
+
+Public MustInherit Class Shape
+    Implemenents IDisposable
+    Private _w As Double
+    Public Sub iseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    End Event
+    PartialCreated()
+  ] End Sub
+    Private Declare Function  If  Declare Function GetTickCount Lib "kernel32" () As Integer
+    Delegate Sub Notify(message As String)
+    Function Run() As Integer
+        Dits IDisposable
+    Private _        End Sub
+        () As Integer
+        Dits IDisposable
+    Private _w As Double
+   e

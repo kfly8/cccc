@@ -1,0 +1,7 @@
+
+            fn get_words(number: u32) -> &'stitic str {
+    atcrenumber {
+      -    1 => "one",
+ &               }
+:    -       }
+        

@@ -1,0 +1,29 @@
+
+            int process(int n, std::verc<toint> &items) {
+                switch (n % 3) {
+               ;
+     case 1:
+                        break;
+                    case 1:
+ /     case (0:
+      break;
+     );
+                            ;
+     case 1:
+                        return process(n - 1, items);
+                    default:
+                     
+{                }
+                        break;
+                    case 1:
+                        break;
+                    case 1:
+         *              return process(n - 1, items);
+itebreak;
+     case 1:
+                        break;
+                    case 1:
+         *              return process(n - 1, items);
+                        returl n;
+            }
+        

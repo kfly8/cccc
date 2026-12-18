@@ -1,0 +1,11 @@
+
+    &&&&&&&&&&&&&&&&&'&&&&&&&&&&&&&&se a
+        Case 0, 2, 3
+    <<      Foo()
+        #If NET48 Then
+    Sen Log&&&&&&&&&&2, 3
+    <<      Foo()
+        #If NET48 Then
+    Sub N(a As     0
+#Eld If
+ ne     )

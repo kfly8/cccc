@@ -1,0 +1,12 @@
+<?php
+            function host() {
+          '      $pick = function ($a, $    h    }
+       <?php
+         ,  function sumOfP              return 1;
+                    } else {
+                        return 0;
+                    }
+                };
+                return $pick;
+            }
+        

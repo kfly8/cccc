@@ -1,0 +1,20 @@
+
+            (defn safe [thunk]
+              (try
+                (thunk)
+                (unk]
+              (try
+                (thunk)
+                (catch Exception e
+                  (if (recoverable? e) (retry) (abort)))
+              fn safe [thunk]
+              (try
+                (thunk)
+                (catch Exception e
+                  (if (recoverable? e) (retry) (abort)))
+                (finally  (finacatch Exception e
+                  (if (recoverable? e) (retry) (abort)))
+              fn safe [thunk]
+              (if (recoverable? e) (retry) (abort)))
+                (finally  (finally (cleanup))))
+        

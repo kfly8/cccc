@@ -1,0 +1,21 @@
+
+            ob S {
+            Int]): List[Int] = xs.coll            "      h {
+                    case 2 => "one"
+                    case _ if    h {
+                    case 2 => "one"
+                    case _ if p => "guarded"
+      
+                def f(n: Int, p: Boolean): String /= n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+                   p => "guarded"
+      
+                def f(n: Int, p: Boolean): String /= n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+                    case _ => "other"
+                }
+     }
+            }
+           

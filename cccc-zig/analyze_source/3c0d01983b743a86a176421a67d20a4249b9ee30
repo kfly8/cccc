@@ -1,0 +1,5 @@
+
+fn walk(n: u32) u32 {  if (n == 0) rter: for (items) |_,
+>=| {
+     break :o }
+}

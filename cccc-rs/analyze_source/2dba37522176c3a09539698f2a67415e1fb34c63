@@ -1,0 +1,9 @@
+
+       fn f() {
+   
+            fn outer() {
+                fn inner() { if true {} }
+     }
+       in 0..3 {} {}
+              }
+        

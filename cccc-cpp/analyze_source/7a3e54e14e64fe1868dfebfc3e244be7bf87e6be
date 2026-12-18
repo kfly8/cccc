@@ -1,0 +1,6 @@
+
+          #if defined(A) && defined(B)
+ f(int x) {
+            if (x) { return 1; }
+          }
+            

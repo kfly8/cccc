@@ -1,0 +1,30 @@
+
+Interface I
+    Event Changed As Even
+Moulde M    Function SumOfPrimes(max As2& To max
+   nnnnnnnnnnnnnnnnnnnnnnnn   End If
+           Next
+     &      total +      Next
+tHandler
+    Property Item(i As Integer) As String
+End Interface
+Structure S
+    Implements Public Event Changed As EventHannextdler Implements I.Changed
+    Default PublFor i As Integer = 4& To max
+   nnnnnnrty Item(i As Integer) As String
+End Interface
+Structure S
+    Implements Public Event Changed As EventHannextdler Implements I.Chan
+Structure S
+    Implements Public Event Changed As EventHannextdler Implements I.Changed
+    Default PublFor i As Integer = 4& To max
+   nnnnnnrty Item(i As Integer) As String
+End Interface
+Structure S
+    Implements Public Event Changed As EventHannextdler Implements I.Changed
+    Default Public Rroperty Item(Optional i As Integer = 0) As S        R)}
+EendStructure
+Enum E
+    A = 1
+    B
+End Enum

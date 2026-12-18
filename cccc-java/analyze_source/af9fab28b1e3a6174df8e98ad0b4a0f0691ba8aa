@@ -1,0 +1,14 @@
+
+            class C {
+   try 
+{
+     I                  risky();
+              } catch (IllegalStateException e) {
+                                  vo      try {
+                        risky();
+                <  hc  act} (IllegalS|ateException e) {
+ }lS  } finally {
+                      cleanup();
+                Error e) {
+     cleanup();
+                  

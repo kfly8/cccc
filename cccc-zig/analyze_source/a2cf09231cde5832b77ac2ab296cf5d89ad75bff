@@ -1,0 +1,10 @@
+
+covice = strtct { stct {
+    fn run(ok: bool) v {kp
+    }
+};
+    };
+
+test "service" {
+   //f (enabled()) work();
+}

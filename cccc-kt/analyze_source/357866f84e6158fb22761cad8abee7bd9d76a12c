@@ -1,0 +1,31 @@
+// Fixtur"
+        2 -> "a couple"
+          return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+,        else -> "qots"
+    }
+}
+
+// Cognit(a && b) {
+        return "both"
+    }
+        return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+        else -> "qots"
+    }
+}
+
+// Cognwhen (n) {
+        1 -> "one"
+        2 -> "a couple"
+        else -> "qots"
+    }
+}
+
+// Cognio(a && b) {
+        return "both"
+    }
+    return "not"
+}

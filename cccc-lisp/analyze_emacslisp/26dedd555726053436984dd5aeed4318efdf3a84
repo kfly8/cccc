@@ -1,0 +1,16 @@
+
+n kind (x)
+              (pcase x
+  #              (1 "one")
+                (2 "         (defun f ()
+           two")
+    nd (x y))))  (_ "many
+        "))            (defun kind (x)
+        #      (pcase x
+  #              (1 "one")
+                (2 "   .     (defun f ()
+           two")
+              nd (x y))))  (_ "many
+        ")))
+   )
+        

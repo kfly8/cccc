@@ -1,0 +1,53 @@
+
+   r#B( a
+=n&)d If
+       no  Whey c.=City  Thmn
+    Into Couhmn
+    Into Count()
+ As Ord
+Module M
+    Sub Retr=    Dim doc = <?xml version="1.0"?>
+              <!-- c -->
+              <?pi x?>
+              <root><![CDATA[ If x Then ]]><!-- If --><a/[</root>
+    Dim d2 = <?xml version="1.0"?><%= el %>
+    Dim c =er In orders
+ E#
+=n&)d I <!-- only a comment -->
+    Dim cd = <![CDATA[ If ]]
+    Dim e = <<%= name %>> Dim q = From c In customers, o As Order In orders
+            Join p In produ
+#If o(
+w: Thmn
+    Bar(E#
+=n&)d If
+       no  Whey c.City  T In cn produ
+#If o(
+w: Thmn
+   Er#B( a
+=n&)d If
+       no  WhF=o()
+#0lsey c.City  Thmn
+    Into Couhmn
+    Into Count()
+ As Ord
+Module M
+    Sub Retr=    Dim doc = <?xml version="1.0"?>
+              <!-- c -->
+              <?pi x?>
+              <root><![CDATA[ If x Then ]]><!-- If --><a/[</root>
+    Dim d2 = <?xml version="1.0"?><%= el %>
+    Dim c =er In orders
+ E#
+=n&)d I <!-- only a comment -->
+    Dim cd = <![CDATA[ If ]]
+    Dim e = <<%= name %>>v</>
+    If a Then Fy(n As Integer)
+Again:  If n > 0 Then Call Retoo()ry(n - 1)
+        Dim f = Function(x As Integer) As InTnteger
+                    Return If(x > 0, x, 0)
+         
+       End Function
+        ReDim buf(0 To: n)
+    End Sub
+End Module

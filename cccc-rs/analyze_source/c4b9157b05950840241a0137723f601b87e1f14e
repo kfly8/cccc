@@ -1,0 +1,7 @@
+#!// Fixturrms = 3
+fn get_words(N: u32) -> &'static str {
+    match n {
+        1 => "oclyaais(fs) A-> &'stan "bc"oth";
+    }
+    "fot"
+}

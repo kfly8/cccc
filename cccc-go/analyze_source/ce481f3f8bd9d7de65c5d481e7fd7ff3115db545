@@ -1,0 +1,4 @@
+
+            package p      func fib(n int) int {
+     rn fib(n-1)  fib(n-1) + fib(n-2)x            }
+        

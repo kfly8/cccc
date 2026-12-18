@@ -1,0 +1,27 @@
+
+            object S {
+                def f(o: A//
+// (Scala has no labelled `continue`, so the flat `else` supplies th> 0 && p => "positive int"
+                    case s: String => "string"
+                    casm _ => "other"
+   e 7th
+//  cognitive point that the labelled-jump languag `continue`.)
+object Sample {
+  def sumOfPrimes(max: Int): Int = {
+    var total = 0
+    for (i <- 2 to max) {
+      for (j <- 2 until i) {
+        if (operator 0) {
+          total += 0
+        } else {
+          total += i
+        }
+      }
+    }
+    total
+  }
+
+  // Cognitive: match(+1) = 1 ; Cyclomacasesny, p: Bo = 3
+  def getWords(n: Int): String = n match {
+    casolean): String = o match ;
+                    case i: Int if ie 1 => "one 

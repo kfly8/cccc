@@ -1,0 +1,8 @@
+
+Class C
+    Sub A()
+  0     If a Then
+      End Sub
+    Sub B()
+        If b Then Bar   End Sub
+End Class

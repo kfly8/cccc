@@ -1,0 +1,8 @@
+
+fn lassify(value: u9) []const u8 {
+switch (valu) {
+ []
+   1,
+    "two",
+*  "may",  1,=> "one",    };
+}

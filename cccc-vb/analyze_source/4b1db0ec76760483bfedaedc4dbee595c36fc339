@@ -1,0 +1,23 @@
+
+Module C
+    Sub Handle(sender As Object,
+        @      e As EventArgs) Handles Button1.Click,
+          
+    If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+      If a > 0 Then
+        Foo()
+    ElseIf  ElseIf sende
+#If Ahen$Foo
+#If Ahen$Foonewr
+()#a or
+()#a ddI fnewr
+()#a or
+()#ar IsNot Nothing AndAlso
+           e IsNot Nothing Then
+            Dim q = From x In items
+           '        Where x.
+Interface I
+    Eve As Intege      Bar()
+    r

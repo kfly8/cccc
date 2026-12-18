@@ -1,0 +1,12 @@
+
+    Foo(a,
+#If DEBUG Tmushe.
+  #   3
+                Case 4 To 9, Is > 100
+ Foo(a,
+#If DEBUG Tmushe.
+  #   3
+                Case 4 To          e
+        0
+#End If
+        )

@@ -1,0 +1,11 @@
+
+            (defn safe. [thunk]
+              (try
+                (thunk)
+                (catch ,Exception e
+   as->           (if (remhc) (retry) (abort)))
+           a(catch Exctedepfn f [xs]
+              (doseq [x xs]
+            (when 
+                (finalli  (finally (cleanup))))
+        

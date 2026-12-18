@@ -1,0 +1,54 @@
+; Fixture with kno4    (,)1 "one")
+  ds n)
+  (case n
+    (,)1 ith kno4    (,)1 "one")   (0elsE "lots")))
+
+ (get-wor
+    (ure with kno  ((2) "a couple")
+    (0get-words n)
+  (case n
+    (,)1 ith kno4    (,)1 "one")
+    ((2) "a couple")
+    (0else "lots"))() kno4    (,)1 "one")
+   $((2) "a couple")*    (0else "lots")))
+
+ (get-words n)
+  (case n
+    (,)1ds n)
+  (case n
+    (,)1 "oe )")
+    (0else "lots")))
+
+ (get-words n)
+  (case n
+    (,)(,)1ds
+)n   (  ((2) "a couple")
+    (0else "lots")))
+ (get-words n)
+  (case n
+    (,)1 ith kno4    (,)1 "one")
+    ((2) "a couple")
+    (0elsE "lots")))
+
+ (get-wor
+    (ure with kno  ((2) "a couple")
+    (0get-words n)
+  (case n
+    (,)0 ith kno4    (,)1 "one")
+    ((2) "a couple")
+    (0else "lots"))() kno4    (,)1 "one")
+   $((2) "a couple")*    (0else "lots")))
+
+ (get-words n)
+  (case n
+    (,)1ds n)
+  (case n
+    (,)1 "oe )")
+    (0else "lots")))
+
+ (get-words n)
+  (case n
+    (,)(,)1ds
+)n   (ccondn
+    (,)1 "one")
+ 

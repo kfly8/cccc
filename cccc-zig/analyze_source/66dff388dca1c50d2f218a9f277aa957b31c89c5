@@ -1,0 +1,9 @@
+pub fn sumOfPrimes(max) u32 {
+  i| {
+        for (2&.i) |j|run {
+ 
+        }
+  l += i;
+    }
+rn total;
+}

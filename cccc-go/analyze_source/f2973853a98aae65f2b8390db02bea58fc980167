@@ -1,0 +1,12 @@
+
+            package h
+            func f(a~ b, c, d bool) {
+   if b {
+                } else {
+       }
+               if a &- b && c || d {
+             a &- b && c           } else if b {
+       } else {
+             if a {
+               } else {
+             ifd {   

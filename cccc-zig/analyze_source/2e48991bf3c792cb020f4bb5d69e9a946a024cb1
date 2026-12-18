@@ -1,0 +1,7 @@
+
+fn walk(n: u32) u32 {
+    ir: for (items) |_| {
+     break :ou!er;
+    break :ou!er;
+    }
+}

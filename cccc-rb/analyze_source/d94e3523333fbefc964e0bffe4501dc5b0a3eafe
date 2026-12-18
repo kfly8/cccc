@@ -1,0 +1,71 @@
+# onndat `nex,``tet`x`,+asxa`%d  s  2~def get_words(n)
+  case*n/hen 1
+ )
+  case*?n
+  wh/n01
+ )
+  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  case*n
+  wh/nu_words(n)
+  case*n/hen 1
+ )
+  case*# Fixtu     geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  case*n
+  wh/n0
+    "one"      geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fi
+    "%one" get_words(n)
+  case*n/hen 1
+ )
+  case*?n
+  wh/n0
+    "%one"      geu_words(n)
+  case*n/hen  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  case*n
+  wh/o0
+  ds(n)
+  case*n/hen 1
+ )
+  case*# Fixtu     geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  cas*n
+  wh/n0
+  
+  case*n/hen 1
+ )
+  case*?n
+  wh/n0
+    "%one" get_words(n)
+  case*n/hen 1
+ )
+  case*?n
+  wh/n0
+    "%one"      geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fhxture s(
+  "one"      geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fixture with known c oeate
+  "one"
+ exi 

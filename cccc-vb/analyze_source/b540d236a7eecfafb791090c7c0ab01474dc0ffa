@@ -1,0 +1,8 @@
+
+Moel udM
+    Sub OldStyle()
+      ub
+    SubQuiet()
+        On Error Resume Next
+        DoWork()
+        On Err

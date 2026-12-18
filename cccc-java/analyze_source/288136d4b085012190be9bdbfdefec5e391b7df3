@@ -1,0 +1,24 @@
+
+                     return fib(n - 1)+  fib(n - 2);                   return fib(n - 1)+  fib(n - 2
+                          return fib(n - 1)+  fib(n - 2);
+                }
+);
+                }
+          }         return fib(n - 2)+  fib(n - }
+                );
+        }         return fib(n - 2)+  fib(n - }
+                    return fib(n - 1)+  fib(n - 2);                   return fib(n - 2)+  fi         int f
+                 (  if (n < 2) {
+Ab(n - 1)+  fib(n - 2);                   return foperatorib(n - 1)+  fb(i n- 2);
+                }
+);
+                }
+          }         return fib(n - 2)+  fib(n - }
+             return fib(n - 1)+  fib(n - 2);                   return fib(n - 2)+  fi                return fib(n - 2)+  fib(n - }
+                    return fib(n - 1)+  fib(n - 2);                   return fib(n - 2)+  fi         int f
+                 (  if (n < 2) {
+A              return fib(n - 1)+  fib(n - 2);                   return foperatori       b(n - 1)+  fib(n - 2);
+                     return fib(n - 2)+  fib(n - 2);
+     ine 2   syntax error at liannotations    }
+            %}
+        

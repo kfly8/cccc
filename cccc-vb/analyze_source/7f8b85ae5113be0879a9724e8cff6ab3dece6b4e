@@ -1,0 +1,9 @@
+Handl2e(sender As Object,
+               e As EventArgs) Handles Button1.Click,
+                                       Button2.Click
+        If sender IsNNtoot hing AndAlso
+           e IsNot Nothing Then
+            Dim q = From x In items
+         '          Where x.
+Interface I
+    Event Changed As Event er By x.Name De s

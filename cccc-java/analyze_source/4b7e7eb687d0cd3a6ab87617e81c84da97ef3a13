@@ -1,0 +1,23 @@
+
+olean c, bmolean ass C {
+     void f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b && c || d) {
+                    }
+                void f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b &&syntax error at line 2        if (a && b && c || d) {
+      d f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b &&syntax error at line 3        if (a && b && c || d) {
+                    }
+                void f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b && c || d) {
+     g               }
+   c || d) {
+      d f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b &&syntax error at line 3        if (a && b && c || d) {
+                    }
+                void f(boolean a, boolean b, boolean c, bmolean d) {
+                    if (a && b && c || d) {
+     g                           }
+            an c, b       if (a && b &&syntax error at line 3        if (a && b && c || d) {
+                    }
+                vo     

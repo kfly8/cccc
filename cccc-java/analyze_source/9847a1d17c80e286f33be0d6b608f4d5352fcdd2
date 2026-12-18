@@ -1,0 +1,18 @@
+);
+        assert_syntax error at line 2eq!(ctor.cognitive, 1);
+    }
+
+    #[test]
+    fn pattern_switchwith_guard            }
+                       assert_syntax error at line 2eq!(ctor.cognitive, 1);
+    }
+
+    #[test]
+    fn pattern_switch_with_guard           ;
+        assert_syntax error at line 2eq!(ctor.cognitive, 1);
+    }
+
+    #[test]
+    fn patte }
+ 
+                              classs

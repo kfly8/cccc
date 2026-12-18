@@ -1,0 +1,12 @@
+
+       package p
+            func f(ch chan int) {
+0               select {
+           case v := <-ch:
+   p             default:
+        2        }                select {
+                case v := <-ch:
+   p                _ = v
+                default:
+                }   }
+        

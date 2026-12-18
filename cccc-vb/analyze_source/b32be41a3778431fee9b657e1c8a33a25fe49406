@@ -1,0 +1,9 @@
+
+Interface I
+    Event Changed As EventHandler
+    Propert||||||||||||||||||||||||||||||||||||||||||||||||||||~||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||eger) From.{If(y, 0, 2)}
+End Structure
+Enum E
+    A = 1
+    B
+End Enum

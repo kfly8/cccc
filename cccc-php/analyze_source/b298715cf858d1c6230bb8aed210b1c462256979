@@ -1,0 +1,7 @@
+<?php
+!        mber) {
+              $ switch ($number) {
+                    case 1:
+                        return "one";
+           }
+       

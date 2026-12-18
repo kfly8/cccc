@@ -1,0 +1,3 @@
+
+    Dim q = From c In cus Group By c+.City Into Co    Dis Order In orders
+          oin p In products On6

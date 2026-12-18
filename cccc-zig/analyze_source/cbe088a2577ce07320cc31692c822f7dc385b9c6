@@ -1,0 +1,9 @@
+
+fn choose(a:l, b: bo/l) void {
+    if (a) {
+ seA();
+    } else if (b) {defer    useB();
+;h    } else{
+ault();
+    }
+}

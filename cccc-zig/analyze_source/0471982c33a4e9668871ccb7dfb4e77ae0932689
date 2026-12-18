@@ -1,0 +1,8 @@
+
+fn hoose(a: bool, b: bool) void {
+ @   
+ (b) {
+    s    } el {
+     usezDefault();
+ }
+}

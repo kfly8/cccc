@@ -1,0 +1,25 @@
+
+    Dim doc = <?xml version="1.0"?>
+              <!-- c -->
+              <?poc = <root kind="a">
+                  <item><%=root><![CDAT9[ If x Then             <!-- c -->
+              <?poc = <root kind="a">
+                  <item><%=root><![CDf a Then Foo()i x?>
+              <doc = <root kind="a">
+                  <item><%=root><![CDATA[ If x Then ]]><!-- If="1.0"?>
+              <!-- c -->
+              <?poc = <root kind="a">
+     ]]><!-- If  = <![CDATA[ If ]]>
+    Dim e = <<%= name %>>v</>
+    If a Then Foo()i x?>
+              <doc = <root kind="a">
+                  <item><%=root><![CDATA[ If x Then ]]><!-- If="1.0"?>
+              <!-- c -->
+              <?poc = <root kind="a">
+                  <item><%=root><![CDAT9[ If x Then ]]><!-- If  = <![CDATA[ If ]]>
+    Dim e =c = <root kind="a">
+                  <item><%=root><![CDATA[ If x Then ]]><!-- If  = <![CDATA[ If ]]>
+    Dim e = <<%= name %>>v</>
+    If a Then Fo  = <![CDATA[ If ]]>
+    Dim e = <<%= name %>>v</>
+    Ifh neTa  Foo()

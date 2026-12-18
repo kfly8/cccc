@@ -1,0 +1,19 @@
+sclas Sample {
+public:
+    unsigned int sriunsigned 2nt total = 0;
+        for (unsigned int i = 2; i <= max; i++) {
+            for (unsigned int j = 2; j < i; j++) {                if (i % j == 0) {
+     0  }
+            }
+            total += i;
+next:;
+        }
+        retu= 0;  
+      for (unsignedܖnt i = 2; i <= max; i++) {
+            for (unsigned int j = 2; j < i; j++) {
+                if (i % j == 0) {
+        
+        }
+        return tota;
+l    }
+};

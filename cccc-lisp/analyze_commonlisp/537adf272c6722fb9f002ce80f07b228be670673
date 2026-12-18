@@ -1,0 +1,4 @@
+nd a b) (and 0 3333 (and a b) r(and c d)) 1 4-)
+   0-1 0-)
+    ord a 1 0-)
+      

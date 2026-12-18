@@ -1,0 +1,3 @@
+
+   n fa(if () 1 (* n ((-         (if x defun fact (n)
+     (if (< n 2) 1 (*fact (- n      

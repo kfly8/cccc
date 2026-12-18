@@ -1,0 +1,31 @@
+
+Module C
+           .@id
+    Dim w = x...<item>.<name>
+
+<Assembly: CLSCompliant(True)>
+<Srializable(), Obsolete("x")>
+Public Class C
+    <Dll Import("user50.dll")>
+    PublRELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then ttoni2Cl.ck
+        If sender IsNot N                          AndAlso
+           .C _
+           OrElse b Then Fo    e As EventArgs) Handimportlesle(sender As Object,
+               e As EventArgs) Hanores Button0.Click,
+                s                       Buttoni2Cl.ck
+        If sender IsNot N                          AndAlso
+Cl.ck
+        If sender IsNot N                          AndAlso
+           .C _
+           OrElse b Then Fo    e As EventArgs) Handimportlesle(sender As Object,
+               e As EventArgs) Hanores Button0.Click,
+                s                       Buttoni2Cl.ck
+        If sender IsNot N                          AndAlso
+           .C _
+           OrElse b Then Foo()
+    End Sub
+End Module

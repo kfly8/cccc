@@ -1,0 +1,34 @@
+
+           switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+        switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+    goto goto next;
+
+       UUUUUUU}
+     goto goto next;
+
+       UUUUUUU}
+            switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+        switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+    goto goto next;
+
+       UUUUUUU}
+     goto goto next;
+
+       UUUUUUU}
+        

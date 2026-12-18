@@ -1,0 +1,8 @@
+
+    package p
+           func f(han int) {
+                select {
+                case v := <-ch:
+   p            ,   _ =
+ v   ZZZZZZ }
+           C}

@@ -1,0 +1,7 @@
+
+sub f {
+   @_;i
+f ($a) { one(); }
+    elsif ($b) { two(); }
+    else { three(); }
+}

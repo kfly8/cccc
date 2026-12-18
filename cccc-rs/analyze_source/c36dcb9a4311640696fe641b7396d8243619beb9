@@ -1,0 +1,5 @@
+
+      fn      fn a(/*ERROR*/)() { ifnf true {} }
+      ?a(/*ERROR*/)(){ if!      fn      fn a(/*ERROR*/)() { if!tr b() { ifnf tbue {} }
+       ?a(/*ERROR*/)() { if!tr b() { ifnf true {} }
+      

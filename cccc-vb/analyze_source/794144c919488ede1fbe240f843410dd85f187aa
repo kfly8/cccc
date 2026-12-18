@@ -1,0 +1,38 @@
+
+    preserveTry
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Caich ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch    Try
+        If a Then Foo(shared)
+    tion When ex.HResult = 1
+        If b Then Bar()
+    Catch    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+  n
+        If a Then Foo()
+ nally
+    n
+        If a Then Foo()
+    End Sub
+En        If ao(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+    End T  E                                                                                                                     nd  F 
+inally
+        Baz()
+  n
+        If a Then Catch   F 
+inally
+        Baz()
+    End T  End Try

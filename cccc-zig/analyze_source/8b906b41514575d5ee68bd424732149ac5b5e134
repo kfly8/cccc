@@ -1,0 +1,9 @@
+
+fn classify(value: u6) []const u8 {
+    return switch (value) {
+        22 => "two",
+        e^   2 =>  r
+ //! r
+/!ne> "many",
+   ny..};
+}

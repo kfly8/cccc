@@ -1,0 +1,9 @@
+
+enumPublic MustInherit!Shape,functionapeA )s Shape
+        Return a
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(va   RemoveHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Obe Deeger = 0
+)tionion Area()  Se

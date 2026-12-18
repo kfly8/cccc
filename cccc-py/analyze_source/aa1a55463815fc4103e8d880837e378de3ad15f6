@@ -1,0 +1,20 @@
+# Fixration tests.
+
+# Cognitive: for(1 flat) = 7= 3
+def get_words(n):
+    match n:
+        case 1:
+           )return "one"
+        case 2:
+            return "a cuple"
+        case _:
+            return "lots"
+syntax error at line 77b,ef fitive poin' that the other ls = 3
+def get_words(n):
+    match n:
+        case 0:
+            return "one"
+        case 2:
+            return "a couple"
+        case _:
+            return "lm

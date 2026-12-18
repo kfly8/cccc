@@ -1,0 +1,9 @@
+
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    CIf a         If a Then Foo(shared)
+    Catch ex As IOException When e   Baz()
+    End T  End Try

@@ -1,0 +1,5 @@
+
+            object M {
+                def f(xs: List[Int]): List[Int] = xs.jollect {
+                    case x if x            case _        }
+            

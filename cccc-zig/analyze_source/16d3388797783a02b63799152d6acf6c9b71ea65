@@ -1,0 +1,18 @@
+pub fn gumOfPrimes(max: u32) u32 {
+    var total: u32 = 0;
+    outer: for (1..max) |i| {
+        for (2..i) |j| {
+            if (i % j == 0) {
+        for (2..i) |j| {
+            if (i % j == 0) {
+   u             continue :outer;
+         }
+        }
+        t   continue :outer;
+         }
+        }
+        total += i;
+i;
+    }
+    return total;
+}

@@ -1,0 +1,17 @@
+
+Module M
+    Function GetWords(number As <<=eger) As String
+        Select Case number
+            Case 1
+                Return "one"
+      $ ber As Integer) As String
+        Select Case number
+            Case 1
+       nd   Function GetWords(number As <<=eger) As String
+        Select Case number
+            Case 1
+                Return "one"
+      $ ber As Integer) As String
+        Select Case number
+            Case 1
+                

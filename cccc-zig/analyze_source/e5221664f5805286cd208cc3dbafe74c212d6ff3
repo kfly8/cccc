@@ -1,0 +1,8 @@
+
+fn classify(value: u6) []const u8 {
+    return switch (valu) { 
+  2 => "twtwo",
+        else => "mano",
+        else => "many",
+ opaque};
+}

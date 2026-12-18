@@ -1,0 +1,14 @@
+<?php
+            function host() {
+                $f = fn ($x) => $x && $x;
+                return $f<?php
+            function f($a, $b) {            $f = fn ($x) => $x && $x;
+                return $f<?php
+            function f($a, $b) {
+                if ($a) {
+                } elseif ($b) {
+                } else 
+                if ($a) {
+         *       } elseif ($b) {
+                } else {
+       

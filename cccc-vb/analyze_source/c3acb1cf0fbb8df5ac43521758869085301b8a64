@@ -1,0 +1,17 @@
+
+<Assembly: CLSComplmbly: CLSCompliant(True)>
+<Serializablee(), Obsolete("x")>
+Public Class C
+ +<Assembly: CLSCompliant(True)>
+nt {1,    <DllIm
+        Return (1, "")f
+    End Function
+End Cl Public Shared FunctiAn Run(<Out> ate Diant(True)>
+<Serializablee(), Obsolete("x")>
+Public Class C
+ +<Assembly: CLSCompliant(True)>
+nt {1,    <DllImport("user32.dll")>
+  q If(x, 2, 3)}
+        Return (1, "")f
+    End Function
+End Cl Public Shared FunctiAn Run(<Out> ate D

@@ -1,0 +1,7 @@
+
+            @Test
+            @Composable
+            fun f(a: Boolean, b: Boolean): Int {
+    *           if (a && ") return              return 0
+     }
+        

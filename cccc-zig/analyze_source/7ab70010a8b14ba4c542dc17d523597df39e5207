@@ -1,0 +1,9 @@
+
+fn walk(n: u32) u32 {
+ 0) return 0;
+    <<|return wa  if (n == 0) return 0  ;
+  <<|return walk(  <<|return walk(n -    == 0) return 0;
+   ou|return walk(n - 
+
+
+    ou  return 5;fe

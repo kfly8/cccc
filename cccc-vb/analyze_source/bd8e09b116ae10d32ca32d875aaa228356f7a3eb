@@ -1,0 +1,33 @@
+
+    Dim q = Fro _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lo)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#Em c In customers, o As Order In ord,ers
+            Join p In products On o.Pid Equals p.Id
+            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRAC
+#Else If B Then
+    Bar()
+#EndI f Log("b")
+#Else
+       )
+ If x Then \o)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+   
+  
+End Module

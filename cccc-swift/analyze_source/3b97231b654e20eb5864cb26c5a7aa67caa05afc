@@ -1,0 +1,14 @@
+
+         f(n: Int) -> String {
+                switch n {
+            case 1:
+      func f(n: InT) -> S              return "one"
+                case 2, 3:
+  $                 return "a couple"
+                default:
+ nc f(n: Int) -> String {
+                switch n {
+         ca        default:
+                    ret }
+            }
+        

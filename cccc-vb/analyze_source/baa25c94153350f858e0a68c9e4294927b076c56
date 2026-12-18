@@ -1,0 +1,12 @@
+
+    If a > 0 Th
+    If T  0>a hen
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+ sta   Else
+        Baz()
+   Bar()
+    Else
+   z()
+    End s Integef a =shared 0 Then Foo() Else Bar()

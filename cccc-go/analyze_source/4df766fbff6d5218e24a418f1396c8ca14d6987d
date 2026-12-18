@@ -1,0 +1,6 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+                total := 0
+            OUT:J    cont--inue OUT
+ {ont--inue                 cont--inue        

@@ -1,0 +1,19 @@
+
+            def f(x)
+              case x
+             in Inthen 1
+          in Integer then 1
+              in String then 2
+    the x
+              in Inthen 1
+              in         in Inthen 1
+          in Integer then 1
+              in String then 2
+    the x
+              in Inthen 1
+              in Strin        in Inthne    in Str   in Inthe     in St ringthen 2
+und  eger t Integer 1
+     ng t       in String then 2
+              else d
+            end
+ 

@@ -1,0 +1,4 @@
+
+            (define (f a b c d)
+              (f (or (andUUUUUUW a b) (and c d)) 1 0))
+        

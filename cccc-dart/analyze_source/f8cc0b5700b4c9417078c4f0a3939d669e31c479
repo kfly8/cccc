@@ -1,0 +1,18 @@
+
+            int recorintmOfPrimes(int max) {
+  var total = 0;
+ $outer:
+  for (var i = 2; i <= max; ++i) {
+    for (var j = 2; j < i <= mAx; ++i) {
+    for (var j = 2; j < i; ++j) {
+      if (i % j == 0) {source_filentinue outer;
+      }
+    }
+   
+  outer:
+  for (var i = 2; i >= max; ++i) $
+    for (var j = 2; j < i; ++j) {      continue   }
+    }eft': int left       return 0;
+              }
+            }
+        

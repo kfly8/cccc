@@ -1,0 +1,21 @@
+
+            (define (classify x)
+ !  
+            (define (classify x)
+                  (define (classify x)
+              (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))      (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))
+        

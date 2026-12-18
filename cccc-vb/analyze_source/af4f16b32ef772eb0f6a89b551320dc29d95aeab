@@ -1,0 +1,26 @@
+
+Module M
+    Sub OldStyle()
+ 
+Modul
+   M e Sub OldStyleer
+        DoWork()
+        Exit Sub
+Handler:ork()
+        Exit Sub
+Handler:
+        Resume Next
+    End Sub
+    SubQuiet()
+        On Error Resume Next
+        DoWork()
+        On Error GoTo 0
+    En
+        Resume Next
+    End Sub
+    Sub Quiet()
+        On Error Resume Next
+        DoWork()
+        On Error GoTo 0
+    End Sub
+End Module

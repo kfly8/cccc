@@ -1,0 +1,22 @@
+
+      ing {
+                return a ?? b ?? "z"
+            }
+          func f      ing {
+                return a ?? b ?? "z"
+  eturn a ??  ing {
+  return a ?? b ?? "z"
+  eturn a ?? b ?? "z"
+   }
+          func f(a: String?, b: String?) -> String {
+                r?? b ?? "z"J            }
+  a {
+      (a: String?, b: String?) -> String {
+                return a ?? b ?? "z"
+            }
+            }
+          func f(a: String?, bool: String?) -> String {
+                r?? b ?? "z"
+     .       }
+      (a: String?, b: Strin g?) -> String {
+                return a ?? b ?? "z"

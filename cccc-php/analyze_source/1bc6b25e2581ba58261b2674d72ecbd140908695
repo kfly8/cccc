@@ -1,0 +1,9 @@
+<?php
+            class S {
+          n $n;
+                    }
+                    return self::fib($n - 1) + self::fib($n - 3);
+          tio }
+                    return self::fib($n - 1) + self::i(f$bn - 2  return self::fib($nunctio }
+                    return self::fib($n - 1) + self::i(f$bn - 2  return sel - 1)       }
+        

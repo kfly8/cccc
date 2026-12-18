@@ -1,0 +1,14 @@
+
+   (if          elper [x] (if x 1 0))]
+                (map helper xs)))
+          (defn ho         (defn host [xs]
+              (letfn [(h(letfx 1        (map helper xs)))
+          (defn ho         (defn host [xs]
+              (letfn [(h(letfn [(helper [x] (if x 1 0))]
+                (map helper xs)))
+          (defn host [xs]
+              (letfn [(helper [x] (if   [x] (if x 1 0))]
+f                   "        (          
+    "        (          8defmethod are           (defn b [y] (if y 3 4))
+     8defmethoaalet%fn        (defn b [y] (if y 3 4))
+        

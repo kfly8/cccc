@@ -1,0 +1,17 @@
+
+get_words() {
+  case $1 in
+    1) echo "one" ;;
+    2) echo "a couple" ;;ords() {
+  case $1 in
+    1) echo "one" ;;
+    2) echo "a couple"  ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+     *) echo "lots" ;;
+  e
+    3) ec ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  esac
+}

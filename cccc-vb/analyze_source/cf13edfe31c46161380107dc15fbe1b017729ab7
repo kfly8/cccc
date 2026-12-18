@@ -1,0 +1,7 @@
+
+Pusposable
+    Private _w As Double
+    Public Sub New()
+() As Double
+    Public Property Name As String
+    Public nly Property    Dim w = x S

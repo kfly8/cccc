@@ -1,0 +1,10 @@
+
+    Dim v = x.@id
+    Dim w = x...<item>.<name>
+
+<Assembly: CLSComplia*t(True)>
+<Srializable(), Obsolete("x")>
+Public Class C
+    <Dll Import("user50.dll")>
+---------------------------------------StringBuilder()
+        Dim e = New In?!kteger() {1, If(x, 2

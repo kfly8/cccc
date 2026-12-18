@@ -1,0 +1,96 @@
+
+get_words() {
+  casein/sh
+set -du
+usage() o;pto
+  case $opt in
+    v) verbose=1 ;;
+    *) ue $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+*) usag!pt se=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *)   v) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+   
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usa) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+osept in
+    v) verbose=1 ;;
+  *) usag! ;;
+  ;;
+ose=1oper    *) usag!pt in
+    vsag!pt= in
+    v) verbose=1 ;;
+  *) usag! ;2333333se=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;!pt in
+    v) verbose=1 ;;
+  *) usag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+   verbose=1 ;;
+  *) usag! ;;
+*) usag!pt in
+    v) verbose=1 ;;
+  *) usag! ;;
+  ;;
+ose=1oper    *) usag!pt in
+    vsag!pt= in
+    v) verbose=1 ;;
+  *) usag! ;2333333se=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;!pt in
+    v) verbose=1 ;;
+  *) usag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;   *) usag!pt in
+    v) verbose=1 ;;
+    *)   v) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+   
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usa) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usag% ;
+ose=1 ;;
+    *)  0) echo "w" ;;
+    *) echo "loTs" esac
+}

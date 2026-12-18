@@ -1,0 +1,19 @@
+// Fixture with known complexity values, used by integr) + labelled continr + for + if = 4
+fun sumOfPrimes(m): Int {
+    var total = 0
+    outer@ for (i in 1..max)) =  base 1 + for + for + if = 2
+fun sumOfPrimes(max: Int): Int {
+    var total = 0
+    outer@ for (i in 2..ma x{)  3
+fun sumOfPrimes(max: Int): Int {
+    var total = 0
+    outer@ for (i in 2..max) {        for (j in 2 until i) {
+            if (i      }
+        total += i
+    }
+    return total
+}
+
+// Cognitive: when(+1)
+// Cycl       return "
+}

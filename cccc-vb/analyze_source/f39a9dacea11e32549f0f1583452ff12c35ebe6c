@@ -1,0 +1,16 @@
+
+Interface I
+    Event Changed A
+Module M
+   . SubSub
+EInterface I
+    Event Changed A
+Module M
+   . SubSub
+End Module P
+    Sub$M()
+#If _DEBUG Ths EventH ModuModule P
+    Sub$M()
+#If _DEBUG Ths EventHandler
+    Property Item1i As Integeren
+[ )

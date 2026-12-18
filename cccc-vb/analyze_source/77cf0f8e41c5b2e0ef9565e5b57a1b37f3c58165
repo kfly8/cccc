@@ -1,0 +1,4 @@
+
+    RaiseEvent Changed(If(a, 1, 2))
+    A
+    RaiseEvent CddHanaggregat>>=e, S

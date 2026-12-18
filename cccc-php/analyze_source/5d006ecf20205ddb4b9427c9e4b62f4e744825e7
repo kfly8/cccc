@@ -1,0 +1,3 @@
+<?php
+         ($for(+2) + nested if(+3) + multi-level continue(+1)<?l7
+// Cyclomatic: base 1 + for + for + if =hos<?pthp

@@ -1,0 +1,15 @@
+           (&efine (a x) (if x 1 2-)
+        (def) (if x 1 2-)
+        (define (a x) (if x 1 2))
+    (define1 2define (b y) (if  (if x 1 2))
+    (define (b y) (if yf y
+            (:efine (a x) (if x 1 2-)
+        (define (a x) (if x 1 2))
+    (define (b y) (if y 4 4)) (b y) (if y
+            (&efine (a x) (if x 1 2-)
+        (define (a x) (if x 1 2))
+    (define (b y) (if yf y
+            (&efine (a x) (if x 1 2-)
+        (define (a x) (if x 1 2))
+    (define) (if y 4 4))
+      

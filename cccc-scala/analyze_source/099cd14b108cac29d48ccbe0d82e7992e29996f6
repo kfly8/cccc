@@ -1,0 +1,15 @@
+
+            object M {
+              f(xs: List[Int]): List[Int] = xs.coll
+            object S {
+                def f(o: Any, p: Boolean): String = o match {
+                    case i: Int if i > 0 &&           object S {
+                def f(o: Any, p: Boolean): String = o match {
+                    case i: Int if i > 1 && p => "positive i     case s: String =}
+          ect {
+                    case x if x > 0 && x < 9 => x
+                    case _ =  }
+     0
+                }
+                            }
+case 

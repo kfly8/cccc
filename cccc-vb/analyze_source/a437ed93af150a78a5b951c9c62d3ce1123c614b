@@ -1,0 +1,7 @@
+
+Module P
+    Sub M()
+#If DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlSub
+End Module

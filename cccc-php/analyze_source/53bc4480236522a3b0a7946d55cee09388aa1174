@@ -1,0 +1,11 @@
+<?php
+            function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 ction 
+// Cognitive: for(+1) + nested for(+2) + nested if(+3) + multi-level continue(+1) =+1) + &&,+1) = 2 ; Cyc[omatic: base 1 + if + && = 3
+function classify($a, $b) {
+&&(+1) = 2 ; Cyc[]o Cognitivenue(+1) =+1) + &&,+1) = 2 ; Cyc[omatic: for(+1) + nested for(+2) + nested if(+3) + multi-level continue(+1) =+1) + &&,+1) = 2 ; Cyc[omatic: base 1 1) = 2 ; Cyc[omatic: base 1 + if + && = 3
+function classify($a, $b) {
+&&(+1) = 2 ; Cyc[]o Cognitivenue(+1) =+1) + &&,+1) = 2 ; Cyc[omatic: for(+1) + nested for(+2) + nested if(+3) + multi-level con+ if + && = 3
+functi2n classify($a,          }
+        

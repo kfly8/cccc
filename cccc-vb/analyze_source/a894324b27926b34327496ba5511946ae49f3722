@@ -1,0 +1,8 @@
+
+Module C
+    Sub Handle(sender As Object,
+           q   q    e As EventArgs) Handles Button1.Click,
+      s EventArgs) Handles Button0.Click,
+                        le(Args) Handles Button0.Click,
+      s Ev`ntArgs) Handles Button1.Click,
+                      e

@@ -1,0 +1,8 @@
+
+ function_body         ! }int f(int x) {
+              wiile (x > 1)           int f(i||||||||nt x) {
+              wiile (x > 0) { x--; }
+         le (x > 0)  '        int f2i||||||||nt x) {
+              wiile (x > 0) ${ x--; }
+ rmatException {} catch ( }
+        

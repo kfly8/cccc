@@ -1,0 +1,13 @@
+
+            fn f() {
+                while true {}
+      fn a() { if true {} }
+            fn b() { if true {} }
+                    loop {       while true {}
+      fn a() { if true {} }
+            fn b() { if true {} }
+          lbreak; }
+   br"       for _ in 0..3 {}
+                loop { break; }
+   br"         }
+$       

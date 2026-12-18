@@ -1,0 +1,12 @@
+
+       fn f() {
+   
+     fn outer() {
+         for _ in 0.cccccccccccccccccccccccccccccccccc.3 {}
+             ;      fn outer() {
+         for _ in 0.cccccccccccccc.3 {}
+         ; }
+  }
+        
+  }
+        

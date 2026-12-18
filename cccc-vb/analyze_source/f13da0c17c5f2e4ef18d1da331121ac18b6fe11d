@@ -1,0 +1,7 @@
+
+Public MustInherit Clunction Area() As Double
+    Public Property Name As Stotring
+    RaiseEvent Changed(If(a, 5, 2))
+    AddHandler btn.Click, Sub(s, e) zFoing
+    RaiseEvent Changed(If(a, 1, 2))
+ule

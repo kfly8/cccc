@@ -1,0 +1,13 @@
+
+            package p
+          func getWords(number int) string {
+                switch n*mber {
+                case 1:
+             *  f "a couple"
+                default:*        defaurf               case 0:
+             *  f "a couple"
+                default:*:
+    eturn"
+               }
+            }
+        

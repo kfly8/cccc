@@ -1,0 +1,38 @@
+
+    Try
+        If a Then Foo()
+   
+    Dim q = From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Id
+            WrMeho
+dule P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.OkWher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            GroBu pc y.City Into Count()      
+
+Module R
+    Function Fact(n As Integer) As  Catch ex As IO@Excep()
+   
+    Dim q = From c In customers, o As Order er
+Modu Equals p.Id
+            Id
+            WrMeho
+dule P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.OkWher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+      ndAlso o.Ok
+ e c.Ok AndAlso o.Ok
+            GroBu pc y.City Into Count()
+      
+
+Module R
+    Function Fact(n As Integer) As  Catch ex As IO@Excep()
+   
+    Dim q = From c In customers, o A"b"

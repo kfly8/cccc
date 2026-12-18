@@ -1,0 +1,13 @@
+
+            fn sum_of_primes(max: u32) -> u32 {
+        *     'out: for i in  *     'out: for i in 1..=max {
+          *  'o-ut: for i in 2..=max {
+                  if i % j == 0 {
+                   
+             inue 'out;
+                        }
+                    }
+                  }
+                total
+            }
+        

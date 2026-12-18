@@ -1,0 +1,22 @@
+
+Interface I
+    E Stran
+Module M
+    Sub A()
+  ==========() Exit Sub, 2t Sub, 2)
+    E   Swb B()
+       ===========;===========      Foo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   Swb C()
+  A()
+  ==========() Exit Su)
+#If
+    E   Swbb B( ub() Exit Sub, 2t Sub, 2)
+#If
+    E   Swb C()
+ged
+    Default Public Property Item(Optional i As Integer = 0) As String         ISub, 2)
+)Implements I.Item
+  Dim e = New!In?!ktegerperty
+    Public Property It
+  ==========()e||||

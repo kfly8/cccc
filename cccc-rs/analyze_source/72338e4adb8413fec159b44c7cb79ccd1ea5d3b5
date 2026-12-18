@@ -1,0 +1,10 @@
+
+            fn f(a: bool, b: bool) {
+                   if a {} else if b {} else {}
+             impl C { fn method(&self) {} }
+           if b {} else {}
+             impl C { fn method(&self) {} }
+          if a {} else if b {} else {}
+     if a {} else if b {} else {}
+            }
+        

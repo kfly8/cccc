@@ -1,0 +1,6 @@
+
+       package p
+            func importf(ch chan int) {
+                select {
+          case v <-ch:
+            select       

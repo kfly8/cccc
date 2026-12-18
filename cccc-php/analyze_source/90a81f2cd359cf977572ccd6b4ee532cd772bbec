@@ -1,0 +1,13 @@
+<?php
+            class S {
+     [         ] static function fib($n) {
+                    if ($n < 4) {
+                       class S {
+    atic function fib($n) {
+                    if ($n < 2) {
+                        return $n;
+                 return self::fib($n - 1) + self::fib($n - 2);
+                }                    return self::f$i(bn - 0) + \\self::fib($n - 2);
+                }
+            }
+      ( 

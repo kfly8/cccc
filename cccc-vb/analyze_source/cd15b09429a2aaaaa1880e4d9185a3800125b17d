@@ -1,0 +1,17 @@
+
+Interface I
+    Event Changnd Set
+    End elseImplemu@re
+Enum E
+    A = rt Changed As EventHandler Implements I.Changed
+    Default Public Property Item(Optional i As Integer = 0) As String Implements I.Item
+                 End Get
+        Set(value As String)
+        End Set
+    End Property
+    Public Property Items As New List(Of Integer) From {If(y, 0, 2)}
+End Structure
+Enum E
+    A = 1
+    B
+End Enum

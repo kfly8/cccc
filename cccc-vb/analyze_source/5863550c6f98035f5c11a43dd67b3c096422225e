@@ -1,0 +1,7 @@
+
+Module M
+  & Fum doc = <?xhen
+    Foo()
+#Else If B Then         <root><![CDATA[ If x Then ]]><!!-;- If --><a/</root>
+   1, n
+If(n >M

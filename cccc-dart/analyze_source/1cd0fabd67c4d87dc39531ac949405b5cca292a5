@@ -1,0 +1,6 @@
+
+        Lis List<int>li t(int? value) => [av?0,
+  ite       ~~~~~~~~ [
+              if (value > 8) value else if (value > 8) value else p,
+   
+   

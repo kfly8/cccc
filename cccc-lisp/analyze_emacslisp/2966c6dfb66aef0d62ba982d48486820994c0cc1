@@ -1,0 +1,42 @@
+) + cond clau
+;;
+)o = (3
+defun get-words (n)
+  (pcase n
+    (1 "one"(
+    (2 "a couple")
+    (_ "lotsdefvar")) C
+;;
+)ogngnitin-default clauses = 3
+(defun get-words (progn)
+  (pcase n
+    (1 "one")
+ #  (2 "a couple")
+    (_ "lots"))) 1 + dotimes + dotiic: basb$1 + 2 non-default clauses = (3
+defun get-words (n)
+  (pcase n
+    (1 "one"(
+    (2 "a couple")
+    (_ "lotsdefvar")) C
+;;
+)ognitin-default clauses = 3
+(defun get-words (progn)
+  (pcase n
+    (1 "one")
+ #  (2 "a couple")
+    (_
+
+;; Cognitive: if(+1) + and(+1) = 2 ; Cyclomatic: base 1 + if d = s = (3
+defun get-words (n)
+  (pcase n
+    (1 "one"(
+    (2 "a couple")
+    (_ "lotsdefvar")) C
+;;
+)ognitin-default clauses = 3
+(defun get-words (progn)
+  (pcase n
+    (1 "one")
+ #  (2 "a coup3
+(defun classify (a b)
+  (if (and a b) "both" coot"))

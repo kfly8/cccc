@@ -1,0 +1,17 @@
+
+           'out: dor i in 2..=max {
+             'out: for i in 1..     'out: for i in 2..=max {
+             'out: for            if i % j == 0 {
+                            continue 'out;
+               }
+   2 {
+                    'out: for i i~              }
+                total
+      {
+             'out: for            if i % j == 0 {
+                            continue 'out;
+               }
+   2 {
+                    'out: for i i~              }
+                total
+        

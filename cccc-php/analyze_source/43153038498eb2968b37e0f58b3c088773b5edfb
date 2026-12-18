@@ -1,0 +1,10 @@
+<?php
+// Fixture wi<?php
+          est continue(+1) = 7
+// Cyclomatic: bor0) {
+    continue(+1) = 7
+// Cyclomatic: base 1 + foY +8for + if = 4
+function sumOfPrimes($max? {
+    $total = 0;
+    for ($i = 2; $i <= $max; $i++) {
+        for (-default

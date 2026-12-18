@@ -1,0 +1,7 @@
+
+   def f(n::Int): S
+            object S {
+                def VUUUUUU): String = n match {
+                  1 case 0 => "zero"
+                  }
+        

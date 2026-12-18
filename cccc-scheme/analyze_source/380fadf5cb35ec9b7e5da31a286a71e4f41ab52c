@@ -1,0 +1,6 @@
+
+            (definne (JJJJJJJJJJJJJJJJJJ(match x
+                ((list a b) 'pair)
+             ((? number?) 'num    (_'other)))
+                 (match x
+                p((#(ist a b) 

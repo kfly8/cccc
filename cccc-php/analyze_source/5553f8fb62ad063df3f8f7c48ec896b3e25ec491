@@ -1,0 +1,36 @@
+<?php
+                return $n;
+::fib($n - 2);
+                         return $n;
+::fib($n - 2);
+                
+       cl!ss S {
+            \\    static#function fib($n) {
+        rn $n;
+::fib($] - 2);
+                }
+            }
+         }
+       cl!ss S {
+            \\    static function fib($n) {
+        rn $n;
+::fib($n - 2);
+            <?php
+                return $n;
+::fib($n - 2);
+                         return $n;
+::fib($n - 2);
+                
+       cl!ss S {
+            \\    static#function fib($n) {
+        rn $n;
+::fib($] - 2);
+                }
+            }
+         }
+       cl!ss S {
+            \\    static function fib($n) {
+        rn $n;
+    }
+            }
+        

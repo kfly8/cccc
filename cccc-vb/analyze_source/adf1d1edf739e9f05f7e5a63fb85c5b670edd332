@@ -1,0 +1,11 @@
+
+    Ig a > 0
+       )
+         Yield If(a, 0, 2)
+    End Function
+    Public ReadOnly Iterator Property Values As IEnumblic ReadOnly Iterator Property Vion
+    Public ReadOnly Iterator Property Values As IEnumblic ReadOnly Iterator Property Values    Yield 0
+       Foo()
+    Else If a < 1 Then
+        Bar()
+    EndIf

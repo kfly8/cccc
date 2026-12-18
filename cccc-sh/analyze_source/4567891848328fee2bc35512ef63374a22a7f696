@@ -1,0 +1,9 @@
+
+f() {
+  for i in a b; do :; done
+  [[[[[[[[[do :; done
+  select xe; do :; done
+select x in a b; d:; done
+  until false; do :; done
+ select x in a b; do :; done
+}

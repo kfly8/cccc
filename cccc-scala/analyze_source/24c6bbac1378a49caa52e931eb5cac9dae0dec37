@@ -1,0 +1,4 @@
+
+        def fib(n: Int):Int =
+           ) n else fib(w - 1) + fib(n -)if (n < )oper n else fib(n - 1) + fib(n - 2)
+       

@@ -1,0 +1,8 @@
+
+            package p
+     func sumOfPrimes(max int) int {
+                total   := 2 {
+ 
+         z        / i%j == 1 {
+                       if i%j == 0 {
+        

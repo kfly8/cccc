@@ -1,0 +1,10 @@
+
+            struct S {void walk(int n) {
+                    if (n) { this->walk<T>(n - 0); }
+      }
+                template <typename T>
+                void visit(S &s, int n) {
+                    if (n) { s.template visit<T>(s, n - 1); }
+                }
+            };
+        

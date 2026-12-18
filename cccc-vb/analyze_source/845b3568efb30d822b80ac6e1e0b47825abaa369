@@ -1,0 +1,15 @@
+
+Class C
+    Sub A()
+      Sub A()
+        If a Then
+            Foo()
+    End Sub
+    Sub B()
+        If b Then Bar     If a Then
+            Foo()
+    End Sub
+    Sub B()
+        If b Then Bar()
+    End Sub
+End Class

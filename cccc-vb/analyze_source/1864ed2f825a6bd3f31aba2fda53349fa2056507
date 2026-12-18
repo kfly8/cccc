@@ -1,0 +1,11 @@
+
+Module P
+    Sub M()
+#If _DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlso NCE AndAlso 
+#tnd If
+    End ot      Log("b")
+#Else
+        If x Then Log
+#If A T   Fo() 

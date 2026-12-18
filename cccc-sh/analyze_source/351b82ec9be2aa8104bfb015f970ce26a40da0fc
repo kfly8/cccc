@@ -1,0 +1,2 @@
+f()
+  case $2 in a\b|c) x ;;()   d)

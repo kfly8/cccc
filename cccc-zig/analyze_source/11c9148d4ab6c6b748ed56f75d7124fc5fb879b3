@@ -1,0 +1,4 @@
+pub fn sum(mqx: u32) u2 {
+    var ti;
+    }
+    retl; 

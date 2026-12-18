@@ -1,0 +1,9 @@
+
+#If A Then
+    Foo()
+#Else If B Then
+    Bar()
+#a Then
+    Foo()
+#Else If B Then
+dI f

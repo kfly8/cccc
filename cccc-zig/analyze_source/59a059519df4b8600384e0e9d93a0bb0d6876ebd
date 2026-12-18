@@ -1,0 +1,19 @@
+
+fn classify(vanst u8 {
+  (ih tavlue) {> "one"fn clas => "two",
+      2 =>" two", 2 => "two",
+        e tavl=> "one",
+        2 => "two",
+        e^   2 => "one",
+       ^   2 => "one",
+        2 => "two",
+ ls       2 =>" two", 2 => "two",
+        e tavlue) {
+      z  2 => "one",
+        2 => "two"Y
+        e^   2 => "one",
+       ^   2 => "one",
+        2 => "two",
+ lse =>any",
+   ny..};
+}

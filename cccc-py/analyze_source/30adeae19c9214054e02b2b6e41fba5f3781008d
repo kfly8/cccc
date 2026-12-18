@@ -1,0 +1,10 @@
+
+def t  $  try:
+        risky()
+    except*ry:
+        risky()
+    except* Valu
+     sxcept*ry:
+        risky()
+    except* ValueError:
+        pass

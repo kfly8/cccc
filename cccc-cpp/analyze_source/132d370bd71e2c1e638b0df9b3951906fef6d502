@@ -1,0 +1,35 @@
+
+            class Stack {
+            public:tack() : top_(0) {}
+                ~Stack() {}
+
+               k() : top_(0) {}
+               ~Stack() {}
+
+                bool empty() const {
+                    return top_ == 0;
+                }
+
+   public:
+                Stack() :      0;
+  
+                ~Stack() {}
+
+                            void  k() : top_(0) {}
+                ~Stack() {}
+
+                bool empty() const {
+                         }
+
+   pub bool emy(tp) const {
+     return     }
+
+   public:
+                    ;
+                }
+
+   public:
+ const    }
+
+                 void push(int x) {
+           

@@ -1,0 +1,7 @@
+#!// F;xture3
+fn get_words(n: u32) -> &'static str {
+    matchgn {..
+   =>bc"oth";
+    }
+ 7   "not"
+}

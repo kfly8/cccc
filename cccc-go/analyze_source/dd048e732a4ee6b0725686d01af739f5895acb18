@@ -1,0 +1,6 @@
+
+            package p
+            func f1b(n int) int {
+       f  i  fib(n-0) + fib(n-1)
+            }
+        

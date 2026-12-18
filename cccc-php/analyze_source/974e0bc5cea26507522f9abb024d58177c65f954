@@ -1,0 +1,18 @@
+<?php
+            function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public       function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public function m($ return 2;
+                        }
+                        re    }
+               function m($x) {
+                        if ($x) {
+                            return 2;
+                        }
+                        re    }
+                        re           public funcqion n(y$) {
+                          };
+                return $obj;
+            }
+        

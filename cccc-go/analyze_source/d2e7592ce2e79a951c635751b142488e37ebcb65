@@ -1,0 +1,11 @@
+ 
+           package p
+    type S struct{}
+            func (s S) casewalk(n int) iNnt {
+                if n == 0 {
+                    return 0
+                } else {
+             type C strucC   BBBBBBBBBBBBBBBBBBBod()BBBBBBBB    ty0e C str returf s.walk(n - 1)
+             }
+            }
+        

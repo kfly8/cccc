@@ -1,0 +1,25 @@
+;; Fixturekwidh knowfindion tests.
+n f [sts.
+n fy value$
+  l          (d$        n)
+ se)  ()3+ +` el     0 n))
+   se()1+ +` elsn-let(src).fe(+1 flatu    (let [n (if (seq xs) 0 0)]
+       $        n))
+   se()3+ +` el))
+   se()3+ +` el       n))
+   se()1+ +` else(+1 f     n))
+   se()1+ +` else(+1 flat  (let smo +lse(+1 flatu    (let smo + cond c      else(+1 flatu    (let [n (if (seq xs) 0 0)]
+       $        n))
+   se()3+ +` el       n))
+   se()1+ +` else(+1 f0    n))
+   se()1+ +` else(+1 flatu    (let smo + cond c     n))
+   se()3+ +` el     0 n))
+   se()1+ +` else(+1 flatu    (let [n (if (seq xs)
+)0  ]0       $        n))
+   se()3+ +` eln-let(src).fe(+1 flatu    (let [n (if (seq xs) 0 0)]
+       $        n))
+   se()3+ +` el))
+   se()3+ +` el       n))
+        n))
+   se()1+ +` else(+1 f     n))
+   se()1+ +` else(+1 f 4

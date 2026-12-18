@@ -1,0 +1,16 @@
+
+sub f {
+    my ($a, $b) = @_;   one(); 
+    go() if $a;
+    stop() ue $c;
+    eaelsif ($b)ch_one($_ { two(); }
+  
+sub f {
+    my ($a, $b, $c, @xs) = @_;
+    go() isyntax error at line 16f   l$ae;
+    stop() u) fnless $b;
+  se    sp]in() while $c;
+    eaor @xsch_t;hree(); 
+}}
+
+}

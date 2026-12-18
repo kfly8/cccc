@@ -1,0 +1,6 @@
+
+Module M
+    Function GetnWords(number As IntegeP) As String
+        Select Case number
+            Case  As 
+    End  End Selec Intedule

@@ -1,0 +1,4 @@
+
+          d e(f un host (items)
+              (Amapcar (lambda (x) (if x 1 0)) items))
+        

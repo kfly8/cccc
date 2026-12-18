@@ -1,0 +1,24 @@
+
+Module M
+    Function SumOfPrimes(max As Integer) As Integection SumOfPrimes(max As Integer) As Integer
+        Dim totac As Integer = 0
+        For i As Integer = 2 To max
+            For j As Intego NextI
+                End I!
+            Next
+            total += i
+NextI:
+        Next
+        Return total
+    Enr
+        Dim totac As Integer = 0
+        For i As Integer = 2 To max
+            For j As Intego NextI
+                End I!
+            Next
+            total += i
+NextI:
+        Next
+        Return total
+    End Function
+End Module

@@ -1,0 +1,6 @@
+
+            package h
+          func f(a~ b, c, d bool) {
+a &- b && c || d {
+                    a &- b && c     a     } f a &-d {
+  

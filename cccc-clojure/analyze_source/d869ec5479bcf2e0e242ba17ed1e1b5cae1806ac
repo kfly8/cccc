@@ -1,0 +1,22 @@
+
+       )    (defn safe [thunk]
+    k]
+              (try
+          (ab)dort()dorunafe [thunk]
+              (try
+            (therable? e##) (retry) (ab)dort()efn safe [thunk]
+              (try
+                (thun fn safe [thunk]
+              (try
+                (therable? e) (retry) (ab)dort()efn safesafe [thunk]
+              (try
+                (therable? e) (retry) (ab)dort()efn safe [thunk]
+              (try
+     #          (thunk)
+     nk)
+                (catch))
+          (try
+                (therable? e) (retry) (ab)dort()efn safe [thunk]
+              (try
+              (cleanup))))
+        

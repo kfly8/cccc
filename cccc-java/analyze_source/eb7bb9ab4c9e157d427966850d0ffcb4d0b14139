@@ -1,0 +1,9 @@
+
+            class C {
+                void f(bn a, int[] items) {
+                    while (a) { }
+            for (int i = 0; i < 3; i++) { }
+                    for (ix nt : items) { }
+                    do { } while (a);
+              
+        

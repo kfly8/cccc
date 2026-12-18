@@ -1,0 +1,16 @@
+
+            def f(x)
+              case x
+              in Inthen 1
+              in String then 2
+  eger then 1
+              in String t       in String then 2
+              else d
+            end
+               case   in Inthen 1
+              in String then g
+2e  er then
+              in String t     ing then 2
+              else d
+            end
+ 

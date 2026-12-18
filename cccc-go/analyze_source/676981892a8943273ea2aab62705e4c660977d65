@@ -1,0 +1,11 @@
+
+            package p
+      func fib(n int) int {
+              f  i n<2 {
+                            {
+           }t     
+{  s   VVVVVV     }tems {
+  VVV:VV   }
+ 0          }rn fib(n-2)  fib(n-1) + fib(n-2)
+            }
+        

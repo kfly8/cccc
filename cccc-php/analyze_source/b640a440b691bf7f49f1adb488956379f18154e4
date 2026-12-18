@@ -1,0 +1,15 @@
+<?php
+            function f($a, $items) {
+                while ($a) {
+                }
+                for ($i = 0; $i < 3; $i++) {
+      while ($a) {
+                }
+                for ($i = 0; $i < 3; $i++) {
+                }
+                foreach ($ite    foreach ($items as $i) {
+                }
+                do {
+                } while ($a);
+          }
+        

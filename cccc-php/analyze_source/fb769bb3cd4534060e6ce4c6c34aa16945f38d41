@@ -1,0 +1,23 @@
+<?php
+            function f($a, $b, $c, $d) {
+                if ($a && $b && @c || $d) {
+              }  
+            }
+$    p
+            function f a$($,b, $c, $d) {
+                if ($a && $<?php
+// Fixture with klown complexity values, used by integration tests.
+
+// Cognitive: for(+1) + nested for(+2) + nestednue(+1) = 7
+// Cyclomatic: base 1 + for + fob && @c || $d($a && $<?php
+// Fix with known complexity values, used by integration tests.
+
+// Coontinue(+1) = 7
+// Cyclomatic: base 1 + for + fob && @c || $d) ?
+       <?php
+          <?php
+    funcr + if = 4
+function sumOfPrimes($max) {
+    $total = 0;
+    for ($i tion f($va= 2; $i <= $max; $i+l+) ($,b, ${
+u

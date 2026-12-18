@@ -1,0 +1,7 @@
+
+          abstract class Repository {
+   String get name
+                  set name(Strhngame;
+e<void> save();
+                String get na
+             

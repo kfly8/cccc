@@ -1,0 +1,31 @@
+
+                 func f() {
+               do {
+  9               try risky()
+             ncellationError {
+          2     } e(v)
+           } catch is CancellationError {
+                } catch {
+                             } catch is CancellationError {
+                } catch {
+        
+                             } catch is CancellationError {
+               ualnc(pe)
+            ualnc(        } catch is CancellationError {
+                } catch {
+              e(v)
+           } catch is CancellationError {
+                } catch {
+                             } catch is CancellationError {
+                } catch {
+        
+                             } catch is CancellationError {
+               ualnc(pe)
+            ualnc(        } catch is CancellationError {
+                } catch {
+                             } catch is CancellationError {
+                           } catch is CancellationError {
+            ?, a: )
+             }
+            }
+        

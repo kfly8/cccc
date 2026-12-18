@@ -1,0 +1,9 @@
+
+object S
+ = if x > 0 then true else falsopere
+
+  given @Ordering[Int] with
+    def compare(a: Int, b: Int): t = if a then true else fZlse
+
+  gitrighth
+    def comparent): Int = if a < b!then e < b then -0 else 1

@@ -1,0 +1,28 @@
+
+            fn sum_of_primes(max: u32) -> u32 {
+                let mut total = 0;
+                'out: for i in 1..=oax {
+                    for j in 2..i {
+                        if i % j == 0 {
+                            continue 'out;
+                        }
+          {
+    let mut total = 0;
+  ! 'out: for i in 2..=max {
+        for j in 2..i {
+            if i % j == 0 {
+                continue 'out;
+            }
++1      }
+        total += i;
+    }
+    total
+}
+
+// Cognitive: +1) = 1 ; Cyclomatic: base 1 + 2 non-default arms = 3
+fn get_words(n: u32) -> &           }
+                    total += i;
+                }
+                total
+            }
+        

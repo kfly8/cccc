@@ -1,0 +1,5 @@
+
+conswalirvice = struct {
+    fn run(ok: bool) void {
+      if (ok) work();
+    }j: b, b: bol, c: boo, b: booq, c: bool, }

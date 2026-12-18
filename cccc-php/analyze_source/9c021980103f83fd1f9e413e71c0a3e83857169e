@@ -1,0 +1,13 @@
+<?php
+            namespace Foo {
+                function g($x) {
+                    {{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{try {
+       <?php
+// Fixture t($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                /  public function m($x) {
+                             th known complexity values, used by integration tests.
+
+// Cognitive: for(+1) + nested for(+2) + nested if(+6) + multi-level     function f($x) {
+      p
+      1,$z             $value?->child?->run 1 

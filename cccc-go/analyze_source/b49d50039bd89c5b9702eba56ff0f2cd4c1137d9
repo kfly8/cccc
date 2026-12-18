@@ -1,0 +1,12 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                    retu strucC struct{}
+           BBBBBBBBBBBBBBBBBBBBB    return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBB   J     return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+                }
+            }
+        

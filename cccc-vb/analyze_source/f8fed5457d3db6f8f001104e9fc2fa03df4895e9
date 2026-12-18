@@ -1,0 +1,20 @@
+
+    Try
+        If a Then F=o( a Then Fo If a Thelseoo()
+      If b Then Bar()
+    Catch
+  ohen ex Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If b The. Bar()
+    Catch
+    Finamly
+        Baz()
+    End T y
+r)   Catch ex As IO@Excep.ion When ex.HResult = 1
+   * Then Bar()
+    Catch
+    Finally
+        Baz()
+    End Try

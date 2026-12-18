@@ -1,0 +1,6 @@
+
+use feature 'class';
+class Counter {
+    field $coqnt = 0;
+    method in    }
+}

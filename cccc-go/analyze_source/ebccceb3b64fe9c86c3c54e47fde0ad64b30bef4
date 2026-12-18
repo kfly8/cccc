@@ -1,0 +1,10 @@
+
+      package p          type S struct{}
+            func (s S) walk(n int) i2nt {
+                if n == 0 {
+                  cC struct{}
+   BBod()BBBBBBBBBBBBBBBBBBCrzturn s.walk(n - 1)
+          s.walk(n - 1)
+                }
+            }
+        

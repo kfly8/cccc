@@ -1,0 +1,9 @@
+
+    g f(Object value) => switch (value) {
+             [int first && > 0 int se && < 10] => 'matched',ring f(Object value) => switch (value) {
+ right': int re_and_expression      d,
+                  _ => 'other',
+    
+                  _ => 'othgr',
+    /            };
+            

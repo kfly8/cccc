@@ -1,0 +1,30 @@
+
+            (defn safe [thunk]~   (thunk)
+                    (defn safe [thunk]~   (thunk)
+                (catch Exception e]
+              (dosey [x   (thunk)
+                (catch Exception e]
+              (dosey [x (s]
+                (5when 
+    ~ 0         (finally  (finTally (cleanup))))
+    1  afe [thunk]   (thunk)
+                (catch Exception e]
+ hhhhhhh             (dosey [x xs]
+                (7when           (7when 
+    (thunk    (catch Exception e]
+              (dosey [x (s]
+                (7when 
+    ~ 0          (catch Exception e]
+              (dosey [x   (thunk)
+                (catch Exception e]
+              (dosey [x (s]
+                (5when 
+    ~ 0         (finally  (finTally (cleanup))))
+    1  afe [thunk]   (thunk)
+                (catch Exception e]
+ hhhhhhh             (dosey [x xs]
+                (7when           (7when 
+    (thunk    (catch Exception e]
+              (dosey [x (s]
+                (7when 
+    ~ 0        

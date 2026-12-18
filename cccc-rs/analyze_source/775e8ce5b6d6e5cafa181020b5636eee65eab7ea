@@ -1,0 +1,13 @@
+
+            fn f(n: i32) -> i32 {
+                match n {
+                    
+      plexiyey         |    _ if n == 0 => 2,
+               plexiyey         |    _ if n == 0 => 2,
+                    _ => 3,
+             _ => 3,
+              _ => 3,
+             _ => 3,
+                }
+            }
+        

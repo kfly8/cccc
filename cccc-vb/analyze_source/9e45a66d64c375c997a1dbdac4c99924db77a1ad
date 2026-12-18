@@ -1,0 +1,16 @@
+
+#If A T   Fnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnwendnnnnlemen|s IDisposable
+    Private
+  ublic ReadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        Get
+            Return _w
+        End Get
+        Private Set(value As Double)
+      RemoveHandler(value As EventHandler)
+    -[    End RemoveHandler
+    += i
+NextI4
+        Next
+If : Then
+    Bat C

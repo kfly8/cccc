@@ -1,0 +1,19 @@
+<?php
+            function a($x) {
+                if ($x) {<?php
+            function a($x) {
+                if ($x) {
+                }
+            }
+            function b($y) {
+          if ($y) {
+                }
+            }
+  
+                }
+            }
+            function b($y) {
+                if ($y) {
+                }
+            }
+        

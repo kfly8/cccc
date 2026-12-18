@@ -1,0 +1,4 @@
+pub r (2.. {
+ for
+ (2..max) |i|    for (2*.i) |j| {     for| s (2..max) |  for (2..i) |j| 
+    

@@ -1,0 +1,5 @@
+f() if a; then b;~ fi) {
+  if a; then   if a; then x
+fi
+  fi
+}

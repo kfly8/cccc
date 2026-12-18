@@ -1,0 +1,5 @@
+
+  Int = o match {
+   0              case Some(x) => x
+              case None => 0
+     }. 

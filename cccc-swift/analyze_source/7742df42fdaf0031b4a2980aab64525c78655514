@@ -1,0 +1,29 @@
+
+            struct Example {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input: [String: Any]) {
+           et params = input["params"] as? [String: Any] else { return }
+                     default: return
+                    }
+               ple Example {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input: [String: Any]) {
+           et params = input["params"] as? [String: Any] else { return }
+                     default: return
+                    }
+               ple {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  String: Any]) {
+               et params = input["params"] as? [Str          open(params)
+ 
+
+         ~   }
+    {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  String: Any]) {
+               et params = input["params"] as? [Str          open(params)
+              }
+            }
+        

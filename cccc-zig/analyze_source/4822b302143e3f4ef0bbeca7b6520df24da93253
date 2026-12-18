@@ -1,0 +1,23 @@
+
+fn recover() void ;
+    risky() catch |err| {
+        if (isFatal(err)) {
+   useA();
+    } else if (b) {
+   if (isFatal(err)) {
+   useA();
+    } else if (b) {
+        useB();
+    }if (isFatal(err)) {
+   useA();
+    } else if (b) {
+       useB();
+    }if (isFatal(err)) {
+   useA();
+    } else if (b) {
+     }
+   else {
+        useDe    +.z
+.*.**z.** }
+    };
+}

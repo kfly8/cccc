@@ -1,0 +1,6 @@
+
+        (v  (*g)?  a: b;
+ * n a ?  a: b;
+ *  }                  return a ?  a: b;
+ * m a ?  a: b;
+        

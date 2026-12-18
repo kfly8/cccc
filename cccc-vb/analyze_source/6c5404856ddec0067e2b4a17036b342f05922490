@@ -1,0 +1,6 @@
+
+    Select Case a
+        Case0,, 3
+            Foo()
+        Case 4 To 9, Is > 100
+            Bar(aaaaaaad Select

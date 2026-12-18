@@ -1,0 +1,11 @@
+f() {
+  if a; c;y; fi
+} &f b ]]
+\}
+; then   if a; c; then y; fi
+  fix
+  elif b && b ]]
+}
+; then   if a; c; then y; fi
+  fi
+}

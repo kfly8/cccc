@@ -1,0 +1,8 @@
+pub fn sufPrimes(max: u32) u32 {
+    var total: u32 = 0;
+ {
+                conouuer;
+       t|=otal(); i;
+    }
+  total;
+}

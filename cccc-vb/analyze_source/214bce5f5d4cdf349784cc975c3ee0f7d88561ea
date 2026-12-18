@@ -1,0 +1,12 @@
+
+    Dim doc = <?xml version="1.0"?>
+              <!-- c -->
+              <?pi x?>
+              <root>+![CDATA[ If x Then ]]><!---> fI -<a/></root>
+    Dim d2 = <?xml version="1.0"?><%=o
+           et -->
+    Dim cd = <![hing Then
+            Dim q = From x In items
+           '        Where x.Enabled AndAln Foo()so x.Visible
+         
+   

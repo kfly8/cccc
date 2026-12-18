@@ -1,0 +1,6 @@
+f()   if a; then x
+  elif b;oen x
+  elif b;kpera  if c; then y; fx
+  r  if c; then y; fi
+ fi
+}

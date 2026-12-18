@@ -1,0 +1,5 @@
+
+            fn f(a: bool, b: bool, c: bol) {
+     { if b { if c+{} } }
+      }
+        

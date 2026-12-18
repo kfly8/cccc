@@ -1,0 +1,16 @@
+pu |j| {
+            if (i % j == 0) {
+                if (i % j == 0) {
+                continue :outer;
+    al += i;
+    }
+          continue :outer;
+if (i % j == 0) {
+                continue :outer;
+    al += i;
+    }
+          continue :outer;              total +=r;
+    al += i;
+    }
+ tal;
+}

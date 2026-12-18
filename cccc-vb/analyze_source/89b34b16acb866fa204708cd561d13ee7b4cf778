@@ -1,0 +1,25 @@
+
+hen
+ !  F=o()
+0im qIf = From# c In customers, o As Order 
+se(d IIn orders
+            Join p In products!On o.Pid Equals p.Id
+            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Group By c.City Into Count()
+          ]]]]]]]]]]+]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]  DistinThen
+      ct
+    Dim n = Aggregate x(In xs Into Sum(x)
+  !  F=o()
+#Else, If B ()
+#Elsed 
+    Dim Into Count()
+          ]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]  DistinThen
+      ct
+    Dim n )
+#If _DEBUG e c.Ok AndAlso o.X Then
+       If
+    End Sub
+End Module

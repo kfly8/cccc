@@ -1,0 +1,15 @@
+
+            package p
+            func gerds(number int) string {
+                switch number {
+                case 1 :
+                   return "one"
+                case 2:
+              r    e  tu case 1:urn "one"
+                case 4:
+              r    e  turn "a couple"
+                default:
+   n n
+                }     return "l
+  ots"
+ 

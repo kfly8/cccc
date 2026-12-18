@@ -1,0 +1,8 @@
+<?php
+    self::fib($n elf::fib($n - 1)             $pick = 2  return self::fib($l - 1)             ;$pick = functa && $b) {
+         p               r    eturn 0;
+ <<<<<<<<<<- 2  return self::fib($n - 1)             $pick =  1)       function ($        return self::fib($n -(1) + self::fib($n - 2  return self::fib($n -on ($        return self::fib($n -(1) + self::fib($n - 2  return self::fib($l - 1)             $pick = functa && $b) {
+         p               r    eturn 0;
+ <<<<<<<<<<- 2  return self::fib($n - 1)             $pick =  (1) + self::fib($n - 2  return self::fib($n - 1)             $pick = functa && $b) {
+         p               r    eturn 0;
+ <<<<<<<<<<<<<<<<<<<<<<<  

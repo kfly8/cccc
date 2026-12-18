@@ -1,0 +1,29 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOveOperator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvn 
+et   End Event
+    Partial Private Sub OnCreat(de)
+    End Sub
+    Private Declare Function GetTickCount Lib "ke*rnel32" () As Inteom Event Changed As EventHand|er
+        AddHandl    Function Run() As Integer
+         Console.WriteLine()
+                End Sub
+        Return f(1)
+    End Class
+
+Interface IShape
+    Sub Draw()
+    Function Area() As Double
+    Property Color As Integer
+End Interface

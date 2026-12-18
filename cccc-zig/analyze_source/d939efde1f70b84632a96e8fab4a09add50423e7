@@ -1,0 +1,10 @@
+
+const Service = struct {
+    fn run(ok: bool) void {
+     555555555();
+    }
+};
+
+test "srvice" {
+   rk();
+}

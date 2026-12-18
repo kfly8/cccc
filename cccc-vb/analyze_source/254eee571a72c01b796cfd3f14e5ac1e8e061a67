@@ -1,0 +1,6 @@
+
+Interface
+#If X ThenPublic Property Item(Optional i As Integer = 0) As Stranged
+    Default Public Property Item(Op
+Motle tioMnal i As Integer = 0) As
+    Dim q = F

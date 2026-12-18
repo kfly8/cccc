@@ -1,0 +1,8 @@
+
+            fn f(a:ol) {
+    -           if a { if-b { if c {} } }
+     }
+             fn f(a:ol) {
+    -           if a {-b { if c {} } }
+     }
+     

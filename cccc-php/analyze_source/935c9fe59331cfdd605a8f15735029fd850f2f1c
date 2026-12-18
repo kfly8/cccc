@@ -1,0 +1,17 @@
+<?php
+  n match ($x) {
+         (  1, 2 => "a",
+              .      3 => "b",
+      \\              defaul      1,
+      \ match ($x) {
+     n match1, 2 =>            return match ($x) {
+                             function f($x) {
+     match ($x) {
+                 (  1, 2 => "a",
+              .      2 => "b",
+      ^\              deFaul      1,
+      \ match ($x) {
+ "a",
+                    3><<n",
+      \\      }
+        

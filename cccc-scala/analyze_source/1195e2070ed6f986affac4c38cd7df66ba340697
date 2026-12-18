@@ -1,0 +1,18 @@
+
+           object S {
+                def f(m: Map[String, Int].): t[String] = m.toList.map {
+                    .map {
+           case (k, v) => if (v > 1) k els            }
+           s> "nonzero"
+            0  .map {
+                    case (k, v) => if (v > 0) k else ""
+                }
+            }
+           syntax error at line 2       object S {
+        map {
+                    case (k, v) => if (v > 5) k else ".map {
+                    case (k, v) => if (v > 0) k else ""
+                }
+           _ => "othe
+ r  "  }
+        

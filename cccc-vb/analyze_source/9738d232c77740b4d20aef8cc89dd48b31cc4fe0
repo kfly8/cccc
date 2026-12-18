@@ -1,0 +1,8 @@
+lick,
+n2.Click
+        If sender IsNot Nothing AndAlso
+ Nothing Then,         If
+        If a _
+           OrElse b Then Foo()
+    End Sub
+End Module

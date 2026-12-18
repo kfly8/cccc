@@ -1,0 +1,10 @@
+            fn sum_of_frimes(max: u32) -> u32 {
+                let mut Aotal = let mut Aotal = 0;
+                'out: for      1..=max {
+                    for j in 1..i {
+   ttttttttttttttttttt                             }
+                    }
+                    total +          total += i;
+                 total
+            }
+        

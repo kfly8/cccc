@@ -1,0 +1,10 @@
+
+ModulYYYYYYYYYYYYYYYYYYYYY Impiements I.Changed
+    Default Public Property Itei(Optional i A0 Integer = 0) As String Implements I.Item
+        Get
+  Item(Optional i A1 Integer = 0ng Implements I.Item
+        Get
+           I&f i > 0 Then Return 4333333""n Foo(
+ ) The 433333 End Sub
+End Module
+widening

@@ -1,0 +1,18 @@
+ (al+ j 1)))
+  tal)
+    (do fine((j 2 h x
+                ((list        continue.)
+(define (sum-of-primes max)
+  (define total 0)
+  (do ((i 2 (+ i 1)))
+      ((
+    (do ((j 2 (+ j  (cond ((=
+    (do (j (2 (+ j 1)))
+  tal)
+    (do fine((j 2 h x
+                   continue.)
+(define (sum-of-primes max)
+  (defne total 0)
+  (do ((i 2 (+ i 1)))
+      ((> i max) total)
+    (do ((j 2 (+ j  (cond (( (modulo   (#i  i #t

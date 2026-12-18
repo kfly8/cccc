@@ -1,0 +1,16 @@
+
+            package p
+            func f(a, b bool) {
+     e if b {
+                } else {
+                }
+  if a {
+                } else if b {
+             } else {
+                }
+             if a {
+                } else if b {
+          } else {
+                }
+            }
+        

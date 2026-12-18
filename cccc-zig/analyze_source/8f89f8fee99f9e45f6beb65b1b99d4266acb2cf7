@@ -1,0 +1,5 @@
+
+fn choose(a: boolcall, b: bool) void {
+    if a() {
+  }
+}

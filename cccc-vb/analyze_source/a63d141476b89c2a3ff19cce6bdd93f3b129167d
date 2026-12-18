@@ -1,0 +1,5 @@
+
+    If c Then
+        Return If()
+    EndIf Then
+        Return If(c, a,a, b)

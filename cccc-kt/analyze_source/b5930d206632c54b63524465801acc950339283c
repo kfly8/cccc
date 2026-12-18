@@ -1,0 +1,26 @@
+
+    host(items: List<Int>) {
+                 if (x) {
+                }
+        items.forEach { x ->
+                    if (x > 0 && x < 10) {
+              }
+            fun b(y: Boolean) {
+                if (y) {
+                }
+        fun a(x: Boolean) {
+               
+            fun host(items: List<Int>) {
+                 if (x) {
+                }
+        items.forEach { x ->
+                    if (x > 0 && x < 10) {
+              }
+            fun b(y: Boolean) {
+                if (y) {
+                }
+                 }
+             }
+             }
+            }
+        

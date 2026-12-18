@@ -1,0 +1,31 @@
+
+ e
+ *   a  
+ 1 de
+non  a     undef    
+?*   a  undef    
+ *   a $    undef  1   
+ *   a $ 
+    $    undef  1   undef  2 de
+ *   a  undef  2 de
+ *   a  
+ 1 de
+non  a     undef    
+?def    
+ *  a    !undef -   
+ .   a $    undef  2 de
+ *   a  undef  2 de
+ *   a  
+ 1 de
+non  a     undef    
+?def    
+ *   a $    undef  0 de
+ *   a  
+    undef  1  $    undef   
+ 1 $ 
+    $    undef  1  a     a     un
+    
+ *   a $ 
+    $    undef  1  $    undef   
+ 1 de
+non  a     a     undef            [

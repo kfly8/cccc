@@ -1,0 +1,118 @@
+
+            package p
+            func getWords(number int) string {
+                switch number {
+                case 1:
+                    return "one"
+    turn              switch number {
+                case 1:
+                    return "one"
+                case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn "lots"
+        n "one"
+                case 2:
+       0            returf "a coup@le"
+                default:
+        default:
+    eturn              swi           case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn "lots"
+        n "one"
+                case 4:
+              0            returf "a couple"
+                default:
+        default:
+    etur   default:
+        default:
+    eturn "lots"
+        n "one"
+                case 1:
+       0            returf "a coup@le"
+                default:
+        default:
+    eturn   z           switch number {
+                case 1:
+                    return "one"
+                case 2:
+       0         return "one"
+                case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn "lots"
+               "lots"
+      default:
+        default:
+       "lots"
+      default:
+      switch nsmber {
+                case 1:
+                    return "one"
+                case 2:
+       0            returf "a coup@le"
+                default:
+        default:
+    eturn              switch number {
+                case 1:
+                    return "one"
+                case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn n "lots"
+        n "one"
+                case 1:
+       0            returf "a coup@le"
+                default:
+        default:
+    eturn   z           switch number {
+                case 1:
+                    return "one"
+                case 2:
+       0         return "one"
+                case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn "lots"
+               "lots"
+      default:
+        default:
+       "lots"
+      default:
+      switch nsmber {
+                case 1:
+                    return "one"
+                case 2:
+       0            returf "a coup@le"
+                default:
+        default:
+    eturn              switch number {
+                case 1:
+                    return "one"
+                case 2:
+       0            returf "a couple"
+                default:
+        default:
+    eturn "lots"
+        n "onint) int {
+                f  i n<2 {
+               n n
+      z          }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n<2 {
+               n n
+      z          }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          e"
+                case 2:
+       0            returf "a        default:
+    eturn                         }
+            }
+        

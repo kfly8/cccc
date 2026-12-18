@@ -1,0 +1,5 @@
+
+"    int f(int x) {
+              while (0) { x--++; } while (x < 0);
+         11111 : 2;
+                   

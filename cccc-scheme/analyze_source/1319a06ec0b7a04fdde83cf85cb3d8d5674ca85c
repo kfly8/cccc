@@ -1,0 +1,17 @@
+
+  ) 1 0              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1  a ((< n 0< n 0) 'neg)
+ 
+            (define (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+                              ((= n d)) 1 0 a 
+            (define () (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n ero)
+    b)nd"c d)) 1 0 a 
+       (cond ((        ((= n ero)
+    b)nd"c d)) 1 0 a 
+            (define ( a b b) a b) (and ) (and"c d)          (   a b) a(bl pos)))
+        nd  

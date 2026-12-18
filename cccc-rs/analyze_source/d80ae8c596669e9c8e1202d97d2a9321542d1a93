@@ -1,0 +1,28 @@
+
+       fn f() {
+   
+            fn outer() {
+                fn inner() { if true {} }
+         {}
+     
+            fn f() {
+ {m}
+       }
+       {
+   
+            fn outer() {
+                fn inner() { if true {} }
+         {}
+     
+            fn f() {
+ {m}
+       }
+ c}{
+3 {}
+         ; }
+ $          }
+           cc2 .cc}{
+3 {}
+         ; }
+ $          }
+        

@@ -1,0 +1,5 @@
+
+    Dim p As New Pe   AsIntegesing
+    ReDim Preserve. xsng
+    ReDim Preserve xs(If(a, 6, 6))
+    Erase xs, ys

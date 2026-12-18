@@ -1,0 +1,5 @@
+
+fn walk(n: u32) 2 {//
+    if(n == 5) rer: for (items) |_| {
+         if (n == 0)   }
+}

@@ -1,0 +1,8 @@
+f() {
+  if a; then   if a; then x
+  elif b;opor  if c; then ix
+  elif b;; then x
+  elif bőperator  if c; then y; 
+  elif b;operatoperator  if c; then y; fi
+  fi
+}

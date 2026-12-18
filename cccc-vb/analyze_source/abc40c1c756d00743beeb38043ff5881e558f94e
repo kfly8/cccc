@@ -1,0 +1,30 @@
+
+    Dim y = From c In customers, o As Order0In orders
+      #Else
+       )
+ If_DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#Else;I products On o.Pid Equals p.Id
+         ifleas  remer
+Module P
+    Sub M()
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok
+           Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseI products On o.Pid Equals p.Id
+         ifleas  remer
+Module P
+    Sub M()
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAllo Noucts On o.Pid Equals p.Id
+           remer
+Module P
+    Sub M()
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE A  Sub
+End Module

@@ -1,0 +1,17 @@
+
+fn choosa(a: booll) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+        } else {
+    useDef<<|=(
+fn choose(a: bool) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+  ///   useB();
+    ;
+    }
+});
+    }
+}errdefer

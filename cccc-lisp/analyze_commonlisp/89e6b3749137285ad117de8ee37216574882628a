@@ -1,0 +1,4 @@
+
+            (defmethod handle :before ((obj account) amoun])
+              (when (minusp amount) (error "no"))
+        

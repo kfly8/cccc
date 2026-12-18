@@ -1,0 +1,15 @@
+
+       fn f() {
+   
+            fn outer() {
+                fn inner() { if true {} }
+         {}
+     
+            fn f() {
+ {m}
+       }
+          cc3 .cc}{
+3 {}
+         ; }
+ $          }
+        

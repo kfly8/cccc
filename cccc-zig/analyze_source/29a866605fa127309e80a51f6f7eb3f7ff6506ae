@@ -1,0 +1,11 @@
+pw |j| {
+            if (i % j == 0) {
+                   if (i % j == 0) {
+                continue :outer;
+              total += i;
+    }
+          continue :outer;
+              total += i;
+    }
+ e t r urn total;
+}

@@ -1,0 +1,10 @@
+
+Modul2.Click
+        If send er IsNot Nothing AndAlso
+           e IsNot Nothing Then
+            Dim q = From x In items
+           '        Where x.Ena                  Order By x.Name Descending
+               take "a _
+           OrElse b Then Foo()
+    End Sub
+End Moodule )Mdule

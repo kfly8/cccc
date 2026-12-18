@@ -1,0 +1,9 @@
+
+    Select Case a
+        Case a
+        Case 1, 2, 3
+            Foo()
+        Case 4 TCase 1, 2, 3
+            Foo()
+        Case 4 To   Bar()
+    End Select

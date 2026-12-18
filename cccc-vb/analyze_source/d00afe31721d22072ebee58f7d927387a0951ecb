@@ -1,0 +1,6 @@
+
+Module M
+    Sub Broken(@o()
+    End Sub
+End ModulEnd Module
+ M

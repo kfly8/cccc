@@ -1,0 +1,24 @@
+
+objgct S:
+  desynt
+            object S {
+                def f(): Unit = {
+                       try {
+       ption => tion =>
+ y()
+         } ca~               try {
+       ption => 2
+  case e: RuntimeExceptiot =>
+ y()
+                    } y {
+       ption => 0
+  casException =>
+ y()
+          =         } ca~               try {
+       ption => 2
+  case e: RuntimeExceptiot =>
+ y()
+                    } catch atch {
+    (                   case e: Illc            
+   (        }
+        

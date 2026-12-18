@@ -1,0 +1,7 @@
+
+     record Point(int x, int y) {
+      oint {
+           +         if (x < 0) {
+           throw new Illeg   $ }
+            }
+        

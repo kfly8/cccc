@@ -1,0 +1,5 @@
+
+comptime {
+
+ * if (d(while));
+}

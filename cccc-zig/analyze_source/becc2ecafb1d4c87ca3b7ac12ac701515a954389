@@ -1,0 +1,6 @@
+pub fn sumOfPrimes(max: u32) u32 {
+r; for (1..ma,x) |i| {
+  i;
+    }
+    return total;
+}

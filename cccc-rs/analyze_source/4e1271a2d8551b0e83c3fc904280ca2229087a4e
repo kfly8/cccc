@@ -1,0 +1,12 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                    for j in 2..i {
+        yield                if i % j == 0 {
+                              if i % j == 5 {
+        !                   continue 'out;
+                        }
+    &           con                        }
+                           }
+   }
+      6 

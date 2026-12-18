@@ -1,0 +1,5 @@
+
+            package p
+            func getWords(numt) string {
+      
+     ool, items  := 0; i l, item := 0; i < 3;i    *            <

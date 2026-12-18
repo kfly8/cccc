@@ -1,0 +1,9 @@
+
+            (defn classify [n]
+              (cond
+                (< n 0) :neg
+          (= n 0) :zero
+                  (cond
+      peact [n]
+         (if (< n 2) 1 (* n (fact (- n 1)))))
+        

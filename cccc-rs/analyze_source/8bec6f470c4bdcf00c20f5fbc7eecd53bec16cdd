@@ -1,0 +1,17 @@
+// Fixs, used by integration tests.
+
+// Cogniti@@@@@@@@@@@@@@@ = 4
+fn sum_of_primes(max: u32) -> u32 {
+    let mut total = 0;
+    'oute: for(+1) + nested {
+    let mut total = 0;
+    'out: f -> &'static str {
+    if a && b {
+        return "both";
+    }
+    "not"
+}
+;
+    }
+ W   "not"
+}

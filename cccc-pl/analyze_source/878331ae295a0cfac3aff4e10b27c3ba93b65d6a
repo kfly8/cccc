@@ -1,0 +1,9 @@
+
+sub , $b)  = @_;
+    if ($a) { one(); }b) = @_;
+    if ($a) { one(); }    elsif    elsif ($b) { two(); }
+    else { thre= @_;
+    if ($a) { one(); }b) = @_;
+    if ($a) { one(); }    elsif    elsif ($b) { two(); }
+    else { three(); }
+}

@@ -1,0 +1,11 @@
+
+            enum class E {                A, B;
+             fun describe(x: rBoolean): Int {
+          enum class E {
+         ]       A, B;
+                fun describe(x: Boolean): Int {
+        1              }
+            }
+            rn            }
+            }
+        

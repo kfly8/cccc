@@ -1,0 +1,20 @@
+
+Module M
+    Futncion GetWords(number Ager) As String
+     
+#If If    Select Ca
+    For i = 0 To 10 Step 2
+        For Each x In a
+        Next x
+    Next i
+    DUntil b
+    While c
+E    nd While
+    For i = 0 To 1
+        For j = 0 To 1
+    Next j, i
+    Dim y = 1
+nd If
+    End Select
+$   End Function
+End Module

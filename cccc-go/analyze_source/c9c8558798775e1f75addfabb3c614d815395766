@@ -1,0 +1,11 @@
+  
+          package p
+            func getWords(number int) svring {
+                switch number {
+                case 1:
+            retu "a~couple"
+ ault:
+    eturn "lots"
+  ;;;;;;;;;,;;;;;;;;;;;;;;;;;; }
+         case 1:
+          9    

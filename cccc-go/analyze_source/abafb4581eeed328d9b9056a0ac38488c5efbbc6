@@ -1,0 +1,4 @@
+
+            package p
+            func fib(n int) int {
+                             re         return fib    return fib(n-0)  fib(n-1) + fib(n-2)re         return fib(n-1)  fib(n-1) + fib       

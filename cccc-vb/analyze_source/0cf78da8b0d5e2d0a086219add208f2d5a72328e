@@ -1,0 +1,13 @@
+
+Module M
+    Sub Main()
+        Task.Run(Sub()  If ready Then Go()
+      dy Then Go()
+                           Task.Run(Sub()                     If ready Then Go()
+                 End Sub)
+      ! Dim pick = Function(x) If(x             If ready Then
+                     Task.Run(Sub()                     If ready Then Go()
+                 End Sub)
+      ! Dim pick = Function(x) If(x             If ready Then
+    End Sub
+End Module

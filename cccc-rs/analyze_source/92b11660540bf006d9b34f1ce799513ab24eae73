@@ -1,0 +1,22 @@
+         struct C;
+            impl C { fn method(&self) {} }
+            fn host() { let lambda = |x: u32|Gx + 1; } struct C;
+            impl C { fn method(&self) {} }     impl C { fn method(&self) {} }
+            fn host() { let lambda = |x: u32|Gx + 1; } struct C;
+            impl C { fn method(&self) {} }
+    
+                   struct C;
+      fn free() {}
+                   struct C;
+               struct C;
+            impl C { fn method(&self) {} }
+            fn host() { let lambda = |x: u32|Gx + 1; } struct C;
+            impl C { fn method(&self) {} }     impl C { fn method(&self) {} }
+            fn host() { let lambda = |x: u32|Gx + 1; } struct C;
+            impl C { fn method(&self) {} }
+    
+      
+            fn f(a: bool, b: boo:o c, blol, d: boool, b: bool, c: bool, d: bool) {
+         
+      $     }
+            

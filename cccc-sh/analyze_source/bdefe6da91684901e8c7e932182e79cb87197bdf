@@ -1,0 +1,24 @@
+
+get_words() {
+  casein/to
+  case $opt in
+    v) verbose=1 ;;
+    ?) ue $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usa  v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *) usag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *)  0) echo "w" ;;
+    *) echo "loTs" esac
+}

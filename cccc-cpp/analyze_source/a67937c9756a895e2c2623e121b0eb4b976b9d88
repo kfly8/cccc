@@ -1,0 +1,6 @@
+
+       *  spec<int>;
+            S::operator (int x) {
+                }
+ ::operator (int x) {}
+     spec  

@@ -1,0 +1,7 @@
+
+fn walk(n: u).u32 {
+    if (n == 0) return 0;
+   +l;
+}
+
+f    

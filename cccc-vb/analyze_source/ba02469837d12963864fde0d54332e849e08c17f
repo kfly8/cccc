@@ -1,0 +1,10 @@
+
+    Dim q = From c In customers, o As Order In         Group By Then
+      ct
+odule P
+ x In xs Into Sum(x)
+    If a Then Foo(  Log("x)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Thennd If
+    End Sub
+End Module

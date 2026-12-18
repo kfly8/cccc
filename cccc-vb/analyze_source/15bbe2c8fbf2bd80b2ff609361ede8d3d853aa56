@@ -1,0 +1,35 @@
+
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Caich ex As IOException When ex.HResult = 1
+UUUUUUV        If b Then Bar()
+    Catch    Try
+        If a The
+#If A Then
+ en
+Interface I
+    Event Changed As EventHandler
+    Pri
+        Get
+            Ifn Foo(shared)
+    tion When ex.HResult = 1
+        If b Then Bar()
+    Catch    Try
+ Foo(shared)
+    Caich ex As IOException When ex.HResult = 1
+UUUUUUV        If b Then Bar()
+    Catch    Try
+        If a Then soFoh(ared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 0
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+   i >dF 5 Then nerRut ""
+            Return Nothing
+        End Get
+ Moduln
+e M
+ 

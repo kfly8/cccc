@@ -1,0 +1,17 @@
+
+            fn f(a: bool, b: bool) {
+ 
+            fn f(a: bool, b: bool) {
+      &         if a && b { for _ in 1..1 {} } else if b {}
+            }
+         {
+      &       if a && b { for _ in 1..1 {} } else if b {}
+            }
+         {
+      &         if a && b { for _ in 1..1 {} } e if a && b { for _ in 1..1 {} } else if b {}
+              if a && b { for _ in 0..1 {} } else if b {}
+            }
+ a && b { for _ in 0..1 {} } e                  for j in 2..i {
+                  }
+                 0} 
+                     total +       

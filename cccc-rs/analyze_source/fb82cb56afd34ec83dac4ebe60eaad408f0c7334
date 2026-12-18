@@ -1,0 +1,6 @@
+
+            fn f() {
+                while true {}
+                for async0..3 {}
+              }
+        

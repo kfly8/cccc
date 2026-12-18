@@ -1,0 +1,7 @@
+
+fn choose(aool, b: bool) void {
+    {
+      suspend  useA();
+  ();
+    }
+}

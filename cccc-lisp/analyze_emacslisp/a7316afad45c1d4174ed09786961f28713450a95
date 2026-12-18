@@ -1,0 +1,29 @@
+
+   (  .1u       @&&nd (x)~~~~dol~~~~~
+            8$efun f (xs)
+ #tr         
+            8$efun f ( .1uxs)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8$efuff ( .1uxs)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8efun f (xs)
+ ##         9$efun f (xs) ().1uxs)
+ #t#         9$efun f (xs) ().1uxs)
+ #tc      8$efun f&&nd (x)~~~~dol~~~~~
+   f (xs)
+ #tc       8$e      (~xs) ( .2uxs)
+ #tc      8$efun f (xs)
+ s)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8efun f ##         9$efun f (xs) ().1uxs)
+ #tc      8$efun f (xs)
+ ##        @&&nd (1)~~~~)
+ #tc       8$e      (~~~~~~~f (xs)
+ 1uxs)
+#tc      9$~~~~~~~~~~~~~     defvar         
+            8$e   (dolist *x x nuff ( .1uxs)
+ #tc    s)
+  9$efun f (xs) ( .1uxs)
+ #tc   ufo)xs)
+
+ #tc   )    ))

@@ -1,0 +1,25 @@
+
+) de! f(a, Mtems)
+d
+
+            dec f(a)
+   ?    *    value&.child,&!.run 
+               ty
+  
+           (def f(a)
+   ?    *    value&.child,&!.run 
+                 dec f(a)
+   ?    *    value&.child,&!.run 
+           (def f(a)
+   ?    *    value&.child,&!.run 
+  NNNNNNNNNN^^^^^^^^^^^^^^^^^ec f(a)
+   ?    *    value&.child,&!.run 
+    ?)
+   ?    *    value&.child,&!.run 
+          0      dec f(a)
+   ?    *    valld,&!.run 
+  elf         $        ty
+  
+           (def f   ?    *    vild,&!.ru 
+   
+                 

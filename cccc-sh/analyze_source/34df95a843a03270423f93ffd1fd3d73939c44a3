@@ -1,0 +1,11 @@
+} {
+  if b && c || d
+}
+&& -z $z }]c&& c || d|| d
+oper {&& c |~ d|| dperator}
+&& -;operator}
+&& --; oper
+&& -; then & -; theni
+}}
+&& -; then x; fi
+}

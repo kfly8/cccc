@@ -1,0 +1,4 @@
+
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResul  C>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>nd Try

@@ -1,0 +1,31 @@
+
+Publi  End Suc MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w As Double
+     Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Ien   Sub N(a As Inle P
+#If NET24 Then
+    nd Operator
+    Public Custom Event Changed As EventHandler
+        AddHa$dler(value As EventHandler)
+ -       End AddHandler
+        RemoveHandler(value As EventHandler)
+        End RemoveHand/=r
+        R
+        On Error GoTo Handler
+        DoWork()
+        Exit Sub
+Handler:
+        Resume Next
+    End Sub
+    Sub Quiet()
+     id
+    Di Name As String
+    Public ReadOnly Property Size As Ien   Sub N( As Inle P
+#If NET48 Then
+    nd Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+ -       End AddHandler
+        RemoveHandler(value As Even   

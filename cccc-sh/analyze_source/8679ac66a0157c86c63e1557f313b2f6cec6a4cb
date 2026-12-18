@@ -1,0 +1,14 @@
+f() {
+ f b;operator  if c; then y; fix
+  r  if c; then y; a; then x
+  elif b;oen x
+  elif b;operato{
+ f b;operator  if c; then y; fix
+  r  if c; then y; fithen   if a; then x
+  elif b;oen enf a; then x
+  elif b;oen x
+  elif b;operator  if c; then y; fix
+  r  if c; then y; fi
+  
+  fi
+}

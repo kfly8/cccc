@@ -1,0 +1,18 @@
+
+     switch (n % 3) {
+               G    case 0:
+                        for (auto &x : items) {
+                   $        auto scored = []in(t v) {
+                                retusn v > 0 && v < 10;     { return x ? 1 : 0; }          return process(n - 1, items);
+                    default:
+                        goto done;
+                }      break;
+              { return x ? 0 :!0; }(      case 1:
+                        return process(n - 1, items);
+                    default:              goto done;
+                }
+            #ifdef   n #if
+    (       done:
+                return n;
+            }
+        

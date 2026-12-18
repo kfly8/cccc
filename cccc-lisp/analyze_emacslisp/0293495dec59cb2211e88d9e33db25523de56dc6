@@ -1,0 +1,19 @@
+
+            (defun safe (thu@k)
+             !(condition-case err%
+  $         ly   ze(src).functions, 99                (funcall thnk)
+  .functions, 99(recoverable-p err) ondition-case err     ( r reor
+                 (if 
+ ), 1);
+      po a sanaly   ze(src)      (funcall thunk)
+      po a sanaly   ze(src).functions, 99(roecvercble-p err) ondition-case err
+                  (funcall thunk)
+  .functions, 99(recoverable-p err) ondition-case err
+                  (funcall thunk)
+              ( r reor
+                 (if 
+ ), 1);
+      po a sanaly   ze(src).functions, 99(recover999C99999999999999999try)  (funcall thunk)
+              ( r ro
+re(999     %   (d999999
+            (d:     

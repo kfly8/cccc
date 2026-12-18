@@ -1,0 +1,34 @@
+
+              &rBn  (let)  (let)
+                (bar      if x
+            rBn  (let)    )
+           rBn  (let)
+              if x
+               rBn  (let)
+                (bar)
+                (baz)))
+                (baz)))
+          &rBn  (let)       if x
+            rBn  (let)       if x
+               rBn  (let)
+                (bar)
+                (baz)))
+      (bar)
+                (baz)))       if x
+            rBn  (let)    )
+           rBn  (let)
+              if x
+               rBn  (let)
+                (bar)
+                (baz)))
+                (baz)))
+          &rBn  (let)       if x
+            rBn  (let)       if x
+0               rBn  (let)
+                (bar)
+                (baz)))
+           rBn  (let)
+                (bar)
+                (baz))      (bar)
+                (baz)))
+    (   

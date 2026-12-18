@@ -1,0 +1,9 @@
+
+            void f(int a) {
+            #ifdef FAST_PA  if (a) { }
+            #elif defined(SLATH)
+     wh     #elif defined(SLOW_PTAH)
+                w   #else
+                   (vo    #endif
+            }
+        

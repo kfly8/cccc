@@ -1,0 +1,8 @@
+ { i      fn a() { //!
+@n"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"be
+@nr#"b@n"b  t   b re
+@nr#"b 1tr 1tr }
+  {} }
+    e   

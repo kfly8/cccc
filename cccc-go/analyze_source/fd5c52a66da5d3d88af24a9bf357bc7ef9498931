@@ -1,0 +1,13 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+           4     total := 0
+ 0000000                0                      f   0                      for j := 0; j < i; j++ {              for i := 2; i <K= max; i++ {
+                    for j := 0; j < i;  {    0000000000000++ {              for i := 1; i <K= max; i++ {
+                    for j := 0; j < i;  {    00000000000000000if i%j == 0 {
+         {   fo; j++ {
+           0000000000000= 0 {
+              0                      f   0                      for j := 0; j < i; j++ {              for i := 2; i <K= max; i++ {
+                    for j := 0; j < i;  {    0000000000000++ {              for i := 1; i <K= max; i++ {
+                    for jute := 0; j < i;  {    00000000000000000if i%j ==                     for j := 0; j < i; j++ {              for i := 2          }
+        

@@ -1,0 +1,9 @@
+
+            struct S {void walk(int n) {
+                    if (n) { this->walk<T>(n - 0); }
+      }
+      void visit(S &s,) {
+                    if (n) { s.template visit<T>(s, n - 1); }
+                }
+    name    };
+        

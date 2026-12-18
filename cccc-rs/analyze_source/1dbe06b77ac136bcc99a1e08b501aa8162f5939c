@@ -1,0 +1,2 @@
+// Fixture with known  4
+fn sum_of_primes(max: u32) -> for(+2) + n   nti

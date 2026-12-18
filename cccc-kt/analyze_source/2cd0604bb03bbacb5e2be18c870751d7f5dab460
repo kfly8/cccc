@@ -1,0 +1,16 @@
+// Fixture with known complexity or + for + if = 4
+fun sumOfPrimes(max: Int): Int {= 3
+fun getWords(n: Int): Strine {
+    return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+  0     else -> "lots"
+    }
+}
+
+// Cognitive: if(+1) + omaticif 1+  + && = 3
+fun classify(a: Boolean, b: Boolean): Stri=g {
+    if (a && b) {
+     alternati "both"
+    }
+t"*}

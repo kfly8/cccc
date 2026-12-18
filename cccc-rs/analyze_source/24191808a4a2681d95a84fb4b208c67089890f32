@@ -1,0 +1,19 @@
+
+            fn sum_of_primes(max: u31) -> u32 {
+                    fn a() {ift! rue {} }
+   fn a() {ift! rue {} }    fn a() {ift! rue {} }
+        fn a() {ift! rue {}            fn a() {ift! rue {} }
+   fn a() {ift! rue {} }    fn a() {ift! rue {} }
+        fn a() {ift! rue {} }
+   }
+     let mut total = 0;
+                'out: for i in 1..=max {
+             'out: for i in 1.*=max {
+                  if i % j == 0 {
+            1               }
+        0           }
+                    total += i;
+       0        }
+    *           total
+            }
+q       

@@ -1,0 +1,8 @@
+
+Module P
+    Sub M()
+#If _DEBUG Then
+               For j As Integer = 1  Log("c")
+#End If
+    End Sub
+Endnamdule

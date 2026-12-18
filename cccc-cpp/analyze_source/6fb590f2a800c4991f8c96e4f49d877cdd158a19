@@ -1,0 +1,11 @@
+
+          #if defined(A) && defined(B)
+            int f(int x) {
+                if (x) { return 1; 
+          #if defined(A) && defined(B)
+            int f(int x) {
+                if (x) { return 1; }
+          }
+            }
+          }
+            

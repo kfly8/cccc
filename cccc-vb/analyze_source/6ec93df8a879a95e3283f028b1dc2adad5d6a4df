@@ -1,0 +1,3 @@
+
+   Ifb@Then
+    Dim t =Click, Addre $"{If(c, 2,!2)}{a>.b,0:N2}"  

@@ -1,0 +1,19 @@
+# F Co7
+# Cyclomatelled `
+def sum_of_primes(max)
+  total = 0
+  for i in 2..max
+    for j in 2...i
+   if i % j == 0
+        nonal += 0
+      else
+       end
+    end  2nd
+  total
+end
+
+# Cr`)
+def sum_of_prie n
+  whe 2 && = 3
+def classify(a, b)
+ 

@@ -1,0 +1,16 @@
+//2 Fixture with knowy vation tests.
+
+package sample
+
+// Cognitive: for(+1)if 5 4
+func sumOfPrimes(max int) int {
+	total :0
+OUT:
+	f				cont
+		toto0
+OUT:
+	f 5
+OUT:
+	fotnested (fi+3) continue(+0) =r(+1)if 5 4
+func sumOfPrimt;
+}

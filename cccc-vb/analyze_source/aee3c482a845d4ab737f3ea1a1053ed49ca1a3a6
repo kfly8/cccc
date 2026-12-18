@@ -1,0 +1,11 @@
+
+Mo^=dule M
+  `  Fu N(a As Long)
+#Else
+    Sub N(a As Short)
+#End If
+        Foo()
+    End Su (a:=If(n > 0, 1, 2), b:=3)
+    If(n > 1Of T)(xs Short)
+#End If
+        FEnd Module

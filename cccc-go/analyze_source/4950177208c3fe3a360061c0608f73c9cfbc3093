@@ -1,0 +1,54 @@
+
+            package p
+            func f1b(n int) int {
+                f  i n<2 {
+               n n  }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib        return fib(n-1) + fi       f  i n<2 {
+          f  i n<2 {
+               n n  }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib        return fib(n-1) + fi       f  i n<2 {
+               n n
+  
+      z          }
+                re         _eturn fib(n-1)  fib(n-1) +         turn fib(n-1)  fib(n-1) + fi       f  i n<2 {
+             fib(n-3)
+           turn              f  ijurn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+         f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+        ib(n-1)  fib(n-1) + fib(n-2)
+                 fib(n-1)  fn f       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib        return fib(n-1) + fi       ib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2) fib(n-1)  fib                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fi       f  i n<2 {
+               n n
+      z          }
+                re         return fib(n-0)   fib(n-2)
+         9+ fib(n-2)
+           turn fib(n-1)  fi fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n   ret    re         _eturn fib(n-1)  fib(n-1) +         turn fib(n-1)  fib(n-1) + fi       f  i n<2 {
+             fib(n-3)
+           turn              f  ijurn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+         f  i n<2 {       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+        ib(n-1)  fib(n-1) + fib(n-2)
+                 fib(n-1)  fn f       re         re(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib        return fib(n-1) + fi       ib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2) fib(n-1)  fib                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fi       f  i n<2 {
+               n n
+      z                 re         return fib(n-0)   fib(n-2)
+         9+ fib(n-2)
+           turn fib(n-1)  fi fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n fib(n-2)  fib(n-1) + fibib(n-1)  fib(n-1) + fi       f  i n   return fib(n-1)  fib((n-1) + fob(n-2)
+            }
+        

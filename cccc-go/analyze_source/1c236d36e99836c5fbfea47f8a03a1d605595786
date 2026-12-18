@@ -1,0 +1,35 @@
+
+            package p
+            func f1b( int) int {
+                f  i n<2 {
+               n n
+      z          }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           twrn              f  i n<2 {
+               n n
+      z   }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n<2 {
+               n n
+      z          }
+        re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib                      return fib(n-1)  fib(n-1) + fib(n-2)
+           turn            f  i n<2 {
+               n n
+      z          }
+                re         return fi  fib(n-1) + fib(n-2)
+           turn              f  i n<2 {             n n
+      z   }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n<2 {
+               n n
+      z   }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn              f  i n<2 {
+               n n
+      z          }
+                re         return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib              }
+        

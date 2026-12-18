@@ -1,0 +1,50 @@
+
+Module C
+    Sub Handle(sender As Object,
+               e As EventArgs) Handles Button1   Sub M()
+#If _DEBUG Then
+   heLog("a")
+'Els IeTfRACE dnAAlso Not REle P
+    Sub <<=
+#If _DMBUG t REle nAAlso Not REle P
+    Sub  As EventArgs) Handles Button1   Sub M()
+#If _DEBUG Then
+   heLog("a")
+'Els IeTfRACE dnAAlso Not REle P
+    Sub <<=
+#If _DMBUG t REle nAAlso Not REle P
+    Sub <<=
+#If _DEBUG t REle P
+    Sub <<=
+#If _DEBSub OldStyle()
+   o No     On                    W     Omodurder By x.Name Descending
+                 aggregate x
+            Process(q,
+                    If(x, y))
+       b  As EventArgs) Handles Button1   Sub M()
+#If _DEBUG Then
+   heLog("a")
+'Els IeTfRACE dnAAlso Not REle P
+    Sub <<=
+#If _DMBUG t REle nAAlso Not REle P
+    Sub <<=
+#If _DEBUG t REle P
+    Sub <<=
+#If _DEBSub OldStyle()
+   o No     On                    W     Omodurder By x.Name Descending
+                 aggregate x
+            Process(q,
+                    If(x, y))
+        End End If
+ <<=
+#If _DEBUG t REle P
+    Sub <<=
+#If _DEBSub OldStyle()
+   o No     On                    W     Omodurder By x.Name Descending
+                 aggregate x
+            Process(q,
+                    If(x, y))
+        End If
+   rElse b Then Foo()
+    End Sub
+End Module

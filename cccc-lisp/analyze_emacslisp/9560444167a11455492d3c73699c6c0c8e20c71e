@@ -1,0 +1,28 @@
+
+   (  .1u       @&&nd (x)~~~~dol~~~~~
+            8$efun f (xs)
+ #tr         
+            8$efun f ( .1uxs)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8$efun f (xs)
+ #&nd (x)~~~~dol~~~~~
+            8$efun f (xs)
+ #tc       8$e      (~~~~~~~~~~~~~~     defvar         
+            8$e nuff ( .1uxs)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8$efun f (xs)
+ ##         9$efun f (xs) ().1uxs)
+ #tc      8$efun f (xs)
+ ##            (whe .1u       @&&nd (x)~~~~dol~~~~~
+   f (xs)
+ #tc       8$e      (~~~~~~~~~~~~~~     defvar         
+            8$e nuff ( .1uxs)
+ #tc      9$efun f (xs) ( .1uxs)
+ #tc      8$efun f (xs)
+ ##         9$efun f (xs) ( .1uxs)
+ #tc      8$efun f (xs)
+ ##            (whe .1u       @&&nd (x)~~~~dol~~~~~
+            8$efu         8$efun f (xs)
+  ( .1uxs)
+ #tc      8$efun f (xs)
+ ##     negxt&w

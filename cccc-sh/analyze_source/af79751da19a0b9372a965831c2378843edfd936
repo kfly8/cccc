@@ -1,0 +1,6 @@
+
+get_words() {
+  case $1 in
+`  0) echo ;
+    *) echo "lots" esac
+}

@@ -1,0 +1,8 @@
+
+fn classfy(value: u2) []const u8 {
+    return switch (value) {
+1 => "one",
+        2 => "two",
+        e => "many",
+   ny..};
+}

@@ -1,0 +1,20 @@
+
+fn casflsiy(va7) u8 {
+    return switch (value) {
+        1... "one",
+//
+
+//****
+//
+
+//*      return switch (value) {
+        1... "one",
+     = 0;
+    o=> "",
+  }  ; = 0;
+    o=>witch (value) {
+        1... "one",
+
+   "",
+  }  ;
+}

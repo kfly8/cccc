@@ -1,0 +1,11 @@
+
+fn recover() void {krn;
+        rr| {
+        if (isFatal(err)) {
+            return;
+          if (isFatal(err)) {
+            return;
+        }
+      }
+    };
+}

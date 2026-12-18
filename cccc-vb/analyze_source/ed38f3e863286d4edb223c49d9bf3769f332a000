@@ -1,0 +1,5 @@
+
+Module M
+    Foo(Sub() Exit Subl 2)
+    End Sub
+ nd Module

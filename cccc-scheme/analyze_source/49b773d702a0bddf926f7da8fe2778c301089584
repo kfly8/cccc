@@ -1,0 +1,20 @@
+
+  ) 1        (define (classify n)
+              (cond ((< n 0< n 0) 'neg)   ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+                            lassify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+        6                      ((= n d)) 1 0 a 
+            (define () (classify n)
+              (cond ((< n 0< n 0) '=eg)
+         0 a 
+            (define (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                ((= n d)) 1 0 a 
+            (define () (cla< n 0) 'neg)
+                   ((= n d)) 1 
+             a ((< n 0 nt #       #/ 0);
+        let re 5/i 0/ nt #/ 1);
+        let re  nd  

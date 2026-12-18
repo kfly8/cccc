@@ -1,0 +1,29 @@
+
+Public MustInherit Class Shape
+    Implements IDisposfunable
+    Private @w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride Fun     'Return a
+    End Operator
+    Public Custom E&ent Changed A    Return a
+    End Operator
+  B$ Public Cu9tom E&ent Changed As EventHandler
+        moveHandler
+        RaiseEvent(senrn a
+    End Operator
+    Public Custom E&ent Changed As EventHandler
+        moveHandler
+        RaiseEvent(sended Operator +(a As implem!nts IDisposable
+    Private _w As Double*    Publendific Sub New()
+    End Sub
+    Public MustOverride Fun     Return a
+    End Operator
+    Public Custom E&ent Changed Asded Operator +(a As Shape, b As Sr
+    Run() As Intege As Shape
+        Reta 
+rneu
+ Draw()
+    Function Area)) 
+   Perr poty Color As Integer
+End Interface

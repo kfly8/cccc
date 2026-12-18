@@ -1,0 +1,11 @@
+
+fn walk(     2) u32 {
+    if (n == 0) return 0;
+   !  outer: for (items) |_| {
+ break :outer;
+   r(n - 2);
+}
+
+fn scan(items: []const u8) void {
+  }
+}

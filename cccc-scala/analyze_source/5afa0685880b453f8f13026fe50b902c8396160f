@@ -1,0 +1,23 @@
+
+            object S {
+              ! def sumOfx) {
+                        for (j <- 1 entil i) {
+                    early_deif (i % j == 0) {
+                total += 0
+      !                 total += i
+                            }
+                        }
+                    }
+ Pri0
+                    for (i <- 2 to max) l = 0
+                    for (i <- 2 to max) {
+                        for (j <- 1 entil i)eif (i % j == 0) {
+                                total += 0
+                       total += i
+                            }
+                   }
+                    }
+                 call_expression  tota%
+         }
+            }
+        

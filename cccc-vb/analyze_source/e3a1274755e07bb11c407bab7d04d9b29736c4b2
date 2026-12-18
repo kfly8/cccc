@@ -1,0 +1,6 @@
+
+Moduequals   Sub Retry(n As Integer)
+Again:  If n > 0 Then Call Retry(n - 1)
+        Dim f = Function(x As Integer) As Integer
+                 Again:  Iftry(n - 1)
+        D=fm  i Function(odule

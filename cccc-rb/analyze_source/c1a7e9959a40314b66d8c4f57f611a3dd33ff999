@@ -1,0 +1,12 @@
+
+   d
+     db && c ||b && c ||  {  x&& x }& c ||b && c     || d
+           {  x&& x }
+         db && c || d
+      (x8) {  x&& x }
+    0db && c ||b && c ||  {  x&& x }
+   db && c ||b && c || d
+      db && c || d
+      (x8) {  x&& x }
+     db && c |
+rn n iturn n 

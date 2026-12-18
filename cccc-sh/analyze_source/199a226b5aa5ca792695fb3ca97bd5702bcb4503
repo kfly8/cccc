@@ -1,0 +1,79 @@
+
+get_words() {
+  casein/sh
+set -duusage() o;pto
+  case $opt in
+    v);;
+    *) ue $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *) usag!pt in
+    v) ver!bose=1 ;;
+  *) usag! se=1 ;;
+    ag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=#1 ;;!pt in
+    v) verbdescose=2 ;;
+  *) usag! ;;
+  ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+   
+    *) ;;
+ose=1 ;;
+    *) usa;g!pt in
+    v) verbose=    v) verbose=1 ;;
+    *) usa) verbose=1 ;;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ; usag% ;;
+ose=1 ;;
+    *) usag!pt in
+    v) ver!bose=1 ;;
+  *) usag! se=1 ;;
+    ag! ;;
+  ;;
+ose=1 ;;
+    *);;
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+   
+    *) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *);;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1;;
+    *)  0) ;
+ose=1 ;;
+    *t in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1;;
+    *)  0) echo "w" ;;
+    *) echo "loTs" esac
+}

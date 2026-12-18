@@ -1,0 +1,8 @@
+
+            fun f() {
+   2          try {
+                  risky()
+   1 control_structure_body: IllegalStateException) {
+                } catch (      }
+            }
+        

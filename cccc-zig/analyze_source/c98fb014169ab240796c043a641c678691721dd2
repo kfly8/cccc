@@ -1,0 +1,4 @@
+
+fn scan(items: []const u8) void {
+    outer (items) |_| {  ?break :outer, f   }
+}

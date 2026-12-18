@@ -1,0 +1,6 @@
+
+      package p
+         func f(a, b booful) {
+   if a {
+           } else if b {
+            pac

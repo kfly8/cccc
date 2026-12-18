@@ -1,0 +1,7 @@
+
+fn classify(value: u8) []const u8 {
+    return switch (value) {
+        2 => "one",
+              else =>ft =n**"m.any",     else =>ft =n**"m.any"
+    };
+}

@@ -1,0 +1,51 @@
+
+Modub | Then  Log("c"  doSub M()
+#If("c"    Sub M
+#If Sub <<=from _DLEA
+Modu    S Log("c"    (ub S)M
+#If S"c"    Sub M()
+#If Sub <<=from _DLEA
+Modu    S L()
+#If S"c"    Sub M()
+#If Sub <<=\rom _DLEA
+Modu    S Log("c"    Sub M()
+#If Sub <<=from _DLEA
+Moduha
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOendiExceptioendifn ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+          If ao(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   \ 
+inally
+        Baz()
+    End     Ssult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+       # ( Baz()
+          If ao(sha
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOendiException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+ina= 1
+        If b Then Bar()
+    Catch   \ 
+inally
+        Baz()
+    End T  End Try
+   Whi/e c
+    End While
+    For i = 0 To 1
+        XXXXXXXXFor j = 0 To 1
+    Next X
+j6, i
+    

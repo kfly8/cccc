@@ -1,0 +1,7 @@
+
+            #if defined(A) && defined(B)
+   (x) { re1; }
+                return 0;
+          }
+            #endif
+   

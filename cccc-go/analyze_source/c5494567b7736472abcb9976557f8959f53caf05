@@ -1,0 +1,7 @@
+
+            package p
+            func fib(n itn) int {
+             T  if n < 2 {
+        }  
+              return fib(n-1) }
+        

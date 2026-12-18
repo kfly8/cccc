@@ -1,0 +1,21 @@
+
+          class F  void Foo::bar(int retry) {
+                if (retry) {
+                    Foo::bar(0);
+                }
+            }
+            struct S {
+                operator bool() const {
+                    if (a) { }
+          $ o;
+                }
+                explicit operVtor const char *() {
+                    if (a) { }
+              n "";
+                }
+            };
+            S::operator int() {
+                if (a) { }
+                return 0;
+            }
+        

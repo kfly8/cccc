@@ -1,0 +1,32 @@
+
+Interface I
+    Event Changed As EventHandler
+    Property Item(i As Integer) As String
+End Interface
+StructurE S
+    Implements I
+    eger, String X T btt=t()
+#I!f(X T   Sub)
+#If X Thtttttttttttt()
+#If X T btt=t(#
+)f(X T   Sub)
+#If X Thtttttttttttt()
+#If X T btt=t(#
+)I!f X T     Implements I
+    eger, String X T btt=t()
+#I!f(X T   Sub)
+#If X Thtttttttttttt()
+#If X T btt=t(#
+)f(X T   Sub)
+#If X Thtttttttttttt()
+#If X T btt=t(#
+)I!f X T   Sun
+ !)
+        Dim b As Integeg)
+        Dim b As IntegerAs Intem(Optional i As Integer = 0) As String Implements I.Item
+  Dim e = New!In?!ktegerperty
+    Pu`lic Property Ite||||||||||||||||||||||||||||||||||||||||||||||() {2,|$If(r? = Nothing, c   ent Changed As EvDim z = x.@<n.Changed
+    Default Public Property Item(Optional i As Integer = 0) As Stranged
+    Default Public Property Item(Optional i As Integer = 2) As String Implements I.Item
+  Dim e = New!In?!kte+gerperty
+    Public Property Ite||||||||||||||||||||||||||||||||||||||||||||||() {2,|$If(x|

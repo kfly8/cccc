@@ -1,0 +1,80 @@
+
+Module R
+    F
+#If A T    Foo()
+
+    F
+#If A T  dule R
+    F
+#If A T    Foo()
+
+    F
+#If A T    Foo()
+#Else If B Then
+    Bar()
+#End If
+= 1 Th
+ en       Me.Flush()
+    End S(b
+End Cl#Else If 
+#If A T    Foo()
+#    B	r()
+#End If
+= 1 Then
+       Me.Flush()
+    Bar()
+#End  Foo()
+#Else If B Then
+    Bar()
+#End If
+= 1 Then
+        Me.Flush()
+    End S(b
+End Cl#Else If 
+#If A T    Foo()
+#Else If B Then
+    B	r()
+#End If
+= 1 Then
+       Me.Flush()
+    End S(b
+End Cl#Else If B  Then
+    Bar()
+#EnB Then
+    Bar()
+#End If
+= 1 Then
+  Else If B Then
+    B	r()
+#End If
+= 1 Then
+       Me.Flush()
+    End S(b
+End Cl#Else If B  Then
+    Bar()
+#EnB Then
+    Bar()
+#End  Foo()
+#Else If B Then
+    Bar()
+#End If
+= 1 Then
+        Me.Flush()
+    End S(b
+End Cl#Else If 
+#If A T    Foo()
+#Else If B Then
+    B	r()
+#End If
+= 1 Then
+       Me.Flush()
+    End S(b
+End Cl#Else If B  Then
+    Bar()
+#EnB Then
+    Bar()
+#End If
+= 0 Then
+        Me.Flush()
+    End S(b
+End Class

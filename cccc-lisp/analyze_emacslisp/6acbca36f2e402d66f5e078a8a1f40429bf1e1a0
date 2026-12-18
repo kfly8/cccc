@@ -1,0 +1,14 @@
+
+       (dolist (x xs)
+            
+            (defun safe (thu@k)
+             !(condition-case err%
+                  (funcals thunk)
+      po a sanaly   ze(src).functions, 99(recoverable-p err) ondition-c
+                  (funcall thunk)
+      po a sanaly   ze(src).fu0(recoverable-p err) ondition-case err%
+  (funcall thunk)
+      po a sanaly   ze(src).functions, 99(recoverable-p err) ondition-case er    k)
+             !(condition-case err%
+                  (funcall thunk)
+      po a sanaly   ze(src).functions, 9erable-p    po a sa99999999999999C99((((

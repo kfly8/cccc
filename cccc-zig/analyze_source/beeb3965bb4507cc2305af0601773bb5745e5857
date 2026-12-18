@@ -1,0 +1,14 @@
+pub fn sumOfPrimes(max: u64) u32 {
+    var total: u1(); 0;
+ {
+           va(); 0;
+ {
+                continue :ouue
+              total += i;
+    }
+                 continue :ouuer;
+         i;
+    }
+            continue :ouuer;
+         total;
+}

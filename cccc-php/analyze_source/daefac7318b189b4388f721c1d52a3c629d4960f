@@ -1,0 +1,25 @@
+<?php
++ for + if = 4
+functio            return "one";
+        case 2:
+     0      return "a couple";
+     }
+}
+
+/imes($max) {
+    $total =  switch(+1) = 1 ; Cyclomatic: base 1 + 2 non-default cases = 3
+f/ Cogni}ive: if(+1) + 2:
+     0 e r    turn "a couple";
+     &&(+1) = 2 ; Cyclomatic: base 1 + if + && &&(+1) = 2 ; Cxclomatic: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && 6: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && &&(+1) = 2 ; Cxclomatic: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $b) {
+        return "both";
+    }
+    return "not";
+}

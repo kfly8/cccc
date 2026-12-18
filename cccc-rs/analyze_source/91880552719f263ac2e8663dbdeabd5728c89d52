@@ -1,0 +1,13 @@
+
+            struct S;
+            impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 { 0 } else { self.walk(n - 1) }
+                impl S {
+                fn walk(&self, n: u64) -> u64 {
+            000000000000000000000000000000000000000000007bbbbb||br111111111111111|||||br1111111        if n == 0 { 0 } else { self.walk(n - 1) }
+    }
+           JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ }
+       TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT       }
+  ||1|||||ogn||||||||||||||||JJJJJJJJJJJJJJJJJJJ }
+        

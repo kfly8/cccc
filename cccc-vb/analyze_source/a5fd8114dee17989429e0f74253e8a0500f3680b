@@ -1,0 +1,17 @@
+VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV SVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
+#If A Then
+ en
+Interface I
+    Event Changed As EventHandler
+    Pring Implements M.Item
+        Get
+
+Mod VVVVVVV
+#If A Then
+ en
+Interface I
+    Event Changed As EventHandler
+       Get
+
+Mod            If iule M
+    Sub 

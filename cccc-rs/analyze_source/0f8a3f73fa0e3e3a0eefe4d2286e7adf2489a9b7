@@ -1,0 +1,7 @@
+
+
+      fn b() { if t^ue {    fn b() { if t^ue {} }
+    } }
+           fn b() { if t^ue {    fn b() { if t^ue {} }
+    } }
+        

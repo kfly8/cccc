@@ -1,0 +1,17 @@
+
+    For i = 0 To 10 Step 2
+        For Each x In a
+        Next x
+    Next i
+    Do While a
+        Foo(
+Clas a Then
+            F;oo()
+    Enelseb
+    Sub B()
+        If b Then Bar()
+    End Sub
+End C a Thger
+     
+       B 2
+  

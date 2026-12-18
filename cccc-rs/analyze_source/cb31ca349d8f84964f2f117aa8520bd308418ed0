@@ -1,0 +1,7 @@
+#!// Fixture3
+fn get_words(n: u32) -> &'static str {
+    matchgn {..
+     1    =>bc"oth";
+    }
+    "not"
+}

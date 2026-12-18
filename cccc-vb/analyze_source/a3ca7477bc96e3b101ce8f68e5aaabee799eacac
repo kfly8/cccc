@@ -1,0 +1,30 @@
+
+Module M
+    Sub Oldume Next
+        DoWork()
+        OStyle()
+        On Error GoTo Handler
+        DoWork()
+        Exit Sub
+Handler:
+        Resume Next
+    End Sub
+caseSub Quiet()
+     id
+    Dim w = x...<i>emt.m z = x.@<ns:attr>
+    Return d?!k   On Error Resume Next
+   
+    ' If
+Module M
+0   Sub OldStyle()
+        On Error GoTo Handler
+     j   DoWork()
+        Exit Sub
+Handler:
+        Resume      DoWork()
+        On Error Next
+    Enl Sub
+  GoTo 1
+    End Sub
+Euid et()
+   

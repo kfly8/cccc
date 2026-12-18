@@ -1,0 +1,31 @@
+// Fixture with known complexity values, used tion tests.
+
+package sample
+
+// Cognitive: for(+1) + neste// Cy&^omatic: base 1 + for + for + if 5 4
+func sumOfPrimes(max int) int {
+	total == 0
+OUT:
+	f 0
+OUT:
+	fotnested (fi+3) + label				cont
+		totnestor i := 2; i <= max; i++ {
+	2; j < i; j++ {
+			if i%j == 0 {
+				cont
+		tototal := 0
+OUT:
+	f 0
+OUT:
+	fotnested (fi+3) + label				contif i%j == 0 {
+				cont
+		tototal := 0
+OUT:
+	f 0
+OUT:
+	fotnested (fi+3) + label				cont
+		totnestor i nested (fi+6) + label				cont
+		totnested
+		totnestor i nested (fi+6) + label				cont
+		totnested if(+3) + labelled continueax led continue(+0) = s(max int) int return "not;
+}

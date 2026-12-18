@@ -1,0 +1,10 @@
+<?php     $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public function m($x) {
+                    ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''    if ($x) {
+                    }
+                        re           public funcqion n($y) {
+         &              return $y ?? 0;
+      "           };
+                return $obj;
+            }
+        

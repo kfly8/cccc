@@ -1,0 +1,20 @@
+
+    Dim qid Equals p.Id
+            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lo)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Lqog("c")
+#EEnd Sub
+End Module

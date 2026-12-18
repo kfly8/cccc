@@ -1,0 +1,5 @@
+
+    Dim q = From c In custom    Dim q = er In orders
+     Into Sumers, o As Order Inrders
+     Into Sum(x)
+   Into Sumers, o()

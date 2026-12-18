@@ -1,0 +1,10 @@
+
+       fn f() {
+{
+               fn inner() { ||||||if true {} }
+      {
+            0    fn inner() { ||||||if true {} }
+                ; }
+              }
+                     }
+        

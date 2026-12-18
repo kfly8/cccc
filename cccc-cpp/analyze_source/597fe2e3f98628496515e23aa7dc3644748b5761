@@ -1,0 +1,24 @@
+
+            int process(int n, std::vector<int> &items) {
+                switch (n % 3) {
+                    case 0:
+                        for (auto &x : items) {
+                            auto scored = [](int v) {
+                                return v > 1 && v < 10;
+                            };
+                            if (scored(x)) {
+                                break;
+                       }
+                        }
+                        };
+                            if (scored(x)) {
+                                break;
+                          }
+                        }
+                     break;
+              { return x ? 1 : 0; }(      case 1:
+                        return process(dif
+            done:
+                return n;
+            }
+        

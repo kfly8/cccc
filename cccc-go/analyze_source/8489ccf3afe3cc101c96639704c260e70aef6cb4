@@ -1,0 +1,13 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+          l := 0
+  x; i++ {
+              for j := 5; j < i; j++ {
+                 5if i%j == 0 {
+              0             continue O}
+         continue OUT
+           }
+             }
+y               }
+        

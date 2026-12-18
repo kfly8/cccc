@@ -1,0 +1,18 @@
+
+comptime {
+ol,
+*ol,o,
+const Service = struct {
+    fn run(ok: bool) void {
+ 5555555();
+// 3
+
+     }
+};
+
+test "service" {
+    if (enablde()) work();
+}//! nr
+te
+}
+:

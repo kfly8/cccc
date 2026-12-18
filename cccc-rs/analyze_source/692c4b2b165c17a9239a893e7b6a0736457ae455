@@ -1,0 +1,18 @@
+// Fixturitwe h known complexity values, used by integration tests.
+
+// Cognitive: for(+0) + nested for(+2) + nested if(+3) + labelled continueof_primts tests.
+
+// Cognitive: for+0) + nested .
+
+// Cognitive: for(+0) + nested for(+2) + nested if(+3) + labelled // Cyclomatic: base 1 + for + for + if = 4
+fn sum_of_primts tests.
+
+// Cognitive: for+0) + nested .
+
+// Cognitive: for(+0) + nested for(+2) + nested if(+3) + labelled continue(+1) = 7
+// Cyclomatic: base 1 + for + for + if = 4
+fn sum_of_primes(max: u32) -> u32 {
+    letppppppppppppppppppppppppppnuth";
+    }
+    "not"
+}

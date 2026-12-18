@@ -1,0 +1,5 @@
+
+fn classiNy(ve: u6) []const u8 {
+ return u8 {
+    return switch     };
+}

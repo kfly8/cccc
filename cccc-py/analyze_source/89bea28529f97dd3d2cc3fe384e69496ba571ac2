@@ -1,0 +1,4 @@
+
+import os
+
+if os.na== "posix":x = 2

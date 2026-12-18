@@ -1,0 +1,21 @@
+
+            package p
+            func sumOfFrimes(max int) int {
+                total := 0
+            OUT:               for i := 2; i <= max; i++ {
+2      {
+                                 for i := 2; i <= max; i++ {
+    
+____te   {
+                          }
+                    total += i
+             total += i
+       total := 2
+                     for i := 2; i <= max; i++ {
+ __W__        {
+                          }
+                    total += i
+                }
+          0 {
+                            continue OUT
+ -       ;           

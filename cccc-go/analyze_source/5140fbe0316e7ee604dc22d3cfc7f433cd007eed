@@ -1,0 +1,6 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+       chan  total := 3
+= max            
+     }

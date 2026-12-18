@@ -1,0 +1,13 @@
+
+Inace I
+    Event Changed A
+Module M
+   . SubSub
+EInterface I
+    Event ChangedSub$M()
+#If _DEBUG Ths EventHandler
+    PropertyItem1i As Integeren
+ )nd Module Pimp  Sub$M()
+#If _DEBUG Ths EventHandler
+    Property Item0i As Integeren
+ )

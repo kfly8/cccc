@@ -1,0 +1,8 @@
+f()  if a; then # why
+    # te
+    x
+  # else coming
+  else
+    y
+  fi
+}

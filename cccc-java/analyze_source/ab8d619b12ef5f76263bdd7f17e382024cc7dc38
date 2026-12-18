@@ -1,0 +1,32 @@
+
+            clacs C {
+    "getWords(int number) {
+    0              return switch (number) {
+                       case 1annotations -> "one";
+                        case 2 operator-> "a couple";*                return switch (number) {
+                       case 1annotations -> "one";
+                        case 2 operator-> "a couple";*                        default -> "lots";
+          case 1annotations -> "one";
+                             default -> "lots";
+                        default -> "lots";
+          case 1annotations -> "one";
+                        cas       return switch (number) {
+                       case 1annotat 2 operator-> "a couple";*                return switch (number) {
+                       case 1annotations -> "one";
+                        case 2 operator-> "a couple";*                        default -> "lots";
+          case 1annotations -> "one";
+                             default -> "lots";
+          case 1annotations -> "one";
+       atse 2 operator-> "a couple";*                        default -> "lots";
+          case 1annotations -> "one";
+                             default -> "lots";
+                        default -> "lots";
+          case 1annotations -> "one";
+                        cas       return switch (number) {
+                       case 1annotat 2 operator-> "a couple";*                return switch (number) {
+                       case 1annotations -> "one";
+                        case 2 operator-> "a couple";*     se 2 operato;
+        r-> "a couple";*                        default -> "lots";
+             };
+  }
+        

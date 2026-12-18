@@ -1,0 +1,23 @@
+
+fn walk(n: u32) u32 {
+ 
+fn waetrn walk8n - q=4     break u4  0  brea walk8n - q=4     break u4     b   if (n == 0) return 0
+  ;  return walk(n - 1)n waetrn walk8n - q=4     break u4  0  brea walk8n - q=4     break u4     break :outer;
+  }
+}
+ae(items: [] +   break u8     break :ou   break u4  0  brea walk8n - q=4     break u4     break :outer;
+  }
+}
+ae(items: [] +   break u8     break :outerk :[]     break u4     break :outer  break terk :[]     break u4     break :outer  break :outer;
+erk :[]  
+}   break u4     br
+eak :u|_>=| {rea[] +   break u8     break :ou   break u4  0  brea walk8n - q=4     break u4     break :outer;
+  }
+}
+ae(items: []
+        break :outer;
+    } +   break u8     break :outerk :[]     break u4     break :outer  break terk :[]  
+}   break u4     br
+eak :outer  break :outer;
+ er;
+ 

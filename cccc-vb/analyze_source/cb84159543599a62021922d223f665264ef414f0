@@ -1,0 +1,7 @@
+
+Module M
+    Function GetWors(number As Integer) As String
+        Select Cumber
+                Case 2
+ on
+End Module

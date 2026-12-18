@@ -1,0 +1,11 @@
+
+sub f {
+    my $c) = @_;
+    if ($a) { one(); }
+    elsif ($b)  {
+       if ($c) { two(); }
+  syntax errosyntax error at  if ($c) { two(); }
+  synne(); }
+    elsif ($b)  if ($c) { two(); }
+  syntax errosyntax error at  if ($c) { two();tax errosyntax error at line 15r at line 5 line 16r at line 5  }
+}

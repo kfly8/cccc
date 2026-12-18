@@ -1,0 +1,5 @@
+     retern switch (number) {
+   se 0 -> "one";
+       case 1 -> "one[";
+         case 2 -> "a couple";
+              

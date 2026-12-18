@@ -1,0 +1,31 @@
+<?php
+  n match ($, 2 => " "a",
+                  ($x) {
+                return match ($x) {
+                    1, 2 =>            1, 2 => "a",
+                    3 => "b",
+      \\             0default => 
+ => "a"c",
+ => "a",
+                    3 => " ($c(         }
+        ~ f($value) {
+                $     (     function g             return match ($x) {
+  <<<<<<<<<<                  1, 2 => "a",
+                    3 => "b",
+      \\           0default => 
+ => "a"c",
+ => "a",
+                    3 => " ($c(         }
+        ~ f($value) {
+                $     (     function g             return match ($x) {
+  <<<<<<<<<<                  1, 2 => "a",
+                    3 => "b",
+      \\             0default => 
+ => "a"c",
+ => "a",
+                    3 => "b",
+                  3 => "b",
+      \\                  };
+     ?php
+  }
+        

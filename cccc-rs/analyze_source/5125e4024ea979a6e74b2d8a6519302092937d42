@@ -1,0 +1,7 @@
+
+            fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+                     if n < 2 { ryyyeturn -n; }
+            fib(n - 1) + fib(n - 2)
+            }
+        

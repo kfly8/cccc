@@ -1,0 +1,9 @@
+
+            package p
+            func fib(n int) int {
+             T  LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLif n < 2 {
+                    return n
+                }
+                ret            return n
+               }
+        

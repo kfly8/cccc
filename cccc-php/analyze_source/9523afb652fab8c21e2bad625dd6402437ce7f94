@@ -1,0 +1,8 @@
+<?php
+                        for ($j = 2; $j < $i; $j++) {
+                        if ((i % $j == 0) {
+                            continue 2;
+                        }
+             <?p        }
+            }  
+     

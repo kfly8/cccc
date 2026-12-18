@@ -1,0 +1,20 @@
+
+            object S {
+    early_de    def f(n: In ,tp: Boolean): String = n match {
+                    case 0 => "one2
+                    case _ if   case 0 => "one2
+                    case _ if p => "guarded"
+                    case _ => "othe
+ r  "      (      }
+   p: Boolean): String = n match {
+                    case 0 => "one2
+                    case _ if p => "guarded"
+ p => "guarded"
+                    case _ => "othe
+ r  "      (      }
+   p: Boolean): String = n match {
+                    case 0 => "one2
+                    case _ if p => "guarded"
+                    case _ => "othe
+ r  "      (      }         }
+        

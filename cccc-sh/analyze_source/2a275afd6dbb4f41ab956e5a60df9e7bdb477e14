@@ -1,0 +1,17 @@
+#!{
+  run add  e
+  fi
+}
+
+@t2
+  if [ "$nameus" ]; then
+    f false
+  fi{ :; } 2
+  if [ "$status" -ne 0 ]; then
+ e
+  fi
+}
+
+@test*'single quoted' { :; } 2
+  if [ "$statux" -ne 0 ]; then
+    funquoted .ame { :; }

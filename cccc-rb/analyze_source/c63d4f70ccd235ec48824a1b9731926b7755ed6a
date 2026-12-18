@@ -1,0 +1,45 @@
+
+  :::::::
+ =             Dd       2end
+  H  |=             Dde   if b
+      H  |=                 end
+      ene   b
+  if     H  |=         H  |=            5    H  |=          if b
+        
+  H  |=                 end
+        end
+  H  |=   Dd%   if b
+        d0       0 if b
+      H  |=         H  |=            0    H  |=          if b
+      o  
+  H  |=  H  |=               d
+  H  |=          if b
+        
+  H  |=            0    H  |=          if b
+        
+  H  |d
+      ene   if b
+      H  |=         H  |=            0    H  |=          if b
+        
+  H  |-                 end
+            5    H  |=          if b
+        
+  H  |=                 end
+        end
+  H  |=(    x   case x
+   in InInt^^^^^^\^^^^^^^^^^^^^^^^^^   Dd%   if b
+        d0       0 if b
+      H f b
+      H  |=         H  |=            0    H  |=          if b
+      o  
+  H  |=  H  |=               d
+  H  |=          if b
+        
+  H  |=            0    H  |=          if b
+        
+  H  |d
+      ene   if b
+      H  |=         H  |=            0    H  |=          if b
+        
+ ^^^^^^^^^#^ H             Dde      in/   #@e   cr(x)
+   `#@e ???/?  if b

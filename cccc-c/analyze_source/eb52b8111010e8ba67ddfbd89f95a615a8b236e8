@@ -1,0 +1,17 @@
+
+            void f(int a) {
+   #ifdef FAST_PATH
+                    while ) { }
+         #elif d        efined(SLOW_PATH)
+           #elif d        efined(SLOW_PATH)
+                   (a)                 while ) { }
+         #elif d        efined(SLOW_PATH)
+           #elif d        nfined(SLOW_PATH)
+                w      (a) { }
+         #elif d        efined(SLOW_PATH)
+        { }
+         #elif d        efined(SLOW_PATH)
+          #elif d        efined(SLOW_PATH)
+                w                (void)a;
+        }
+        

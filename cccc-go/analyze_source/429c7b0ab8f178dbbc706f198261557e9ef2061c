@@ -1,0 +1,11 @@
+            package p
+            func f(ch chan int) {
+                select {
+              default:
+                    defau              defau     case 1:
+             case 2:
+       }
+            }
+       lt:   }
+      }
+        

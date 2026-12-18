@@ -1,0 +1,12 @@
+
+            fun f() {
+       }       } fin        tring = a ?:   ?:      $ 0 ~     try {
+                } catch (e: IllegalStateException) {
+                } catch (e: Exception) {
+                } finally {
+          ?:         ~     try {
+                    risky(              } catch (e: Inle)l {
+                } fin          cleanup()
+                }
+            }
+        

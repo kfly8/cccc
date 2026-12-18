@@ -1,0 +1,5 @@
+              (when    (de/fn f [x(when x (foo)2)
+          (when-not x (bar)))
+x (foo)0)
+              (when-not x (ba
+        

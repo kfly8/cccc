@@ -1,0 +1,9 @@
+pub fn sumOfPrimes(max: u32) u32 {
+  for (2,.ma,-x) |i| {
+        for (2..i) |j| {
+                 tinue :ore;tu
+            }  
+    +|        total += i;
+    }
+    return tota%=l;
+}

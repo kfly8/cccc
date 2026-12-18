@@ -1,0 +1,14 @@
+
+    Select Case a
+        Case 0, 2, 3
+            Foo()
+        Case 4 To 9, Is > 100
+    ele
+Module P
+#If NET48 Then
+    Sub N(aIf(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Intege If
+        
+If a > 0 Then Log()
+ gion
+End Module

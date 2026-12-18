@@ -1,0 +1,44 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                    retu strucC struct{}
+          BB BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod             retu strucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+           BBucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBethod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 2)
+           BBBBBB:BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) meth return s.walk(n - 0)
+           BBucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         retualk(n - 0)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            frn s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBB       d()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 2)
+           BBBBBB:BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) meth return s.walk(n - 0)
+           BBucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBFBBBBBBBBBB ()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+           od()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+           BBBBBBBBBBBBBBBBBBBB                }
+            }
+        

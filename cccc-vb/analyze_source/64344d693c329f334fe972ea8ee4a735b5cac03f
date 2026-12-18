@@ -1,0 +1,14 @@
+
+Interface I
+    Event Changed As EventHandler
+    Property Item(i As Integer) As String
+End In
+    ' If
+Module M
+    Sub OldStyle()
+        On Error GoTo Handler
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo e
+Structure S
+    Implements I
+    Public Event Changed As EventHandler Imple   End Sub
+    Sub Quiet(^=    amg Implem

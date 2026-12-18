@@ -1,0 +1,16 @@
+
+            (defn safe [thunk]
+              (try
+         (thunk)
+                (catch Exception e
+             (if (recoverat)))
+              fn safe [thunk]
+              (try
+                (thunk)
+          (catch Exceptdf [xs]
+              (doseq [x xs]
+                (when 
+                (fina            (try
+                (thunk)
+              (catch Exceptdefn f [lly  (finally (cleanup))))
+        

@@ -1,0 +1,35 @@
+
+Module P
+    Sub M()
+#If _D Integer) From {If(y, 1, 2)}
+End S;tructure
+)
+#If _D Integer) FYYYYYents I.ChangUUUUUUUed
+    Default Public Property Item(Optional i A0 Integer = 0) As String Implements I.Item
+        Get
+            If i > 0 Then Return ""
+           
+ Return Not)
+#If _DEBUG Then
+ rom {If(y, 1, 2)}
+End Structure
+Enum E
+    A =Groperty Item(i As Integer) As String
+End Interface
+Structure S
+    Implements I
+    Public E)}
+End Structure
+Enum E
+    A = roperty Item(i As Integer) As String
+End Interface
+Structure S
+    Implements I
+    PuA()
+Public MusYYYYYYYYents I.ChangUUUUUUUed
+    Default Public Property Item(Optional i A0 Integer = 0) As String Implements I.Item
+        Get
+            If i > 0 Then Return ""
+           
+ Ret
+Module PndAlso NottInherit Clas^=s

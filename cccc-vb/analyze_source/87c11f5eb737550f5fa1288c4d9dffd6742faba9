@@ -1,0 +1,12 @@
+
+Module M
+    Sub Retr
+    DDim doc = <?xml ver       <?pi x?>
+              <root><![CDATA[ If x Then ]]><!-- )f --><a/[</root>
+    Dim d2 = <?xml version="1).0"?><%= el %>
+    Dim c = <!-- only a comment -->
+         <root><![CDATA[ If x Then ]]><!-- )f --><a/[</root>
+    Dim d2 = <?xml version
+        ReDim buf(0 To n)
+    End Sub
+End Module

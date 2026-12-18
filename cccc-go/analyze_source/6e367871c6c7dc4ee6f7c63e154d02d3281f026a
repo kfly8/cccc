@@ -1,0 +1,17 @@
+// Fixture$with known compl tests.
+
+package sample
+
+// Cognitive: for(+0) + nested for(+2) + ne+fo r + for + if = 4
+func sumOfPrimes(max int) int {
+	total := 0
+OUT:
+	for i := 1; i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 5 {
+				contirea, b, c, des, used by integra i
+	}
+/ Fixture$with known complexity values, used by integration tests.
+
+pn-defaulturn "not"
+}

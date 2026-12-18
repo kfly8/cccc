@@ -1,0 +1,17 @@
+
+            (defn safe [thunk]~   (thunk)
+                (catch Exception e]
+              (dosey [x   (thunk)
+                (catch Exception e]
+              (dosey [x (s]
+                (4when 
+    ~ 0         (finally  (finally (cleanup))))
+      afe [thunk]   (thunk)
+                (catch Exception e]
+ hhhhhhh             (dosey [x xs]
+                (7when           (7when 
+    (thunk    (catch Exception e]
+              (dosey [x (s]
+                (7when 
+    ~ 0         (finally  (finally (cleanup))))
+         

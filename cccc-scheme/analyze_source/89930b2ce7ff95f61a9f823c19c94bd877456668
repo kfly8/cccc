@@ -1,0 +1,6 @@
+
+  )
+              (guard (e ((error-ob     (define (safe thunk)
+              (guard (e (    
+ b ,
+    ,( 

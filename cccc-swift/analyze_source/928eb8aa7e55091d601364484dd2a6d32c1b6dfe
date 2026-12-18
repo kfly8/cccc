@@ -1,0 +1,9 @@
+
+        va   var greeting: String {
+    }
+         var greeting: String {
+    }
+        class C {
+           va   var greeting: String {
+        }
+        

@@ -1,0 +1,6 @@
+
+            struct S;
+            enum S {
+ nreu {2}
+       }
+      ||(/*ERROR*/)||| walk(&sel.. n: u64)      

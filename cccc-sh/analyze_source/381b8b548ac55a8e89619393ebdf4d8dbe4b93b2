@@ -1,0 +1,15 @@
+f() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a && b ]]
+}
+; then en y; fi
+  fi
+} && b ]a; c; then y; fi
+  fix
+  elib ;check() { # @test
+  [[ a && boper ]]
+}
+c; /hen y; fi
+  fi
+}

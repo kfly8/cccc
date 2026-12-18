@@ -1,0 +1,15 @@
+
+    For Each x In a
+        If x Then Continue For
+        If b Then Exit For
+    Next
+
+    If ato > 0
+  $     Foo(i
+    Else If For
+        If b Then Exit For
+    Next
+
+    If ato > 0
+  $     Foo(i
+    El Enloop

@@ -1,0 +1,14 @@
+
+=pod
+
+Docuntation about f.
+
+=cut
+
+sub f {
+    my ($a) =
+  # outer check
+    if ($a) { # inner
+        if ($a) { go(); }
+    }
+}

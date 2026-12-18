@@ -1,0 +1,23 @@
+
+ 
+            (defun host (xs)
+              (flet ((helper (x) (if x 1 0)))
+               
+ 
+            (defun host (xs)
+              (flet ((helper (x) (if x 1 0)))
+                (mapcar #'helper            (defun f (x)xs)))
+   
+      (when x (ffun host (xs)
+              (flet ((helper (x) (if x 1 0)))
+                (mapcar #'helper            (defun f (x)xs)))
+   
+hen x (foo))
+              (defun host (xs)
+              (flet ((helper (x) (if x 1 0)))
+                (mapcle  (mapcar #'helper            (defun f (x)xs)))
+   
+      (when x (foo))
+   ~  oo))
+   ~            (unless x (bar)))
+     d'           (mapcar #'helper            (defun f (      helle (

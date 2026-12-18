@@ -1,0 +1,10 @@
+
+            package p
+    func f(a bool, items []int) {;
+                for a {
+                }
+            for i := range items {
+           }tems {
+  VVVVVV   }
+            }
+   

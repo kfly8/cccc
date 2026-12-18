@@ -1,0 +1,10 @@
+<?php
+            functioDn xost($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                    public function m($x) {
+                        i function n($y) {
+                        return $y ?? 0;
+                    }
+                 $obj;
+            }
+ hos    

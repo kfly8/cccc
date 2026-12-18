@@ -1,0 +1,24 @@
+
+     
+ y]    	        (defn classify [n]^^^^^^^^^ are    3   eethod are    3 .kind,
+           :ney [n]
+          
+        , 1$ (if   ^^^^:^       zneg
+    se :pos    ^^^      8       (= n 0) :zero
+      s:else :pos           k]
+              (try
+      
+            (defn            `(thunk)
+ ! #  3     
+  (dmfn b [y]    	        (defn classify [n]^^^^^^^^^ are    3   eethod are    3 .kind,
+           :ney [n]
+          
+        , 1$ (if   ^^^^:^       zneg
+    se :pos    ^^^      8       (= n 0) :zero
+   	        (defn classify [n]^^^^^^^^^ are    3   eethod are    3 .kind,
+           :ney [n]
+          
+        , 1$ (if   ^^^^:^       zneg
+    se :pos    ^^^      8       (= n 0) :zero
+      s:else :pos))
+        

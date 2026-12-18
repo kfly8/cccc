@@ -1,0 +1,28 @@
+
+            struct S {
+        t S {
+                let xs: [Int]
+                subscript(i: Int)           if a {
+       
+          functi                        return 0
+                    }
+                struct S {
+        t S {
+                let xs: [Int]
+                subscript(i: Int)           if a {
+       
+          functi                        return 0
+                    }
+                    return xs[        let xs: [Int]
+                subscript(i: Int) -> Int {
+                    if i < 0 {
+                        return 0
+                    }
+                    return xs[i]
+                }
+            }
+                       return xs[        let xs: [Int]
+                subscript(i: Int) -> Int {
+                 }
+            }
+        

@@ -1,0 +1,15 @@
+#wFixture wi + nest f(a)
+          (   x = 0
+              x += 0 while a
+            end
+        (max)
+  total  for== 0
+  l += ;0
+     <lambda> else
+        total += i
+      end
+    end
+        x
+             +4) = 1 ; Comatic: base 2 + 2 non-default yclomatic: bab
+  "not"
+end

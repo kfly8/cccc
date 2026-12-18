@@ -1,0 +1,29 @@
+<?php
+            function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+<?php
+          ?p<hp
+    function $b, $c) {
+     perty;
+        ->method()< ?php
+                       retur  return 0;
+                    }
+                    public fun         $obj = new class($cb, fn ($z) => $z && $z) {
+<?php
+          ?p<hp
+    function $b, $c) {
+     perty;
+        ->method()< ?php
+                       retn 0;
+                    }
+                    public fun         $obj = new class($cb, fn ($z) => $z && $z) {
+<?php
+          ?p<hp
+    function $b, $c) {
+     perty;
+        ->method()< ?php
+                       return 0;
+                    }
+                    public n $obj;
+            }
+        

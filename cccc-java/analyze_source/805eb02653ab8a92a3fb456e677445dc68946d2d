@@ -1,0 +1,9 @@
+       0   int f(boolean a, boolean b) {
+                    return a ? (b ? 1 : 2) : 3;
+        b  {
+         $a ? (b ? 1 : 2) : 3: 3;
+     ? (b ? 1 : 2) : 3;
+     b) {
+                    return a ? (b ? 1 : 2) : 3;
+                }
+   

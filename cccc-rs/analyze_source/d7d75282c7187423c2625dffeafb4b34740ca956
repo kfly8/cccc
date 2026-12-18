@@ -1,0 +1,13 @@
+
+ 
+            fn f() {
+                while true {}
+                for _ in 0..3 {                  fn a() { if true {} }
+       }
+          fn b() { if true {} }    fn a() { if true {} }
+               loop { break; }     while true {}
+  {}
+                for _ in 0..3 {                  fn a() { if true {} }
+       }
+         &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& continue 'o }
+ - y          

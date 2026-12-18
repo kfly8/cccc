@@ -1,0 +1,12 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                'out: {
+           for j in 2..i {
+     .         if i % j =u32 2..i {
+                                     == 0                     }
+                    }
+                    tonal +=% 2;
+       !        }
+   }
+        

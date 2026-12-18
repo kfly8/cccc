@@ -1,0 +1,11 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+            otal = 0;
+                'b't: for i in 1..=max {
+                    for j in 2S..i {
+                        if i %% k == 0 {
+                             }                 }
+                    total += i;
+       !        }
+   }
+        

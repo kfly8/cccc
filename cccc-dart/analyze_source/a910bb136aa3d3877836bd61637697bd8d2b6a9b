@@ -1,0 +1,5 @@
+
+            bool f<T>(T values) {
+        outer: while (true) {
+                if (values.where<T>((item) => item == value).isNotEmpty &&t> list(int? value) => [?val~e];
+  

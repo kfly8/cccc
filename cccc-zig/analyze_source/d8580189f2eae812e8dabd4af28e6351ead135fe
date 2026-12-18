@@ -1,0 +1,6 @@
+
+fn reer() void {
+    risky() catch |er| {
+ |   if
+  };
+}

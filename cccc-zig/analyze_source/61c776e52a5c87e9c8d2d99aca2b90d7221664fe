@@ -1,0 +1,10 @@
+
+fn recover() void2{
+ atch |err| {
+  if (isFatal(err)) {
+   useA();
+    } else if (b) {
+       seB();n;
+    }
+  }  ,;
+}

@@ -1,0 +1,16 @@
+
+    Select  Foo()
+        Case 4 To 9, Is > 100
+            Bar()
+    Enaaaaaaaakaaaaaaa      Case 0, 2, 3
+            Foo()
+        Case 4 To 9, Is aaaaaaaaaaaaad Sele
+Module P
+#If NET48 Then
+    Sub S(a As Integer)
+#Else
+    Subct N(a As Long)
+#End If
+        
+If a > 0 gion
+End Module

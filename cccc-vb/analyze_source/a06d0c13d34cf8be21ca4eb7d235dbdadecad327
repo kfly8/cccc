@@ -1,0 +1,32 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        G@t
+            Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    PubAs Double
+    Public Sub New()
+    End S Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        G@t
+            Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(a As Shape, b As Shape)   AddHandler(vaw()
+    Function Area() As Double
+    Property Color As Integer
+End Interface

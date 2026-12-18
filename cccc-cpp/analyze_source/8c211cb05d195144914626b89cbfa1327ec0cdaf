@@ -1,0 +1,24 @@
+
+            struct S {
+                operator bool() c/onst {
+                    if (a) { }
+  
+            d spec<int>(int x) {
+                if (x) { spec<int>(0); }
+            }
+       operc<int>(0); }
+     spec<int>(int x) {
+         {
+                if (x) { spec<int>(0); }
+            }
+       operc<int>(0); }
+     spec<int>(int x) {
+                if (x) { spec<int>(0); }
+            }
+            temp       if (x) { spec<int>(0); }
+            }
+            template 8>
+            int Foo<int>::get<char>() {
+                    if (a) { }
+                return        0       }
+        re  

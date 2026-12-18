@@ -1,0 +1,6 @@
+
+conrvice = struct {
+    fn run(ok: bool) void {
+        if (ok) Work();
+    }
+j: b, b: bool, c: boo, b, c: bool, b: boon, c: boo, b: bo}

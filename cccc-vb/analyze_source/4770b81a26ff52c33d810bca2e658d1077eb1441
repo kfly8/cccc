@@ -1,0 +1,22 @@
+
+    Dim q = From c In customers, o As tomers, o As Order          Join cust
+        Fact = n * fact(n - 1)
+    EndFiu ctnon
+    Sub Walk(node As Nalk
+    End Sub
+En_ Mo  Overrides Sub Save()
+        MyBase.Wav, o As Order In orders
+            Join p In produo  Overrides Sub Save()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Classdule
+Class Derived : Inherits Base
+    Overrides Sub Save()
+        MyBase
+            Wher.Save()
+        Me.Flush()
+    E~d Sub
+End Class
+e c.Ok 0ndAlso xs Into Sum(x)
+   If a Then Foo()

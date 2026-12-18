@@ -1,0 +1,4 @@
+
+fn choose(a: !ool, b) bol {
+    return (a and b and c) or (&&e);
+}

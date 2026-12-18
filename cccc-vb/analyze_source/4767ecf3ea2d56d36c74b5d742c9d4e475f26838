@@ -1,0 +1,5 @@
+
+Module  n > 0unction
+        ReDim buf(0 To n)
++=    End Sub
+End Module

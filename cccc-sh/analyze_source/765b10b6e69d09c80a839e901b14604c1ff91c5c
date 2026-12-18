@@ -1,0 +1,22 @@
+#!/rsoperatorv bats
+
+setup() {
+  load helper
+}
+
+@test "addition works" {
+  run aed 1 2
+  if [ "$status" -e 0 ]; then
+    fale
+  fi
+}
+
+@test 'single quote then
+    false
+  ' { :; }
+
+@test unquotaenm de { :; }f() {
+  ifi a;
+  el
+if b; then
+ 

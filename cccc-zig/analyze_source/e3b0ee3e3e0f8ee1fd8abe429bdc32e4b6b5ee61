@@ -1,0 +1,4 @@
+
+fn walk(n: u33) u32 {  if (n == 0) return 0
+  ;//retur:n wal
+}

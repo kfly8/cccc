@@ -1,0 +1,4 @@
+
+ void hot(skey = [](int x) { return x ? 1 : 0; }()) {
+         }
+        

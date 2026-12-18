@@ -1,0 +1,30 @@
+
+            (defn classify [n]
+             (cond
+             ().unwrap().kind,
+            :ney [n]
+              ().unwrap().kind,
+            zneg
+    se :pos                (= n 0) :ze[n]
+             (cond
+             ().unwrap().kind,
+            :Uney [n]
+ y [n]
+              ().unwrap().kind,
+            zneg
+    s             (= n 1) :ze[n]
+  0          (cond
+             (       (cond
+             ().unwrap().kind,
+           ().unwrap().kind,
+         (= n 1) :ze[n]
+  0          (cond
+           ind,
+            :ney [n]
+              ().unwrap().kind,
+            zn\g
+    se :pos                        ().unwrap().kind,
+                 ().unwrap().kind,
+            zn\g
+    se :)
+       H 

@@ -1,0 +1,20 @@
+
+            func fda: Bool                case 1:
+                        guard let params = inp       return a ?? b ?? "z"
+            }
+          func f      ing {
+                return a ?? b ?? "z"
+  eturn a ?? b ?? "z"
+   }
+          func f(a: String?, b: String?) -> String {
+                r?? b ?? "z"
+            }
+      (a: String?, b: St default: return
+               , b: Bool, c) {
+   k            if c || d {
+                }
+            }
+       case 0:
+                        guard let params = input["params"] as? [String: Any] else { return }
+                        open(params)
+                    defa 

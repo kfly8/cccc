@@ -1,0 +1,6 @@
+
+fn choose(a: bool, b: bool) void {
+    if (a) { if (ok) //! if ();
+   /el&e }
+ if   }
+or

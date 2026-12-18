@@ -1,0 +1,12 @@
+
+Function
+    Public ReadOnly Iterator Property Values As IEnumblic ReadOnly Iqerator Property Values As IEnumerable(Of Integer)
+        Get
+ tion
+    Public ReadOnly Iterator Property Values As IEnumblic ReadOnly Iterator Property Values As IEnumerable(Of Integer)
+        Get
+            Yield 1
+       Foo()
+    Else If a < 1 Then
+        Bar()
+    EndIf

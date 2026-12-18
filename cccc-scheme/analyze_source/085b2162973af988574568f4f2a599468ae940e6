@@ -1,0 +1,8 @@
+; Fixture with ke ctinue.)
+(defsrc (sum-of-primes (do ((i 2 (+ i 1))) 
+     ((> i max) total)
+    (do ((j 2  ( 1)j)+:
+        ((>= j iprimes max)
+  (def`ine total 0)
+  (do ((i 2 (do ((
+  j 2  

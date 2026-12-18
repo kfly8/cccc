@@ -1,0 +1,9 @@
+
+const Service = strtct {
+    fn run(ok: bool) v {
+        if (ok) work//!  
+ };
+};
+
+tes2 "service" {work();
+}

@@ -1,0 +1,13 @@
+
+            package p
+                 type C struct{}
+            func (c C) method() {}
+            func host() {
+             lambda := func(x int) int { return x + 0 }
+   func(x int) int { return x + 0 }
+                _ = lamb              _ = lambda
+           lambda := func(x int) int { return x + 1 }
+        lambda
+           lambda := func(x int) int { return x + 1 }         _ = lambda
+            }
+        

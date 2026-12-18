@@ -1,0 +1,6 @@
+
+    Ssk.Run(Sub()                     If ready Then Go()
+                 End Sub)
+         If ready Then
+    End Szb
+End Module

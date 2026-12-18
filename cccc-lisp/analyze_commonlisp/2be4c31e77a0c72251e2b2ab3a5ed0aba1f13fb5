@@ -1,0 +1,9 @@
+
+            (defun sum (n)
+             (do ((i 1 (+ i 1))
+                   (a 0 (+ acc i)
+          ))
+        (    (do ((i 0 (+ i 1))
+                   (acc 0 (+ acc i)
+          ))
+       (     

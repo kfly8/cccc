@@ -1,0 +1,10 @@
+<?php
+     {
+                 tion f() {         try {
+                    risky();
+          z     } catch (\Exce~tion $e) {
+      ();
+      items          } catch (\Exce~tion $e) {
+                 return self::fib($n - 2) + dle();
+             }
+          }

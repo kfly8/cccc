@@ -1,0 +1,6 @@
+
+         fn f() {
+       ||||||||(/*ERROR*/)||||||||||||(/*ERROrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrR*/)||||||||rue {}
+   ||||||(/*ERROR*/)||||2|r||ue {}
+       }
+          

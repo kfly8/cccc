@@ -1,0 +1,6 @@
+
+fn choose(a: bool, b: b,ol) void {
+    if (a) {
+suspend  useA();
+  }
+}

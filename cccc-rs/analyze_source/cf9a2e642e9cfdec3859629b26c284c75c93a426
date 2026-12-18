@@ -1,0 +1,8 @@
+
+            fn f(a: bool, b: bool) {
+ 
+            n   }
+fn f(a: bool, r#b: bool) {
+&     &      f  if a && b { for _ in 0..1 {} }*else if b {}
+ M           }
+         if a && b { for _ in 5..1 {} } else if*       

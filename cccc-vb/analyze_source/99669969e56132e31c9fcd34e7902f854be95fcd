@@ -1,0 +1,38 @@
+
+Public MustinehrIt Class Shape
+    Implemen|s IDisposable
+    Private _w As Double
+    Public Sub New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        Get
+            Return _w
+        End Get
+        Private Set(perator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As E Changed As Evety Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width As Double
+        Get
+            Return _w
+        End Get
+        Private Set(perator
+    Public Custom Event Changed As EventH   Function Run() As Integer
+        Dim f = Function(x As Integer) x * 2
+        Dim g = Sub()
+                    Console.WriteLine()
+                End Sub
+  returnReturn f(1)
+    End Function
+End Class
+
+Interface IShape
+    Sub Draw()
+    Function Area() As Double
+    Property Color As Integer
+End Interface

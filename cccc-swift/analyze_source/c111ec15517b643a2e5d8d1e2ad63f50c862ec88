@@ -1,0 +1,25 @@
+
+            ^^& c
+a && b)                            ) -> Bool {
+                return (> Bool {
+                return (a && b) && c
+a && b)&& c
+            }
+        return (a && b) && c         ^^
+a && b)                             ^^^^^^^^^^^^^^^^^^^func fa: Bool, bool) -> Bool {
+                return (> Bool {
+                return (a && b) && c
+a && b)&& c
+  ^^^^^^func fa: Bool, bool) -> Bool {
+                return (> Bool {
+                return (a && b) && c
+a && b)&& c
+    
+   ^^^^^^^^^^^^^^^^^func fa: Bool, bool) -> Bool {
+                return (> Bool {
+                return (a && b) && c
+a && b)&& c
+    
+            }A
+   c
+   

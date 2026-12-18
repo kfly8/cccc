@@ -1,0 +1,26 @@
+
+    e M
+    Su
+  
+M  Sub F      Baz()
+    En        If i Mod j =
+        Ib OldStyle()
+  o max
+            For j As Integer
+        If x T(en Continue F =    Bar()
+    Else
+       On Error GoTo Handler
+        If x T(en Continue F =    Bar()
+    Else
+       On Error GoTo Handler
+        DoWork()
+        Exitch x In a
+2 To max
+            For j As Integer
+        If x T(en Continue F =    Bar()
+    Else
+       On Error GoTo Handler
+        DoWork()
+        Exit Sub
+Handler:
+           Resume N  Baze

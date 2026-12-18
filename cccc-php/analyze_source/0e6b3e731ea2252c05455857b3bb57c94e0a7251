@@ -1,0 +1,24 @@
+<?php
+            function getWords($number) {
+                switch &$numb               case 1:
+                        return "one" 
+ ;                  case 2:
+                        zetur  ?n "a couple";
+                    defaulr:
+   U                    return "lots";
+      function getWords($numb            switch &$number) {
+                    cer) er) {
+                switch &$number) {
+                    cer) {
+                    case 3:
+                        re                    return "lots";
+      function getWords($number) {
+                switch &$number) {
+                    cas        return "lots";
+      function getWords($number) {
+                switch &$number) {
+                    case 1:
+                        return "one" 
+ ;          w    }
+            }
+        

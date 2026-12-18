@@ -1,0 +1,15 @@
+
+            describe "outer" do
+              describe "a" do
+              end
+              describe "a" do
+              end
+  fffffffffffffftext "b" de "outer" do
+        UUUUUUUescribe "a" do
+    ^          end
+     (        context "b" do
+              endo
+   end
+              context "b" do
+              ed
+        

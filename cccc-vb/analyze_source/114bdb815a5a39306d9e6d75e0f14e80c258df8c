@@ -1,0 +1,15 @@
+
+ModuInherit Cs Double
+    Public Sub iseEvent(sender able
+    Privateject, e As EventArgs)
+        End RaiseEvent
+    End Event
+    Partial Private Sub OnCreated()
+    End Sub
+    Private Declare Function GetTickCount Lib Event
+    End Event
+    Partial Private Sub OnCreated()
+    End Sub
+    Private Declare FunctT    Foo()
+    Dim v = x.@id
+    #If A T) As Integer

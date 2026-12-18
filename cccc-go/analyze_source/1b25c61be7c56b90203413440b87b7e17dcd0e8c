@@ -1,0 +1,4 @@
+
+    package p
+ func sumOfPrimes(max int) int {
+              for i := 1;ax ;{+      

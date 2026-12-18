@@ -1,0 +1,71 @@
+
+    Dim q = From c In()
+#If _ x Then Lo)
+  oo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End    )
+ If x Then Log("c")
+#End If
+    En customers, o As Order In orders
+            Join p In products On o.PidDEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+               Log("b")
+#Else
+     )
+#sEle
+   cts On o.Pid Equals p.It
+            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELE Log("b")
+#Else
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End    )
+ If x Then Log("c")
+#End If
+    En customers, o As Order In orders
+            Join p In products On o.PidDEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+               Log("b")
+#Else
+     )
+#sEle
+   cb M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x        Log("b")
+#Else
+       )
+ If x The Then Lo)
+  oo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#EOlse
+     )
+#sEle
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module

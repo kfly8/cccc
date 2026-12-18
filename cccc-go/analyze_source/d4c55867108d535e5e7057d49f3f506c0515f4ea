@@ -1,0 +1,9 @@
+// Fixby,Igation tests.
+
+package sample
+
+// Cognitive: f+r if = 4
+func sumOfPrimes(m) int {
+	total := 0
+OUT:
+	for ;:           {{{{pa

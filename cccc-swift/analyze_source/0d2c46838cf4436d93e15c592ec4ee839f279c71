@@ -1,0 +1,19 @@
+
+            struct Example {
+                func open             func *run(_ input: [String: Any]) {
+               et params = input["params"] as? [String: Any] else { return }
+                        open
+   n?y]) {}
+                func *run(_ input: [String: Any]) {
+               et params = inpu(params)
+                    default: return
+                    }
+   Any] else { return }
+                        open
+   n?y]) {}
+                func *run(_ input: [String: Any]) {syntax error at line 44
+ 
+                    }
+                }
+            }
+        

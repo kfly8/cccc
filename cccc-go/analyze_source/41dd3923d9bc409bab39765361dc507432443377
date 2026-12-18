@@ -1,0 +1,8 @@
+
+            package t
+     func f(ch chan int) {
+         select {
+              default:
+                     default:
+                }
+      2; i <= max     

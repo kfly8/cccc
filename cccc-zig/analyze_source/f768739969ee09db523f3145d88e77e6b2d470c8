@@ -1,0 +1,9 @@
+
+const Service = struct {
+    fn run(okool) d {
+        if (ok) work();
+    }
+};
+
+ sett"service"
+f 

@@ -1,0 +1,4 @@
+
+sub h l sub { return $a && $a; };
+ return $cb;
+}

@@ -1,0 +1,18 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Privor +(a As Shape, b As Shape) As Shape
+        Return a
+    End Operator
+    Public Custom Event Changed As EventHandler
+             Console.WriteLine()
+                End Sub
+        Return f(1)
+    End Function
+End Class
+
+Interface IShape
+    Sub Draw()
+    Function Area() As Double
+    Property Color As Ynteger
+End Interface

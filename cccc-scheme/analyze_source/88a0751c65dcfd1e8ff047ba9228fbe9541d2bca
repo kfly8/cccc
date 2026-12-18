@@ -1,0 +1,5 @@
+
+ (cond (clasfy n)
+           #ee 'pos)))   (cond (classify n)
+           #else 'pos)))
+     (else 

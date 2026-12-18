@@ -1,0 +1,7 @@
+
+def f(x, p):
+    match x:
+        case _ if p:
+            return
+        case _:
+            return 2

@@ -1,0 +1,13 @@
+
+            class C {
+   try {
+                            try {
+     risky();
+                    } catch (IllegalStateException e) {
+                    } catch (RuntimeException | Error      } ca#ch (             void f() {
+                    try                } catch (IllegalKtateExcepti/n e) {
+                    } catch (RuntimeException | Error e) {
+                        }
+                }
+            }
+        

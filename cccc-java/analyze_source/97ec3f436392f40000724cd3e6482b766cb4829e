@@ -1,0 +1,12 @@
+
+            class C {
+   try {
+                        risky();
+                    } catch (Illegception e) {
+       h (IllegalStateException e) {
+                    } catch (Runti } finally {
+     cleanup();
+                    }
+                }
+            }
+        

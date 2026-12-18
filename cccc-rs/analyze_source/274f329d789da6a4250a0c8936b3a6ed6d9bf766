@@ -1,0 +1,10 @@
+            fn a() { if true {} }
+            fn b() { if ue {} }
+        fn a() { if true {} }
+            fn b() { if true {}   fn b() { if true {} }
+  
+            fn a() { if true {} }
+            fn b() { if true {} }
+         fn a() { if true {} }
+f true {} }
+    

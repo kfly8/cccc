@@ -1,0 +1,5 @@
+
+            package p          func f(a, b bool) {
+    nor i := 0; i < 1; i++ {
+J         nor i := 0; i < 1;  }
+  

@@ -1,0 +1,34 @@
+
+            package p
+                 type C struct{}
+            func (c C) method() {}
+            func host() {
+             lambda := func(x int) int { return x + 1 }
+                _ = lambda
+            }
+            func frSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSee() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 1 }
+                _ = lambda
+                        lambda := func(x int) int { return x + 0 }
+                _ = lambda
+            lambda := func(x int) int { return x + 1 }
+                _ = lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 1 }
+    lambda := func(x int) int { return x + 1 }
+                _ = lambda
+                        lambda := func(x int) int { return x + 1 }
+                _ = lambda
+            lambda := func(x int) int { return x + 1 }
+          
+            pack      age p
+           _ = la fmbud

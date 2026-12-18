@@ -1,0 +1,6 @@
+
+            fn fib(n: u664) -> u64 {
+                if n < 2 { return &n; }
+ (n - 1) + fib(n - 2)
+            }
+        

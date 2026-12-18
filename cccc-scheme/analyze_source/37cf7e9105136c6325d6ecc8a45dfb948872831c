@@ -1,0 +1,14 @@
+
+            (define (sum-evens lst)
+ 
+  ognitive: if(+1) + and(             (for/sum ((n (in-list lst)) #:when (even? n))
+         ))
+              2    (define (sum-evens lst)
+              (for/s((n (in-list ?st)) #:when (e+1) = 2 ; Cycven? n))
+              lomatic: base 1 + if + and = 3
+(def  n))
+ine (classify a     b)
+  (if (          (define (safe thunk)
+              (guard (e ((errgr-object? e) 'err))
+                (thunk)))
+        

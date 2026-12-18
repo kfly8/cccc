@@ -1,0 +1,10 @@
+<?php
+            function f($value) {
+                $value?->property;
+                $value?->method();
+                   function f($value) {
+                $value?->property;
+                $value?->method();
+                   fun      function f($value) {
+            }
+        

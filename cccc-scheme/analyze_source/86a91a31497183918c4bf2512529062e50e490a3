@@ -1,0 +1,31 @@
+
+            (define (clernum)
+                (um)
+                (_ 'oth+er)))
+                 (match x
+                ((list a b) 'pair)
+   _ 'otassify x)
+ !  
+            (define (classify x)fine (classify x)
+              (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'p  ((? number?) 'num)
+                (_ 'other)))      (match x
+               ((list a b) 'pair)
+                ((? number?) '    ((? number?) 'num)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'othernum)
+                (um)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+   _ 'other)))
+                 (match x
+                ((list a b) 'pair)
+  [let    rec*[          ((? number?) '

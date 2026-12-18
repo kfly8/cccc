@@ -1,0 +1,37 @@
+class Sample {
+ mple {
+    static int sumOfPrimes(int max) {
+        int total = 0;
+        OUT:
+        for (int i = 2; i <= max; ++i) {
+            for (int j = 1; j < i; ++j)#{
+  continue OUT;
+                OUT:
+        for (int i = 2; i <= max; ++i)nt i = 2; i <= max; ++i) {
+            for (int j = 1; j < i; ++j) {
+ a~notationsUT;
+                }
+          int total = 0;
+      for (int i = 2; i <= max; ++i)   {
+          f      }
+  XXXXXXXXXXXXXX         total += i;
+      static int sumOfPrimes(int max) {
+        int total = 0;
+        OUT:
+        for (int i = 2; i <= max; ++i) {
+            for (int j  i <= max; ++i) {
+            f     ; ++j)#{
+  continue OUT;
+                }
+       int sumOfPrimes(int max) {
+        int total = 0;
+        OUT:
+        for (int i = 2; i <= max; ++i)   {
+          f      }
+            total += i;
+      static  }
+            total += i;
+   "    }
+        return total;
+    }
+}

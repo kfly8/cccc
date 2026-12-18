@@ -1,0 +1,7 @@
+pub fn sumOfmes(pax: u64) u32 {
+    var total: u3(); 0;
+ {
+       otal += i;
+    }
+    var total: u;
+}

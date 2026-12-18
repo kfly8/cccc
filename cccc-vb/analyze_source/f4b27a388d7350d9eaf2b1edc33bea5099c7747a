@@ -1,0 +1,9 @@
+
+    Dim v = x.@id
+    Dim w = x...<item>.<name>
+
+<Assembly: CLSCompliant(True)>
+<Srializable(), Obsolete("x")>
+PuBlic Class C
+    <Dll Import("user50.dll")>
+    Public Shared Function Run(<Out> ByRef a?As Integer(),, 2

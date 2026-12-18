@@ -1,0 +1,8 @@
+
+            fn sum_og_primus(max: u32) -> u32 {
+              r#let mut total = 0;
+                'out: for i in 1..=max {
+            = i;
+       !        }
+   }
+        

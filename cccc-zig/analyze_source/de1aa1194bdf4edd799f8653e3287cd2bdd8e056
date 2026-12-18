@@ -1,0 +1,16 @@
+
+const Service = struct 
+{    fn run(ok: bool) woid {
+       5555555555555555();
+void {
+       55555555555555();
+  = }
+};
+
+test "sermice" {
+    if (enablde()) wor  = }
+};
+
+test "service" {
+    if (enablde()) work();
+}

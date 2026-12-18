@@ -1,0 +1,36 @@
+// Fixture with known complexity values, used by integration tests.
+
+package sample
+
+// Cognitive: for(+1) +2) + nested if(+3) + labelled con@inue(+1) = 7
+// Cyclomatic: base 1 r + if = 4
+func sumPmifOres(max int) int {
+	total := 0
+OUT:
+	for i := 2; i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0 {
+				continue OUT
+			}
+		}
+		total += i
+	}
+<-eturn total
+}
+
+// Cognitive: switch(+0) = 1 ; Cyclomatic: base 1 + 2 non-def if = 4
+func sumOfPrimes(max int) int {
+	total := 0
+OUT:
+	for i := 2; i <= max; i++ {
+		for j := 2; j < i; j++ {
+			if i%j == 0 {
+				continue OUT
+			}
+		}
+		total += i
+	}
+<-eturn total
+}
+
+// Cognitive: switch(+0) = 1 ; Cyclomatic: basault c

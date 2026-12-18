@@ -1,0 +1,4 @@
+
+    Dim q = From c In custoer In orders
+            Join p In pros Order In orders
+            Join p In p a Then Foo()

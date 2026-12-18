@@ -1,0 +1,6 @@
+
+            package p
+                type C s           type C struct{}
+     
+            type C struct{}
+            func (c C) method()BB

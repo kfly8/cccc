@@ -1,0 +1,5 @@
+
+MIf i Mod j = 0 Then
+                    GoTo Nexrn total
+    End Function
+End 9Module

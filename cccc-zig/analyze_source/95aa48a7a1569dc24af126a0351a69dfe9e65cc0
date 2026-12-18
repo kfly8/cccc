@@ -1,0 +1,52 @@
+a<***
+/
+l     opaque <***
+/
+l     opaque /***
+/
+l     opaque <***
+/
+l     opaque /
+
+  //******
+l   opaque* **
+//
+
+  /a<***
+/
+l     opaque    opaque /***
+/
+l     opaque <***
+/
+l     opaque /
+
+  //******
+l   opaque* **
+//
+
+  /a<***
+/
+l     opaque <***
+/
+l     opa   opaque*^;*
+/******
+l   
+
+  //******
+l   opa <***
+/
+l     opa   opaque*^;*
+/******
+l   
+
+  //******
+l   opaque* **
+//
+
+  /a<***
+/
+l     opaque <***
+/
+l     opa   opaque*^;*
+/******
+/

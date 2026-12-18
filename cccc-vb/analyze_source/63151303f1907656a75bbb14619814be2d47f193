@@ -1,0 +1,10 @@
+
+Module M
+    Function Pick(Of T)(x As T, n As Integer) As T
+        Dim t = (
+    Dim p As New Person(If(a, 2, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As String
+    Dperty Name As String
+    Public ReadOnly Property Size As Integer = e
+     
+   amg Impl   e Erasme xs, ys

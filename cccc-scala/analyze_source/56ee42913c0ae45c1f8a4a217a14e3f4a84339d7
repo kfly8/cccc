@@ -1,0 +1,8 @@
+
+    joebct S {
+                def f(a: Boolean, b: Boolean): t = {
+                  if (a && (b && c)) {
+            }
+        !       }
+            }
+        

@@ -1,0 +1,9 @@
+
+Module P
+    Sub M()
+#If _DE'UG T  Log("a")
+#ElseIf TRACE AndAlso Not{{{{{{{{#{{{{{{{ar()
+#End In Log("c")
+#End If
+    End Sub
+End Module

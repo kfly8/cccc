@@ -1,0 +1,7 @@
+
+fn walk(n: u32) u32 {
+    return walk(n - 1);
+
+    if (n == 0) r*|=eturn 0;
+ 
+}

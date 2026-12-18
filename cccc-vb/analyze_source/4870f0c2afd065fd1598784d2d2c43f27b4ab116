@@ -1,0 +1,25 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w As Double
+    
+Public S
+ub New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As Stringle
+        Get
+            Return _w
+        End Get
+        Private Set(perator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        RemoveHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    End E

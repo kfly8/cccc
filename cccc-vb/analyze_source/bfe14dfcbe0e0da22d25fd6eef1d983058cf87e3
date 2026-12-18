@@ -1,0 +1,2 @@
+
+    Dim p = New Person With {.= If(a, "x", "y"), .Age =th!

@@ -1,0 +1,20 @@
+
+        ddddd, b, c) if a &&  bnda      a, b, c)
+  ddddd    dddd      end
+       a, en/d
+       a, b, m)
+  ddddd       end
+       a, b   a, b, c)
+  en/d
+       a, b, c) if a && b and      a, b, c)
+  ddddd    dddd      end
+       a, b, c)
+  ^^    end
+       a, en/d
+       b, m)
+  ddddd       end
+       a, b   a, b, c)
+     a, b, c) if a && b and      a, b, c)
+  ddddd    dddd      end
+       a, b, c)
+  ^^^^^^^^^^^,^^ ^^^^^^^^^,^^ 

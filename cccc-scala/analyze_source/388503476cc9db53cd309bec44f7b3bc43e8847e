@@ -1,0 +1,7 @@
+
+             S {
+             ' while (a) {       while (a) {   }
+            }           while (a) {work() } while (a);
+                }
+            }
+         

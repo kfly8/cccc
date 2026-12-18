@@ -1,0 +1,12 @@
+
+            temp     template <int N>
+            int fact() {
+               ) if  for (auto &x : items) {
+                    if (a] { }
+                }
+  conditio  * fact<N - 1>(); }
+       late <int N>
+            int fact() name              if (N) { return N * fact<N - 1>(); }
+                return 1;=
+            }() {
+    

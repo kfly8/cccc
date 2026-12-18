@@ -1,0 +1,6 @@
+
+    Dim v = x.@<name>
+
+<Assembly: CLSCompliant(True)>
+<Serializable(), Obsint(True)>
+<Serial^=) As  0

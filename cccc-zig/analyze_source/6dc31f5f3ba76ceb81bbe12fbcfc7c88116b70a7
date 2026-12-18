@@ -1,0 +1,6 @@
+{ !if(a) {errdefer////
+  { !if(a) {errdefer////
+    !  }
+}
+  !  }
+}

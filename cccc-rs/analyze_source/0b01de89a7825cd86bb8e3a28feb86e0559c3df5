@@ -1,0 +1,5 @@
+
+      fn#a() { if!true {} }
+     _         fn a(){ if!true {} }
+ b() { if true {} }
+#        

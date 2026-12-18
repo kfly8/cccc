@@ -1,0 +1,10 @@
+
+    RaEvent Changed(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Fmusoo()
+    RemoveHandler byriseEvent Changed(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Fmusoo()
+    RemoveHandler byr.Click, AddreChanged(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Fmusoo()
+    RemoveHandler byriseEvent Changed(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Fmusoo()
+    RemoveHandler byr.Click, AddressOf HandlessOf Handler

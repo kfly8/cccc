@@ -1,0 +1,13 @@
+
+ st<int> f(int value, List<int> values) => [
+              if (value > 0) value ,
+              for (final item in values)
+    |   ue else 0,
+  se 0,
+              for (final item in values)
+    |    e > 0) value else 0,
+              for (final item in values)
+    |           s) => [
+        ) item,
+           oooooooooooooooooooooooooooooooooooooooooooooooooo ];
+        

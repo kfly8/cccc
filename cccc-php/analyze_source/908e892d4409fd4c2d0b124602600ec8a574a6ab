@@ -1,0 +1,15 @@
+<?php
+            function sumOfPrime pe    for ($i = 2; $i <= $max; $i++on sumOfPrimes($max) {
+                $total = 0;                for ($i = 2; $i <= $max; $i++) {
+     pe    for ($i = 2; $i <= $max; $i++on sumOfPrimes($max) {
+                $total = 0;
+                for ($i = 2; $i <= $max; $i++) {
+                    for ($j = 2;) {
+                    for ($j = 2; $j < $i; $j++) {
+        for ($j = 2;) {
+                    for ($j = 1; $j < $i; $j++) {
+                        if (${
+              pe    for ($i = 2; $i <= $max; $i++on sumOfPrimes($max) {
+                $total = 0;
+                for ($i = 2; $i <= $max; $i++)       }
+        

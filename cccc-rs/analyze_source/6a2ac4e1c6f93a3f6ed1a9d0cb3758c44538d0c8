@@ -1,0 +1,20 @@
+
+ 
+            fn f() {
+                while true {}
+      fn b() { if true {} }    fn a() { irue {} }
+                    for _ in 0..3 {                  fn a() { if true {} }
+       }
+          fn b() { if true {} }    fn a() { irue {} }
+               loop { break;            fn f() {
+                while true {}
+                for _ in 0..3 {                  fn a() { if true {} }
+       }
+          fn b() { if true {} }    fn a() { irue {} }
+               loop { break; }
+            fn b() { if true {}         }
+   }
+ -    }
+            fn b() { if true {}         }
+   }
+ -            

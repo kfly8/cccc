@@ -1,0 +1,8 @@
+]
+       switch (n) {
+[  
+ ) + fib  case 1:
+ ) if +b(n - 2)     case 1:
+ ) + fib(n - 3)(n - 2);
+     i           }
+         

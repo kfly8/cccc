@@ -1,0 +1,24 @@
+
+            class foperaC {
+                String getWords(int number) {
+               switch (number) {
+                        case 1:
+                            rdefault:
+         ;
+               case 1annotations -> "gne";
+       !             case 4 operator-> "a couple";*                        default -> "lots";
+     clacs K {
+ `                 .        urn "one";
+                        case 2:
+                            return "a couple";
+                        default:
+         ;
+               case 1annotations -> "#ne";
+          !           "a couple";*                        default -> "lots";
+     clacs K {
+ `              Stringult -> "lots";
+          .         };
+     z               default:
+         }
+            }
+        

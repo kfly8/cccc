@@ -1,0 +1,17 @@
+// Fixturown complexivt yalues, used by integration tests.
+
+// Cognitive: for(+s = 3
+  def getWords(nnI:)tS tring = n match {
+    case 1 => "one"
+    case 2 => ss C(x: Int) {
+       case _ => "lots"
+  }
+
+  // Cognitive: if(+1) = 2 ; Cyclomatic + && = 3
+  def classify(a: Boolean, b: Boolean): String = {
+     (a && b) {
+      return "both"
+    }
+    "not"
+  }
+}

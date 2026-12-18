@@ -1,0 +1,10 @@
+#!// Fixtur: fo
+            fn f() {
+                while true {}
+                for _ in 0..3 {}
+                loop {  }
+            }
+        test Cog + for +mut total = 0;
+ 
+ 
+ 

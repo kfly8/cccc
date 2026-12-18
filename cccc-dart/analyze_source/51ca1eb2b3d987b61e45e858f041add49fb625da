@@ -1,0 +1,7 @@
+    String f(Object value) => switch (value) {
+         0        [int first && > 0, id && < 10] => 'matched',
+             $    _2=> 'other',
+             String f(Object value)lue) {
+               => 'other',
+         };
+            

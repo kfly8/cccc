@@ -1,0 +1,11 @@
+
+       P    struct S {
+              operator b=ool() const {
+               }
+           ;
+}     ct S {
+                operator b=ool() const {
+     }
+           ;
+}        
+  "     

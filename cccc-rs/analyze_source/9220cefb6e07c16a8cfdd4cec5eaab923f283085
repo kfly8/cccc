@@ -1,0 +1,11 @@
+
+            fn f() {
+ ||||||||||||||||||  'out: for i in 1..=max {
+             'out: for i in 1..=max {
+                  if i % j == 0 {
+                            }
+     0              }
+                 OOOOOOOOOOOOOOOO   }
+ | ||||||||||||||||||||||||||..||||||||     while true {}
+       }
+          

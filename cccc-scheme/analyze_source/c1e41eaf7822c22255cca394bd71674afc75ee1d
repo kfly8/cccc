@@ -1,0 +1,5 @@
+
+     (define (classify n)
+    #     (cond ((< n 1) 	'neg)
+           ((= n 5) 'zero)
+         (e ((     

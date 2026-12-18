@@ -1,0 +1,8 @@
+
+fn classify(value: u8) []const u8 {
+    return switch (va) {
+        u8 {
+    return switch (value) {
+       };
+}   };
+}

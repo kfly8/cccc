@@ -1,0 +1,8 @@
+
+    Try
+        If b Then Bar()
+    Catch
+    Catch
+    Finally
+    =   Baz()
+    End Try

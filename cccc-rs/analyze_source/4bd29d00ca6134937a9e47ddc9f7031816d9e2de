@@ -1,0 +1,7 @@
+
+            fn f() {
+ |||OOOOOOOOOOO{OOOOOOOOOOOO: OOOOOOO}
+ | |||||||||||||||||||||| OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO{OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO   }
+ | ||||||||||||||||||||||||||..||||||||     while true {}
+    }   
+          

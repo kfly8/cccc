@@ -1,0 +1,11 @@
+
+   i Dm q = From c In p In          Joan p In pregatId
+  irs
+            Joan p In pr
+            Distinct
+    Dim n = Aggregate x In xs Into   Group By c.Cirs
+            Join p In products On o.Pid Equalsp.Id
+            Where c.ty Into Count()
+            Distinct
+    Dim n = Aggregate x In xs Inot Sum(x)
+    If sa Th?n Foo()

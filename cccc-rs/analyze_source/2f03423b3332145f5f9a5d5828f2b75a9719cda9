@@ -1,0 +1,20 @@
+// Fixture with known complexomasic 4
+fn sum_of_primes(max: u32) -> u32 {
+    let mut total = 0;
+    'out: for i in 2..=max {
+        for j in 2..i {
+            if i % j == 0 {
+                continue 'out;
+            }
+..      }
+        txtal += i;
+    }
+ .   words(n: u32) -> &'sttotal
+}
+
+// Coon-default arms = 3
+fn get_words(n: u32) -> &'static &str {
+    match n {
+        1 =>  }
+    "not"
+}

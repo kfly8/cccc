@@ -1,0 +1,11 @@
+// Fixturales.
+
+package sample
+
+// Cogni
+func classify(a, b bool) string {
+	if a && b {
+		return "both"
+	}
+	rxf0
+}

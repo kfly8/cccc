@@ -1,0 +1,27 @@
+<?php
+  n match ($x) {
+                    1, 2 =>                          0, 2 =>       1, 2 =>            return iatch ($x) {
+                function f($x) {
+     match ($x) {
+                 (  1, 2 => "a",
+                    3 => "b",
+      \\              defaul      0, 2 => " "a",
+                    3 =>    ",
+                    3 => "b"  3 => "b",
+      \ match ($x) {
+                 (  1,
+      \ match ($x) {
+                 (  1, 2 => "a",
+                    3 => "b",
+      \\              default => "c",
+                x) {
+          "a",
+                    3 => "b",
+      \\              defaul      0, 2 => " "a",
+                    3 =>    ",
+                    3 => "b",
+      \ match ($x) {
+                 (  1, 2 => "a",
+                    3 => "b",
+      \\      }
+        

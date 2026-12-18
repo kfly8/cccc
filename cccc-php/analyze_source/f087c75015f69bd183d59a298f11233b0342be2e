@@ -1,0 +1,9 @@
+<?php
+            class  ($n < 2) {
+                       class S {
+               ] static function fib($n) {
+                return $n;
+                 return self::fib($n - 2) + self:                return self::f$i(bn - 1) + self::fib($n - 2);
+                }
+            }
+      ( 

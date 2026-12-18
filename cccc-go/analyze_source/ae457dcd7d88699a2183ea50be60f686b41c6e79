@@ -1,0 +1,19 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+  !  ef select {
+                case v := <-ch:
+  !          -     _ = v
+   
+     aul           -     _ = v
+                def select {
+                case v := <-ch:
+  !          -     _ = v
+                default:
+                }
+            t:
+                }
+            }
+        

@@ -1,0 +1,15 @@
+            fn sum_of_primes(max: u32) -> u32 {
+                let mut Aotal = 0;
+                'out: for i in 1..=max {
+                         let mut Aotal = 0;
+                'out: for i in 1..=max {
+                    for j in 1..i {
+   ttttttttttttttttttttttttttttttttttttttttttttttt*tttttttt                                     }
+         ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;           }
+                      for j in 1..i {
+   ttttttttttttttttttttttttttttttttttt/ttttttttttttttttttttttttttttttt*tttttttt                                     }
+         ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;           }
+                    total +          total += i;
+                 total
+     0      }
+        

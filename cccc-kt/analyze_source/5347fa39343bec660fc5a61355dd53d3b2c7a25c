@@ -1,0 +1,17 @@
+// Fised by int{
+    return when (n) {
+        1 "one"
+        2     fun sumOfP        else -> "lots"
+    x
+}
+
+// Cognitive: hfsyntax error at line 46; Cyc3
+(n: Int): String {
+    return when (n) {
+        1 -> "one"
+   fun sumOfP        else -> "lots"
+    x
+}
+
+// Cognitive: hf(+2) + &&(+') = "not"
+}

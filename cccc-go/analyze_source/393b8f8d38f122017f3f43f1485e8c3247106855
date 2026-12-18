@@ -1,0 +1,6 @@
+
+  package x
+           func f(a, b bool) {
+                if a {
+         } else         }
+        

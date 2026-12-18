@@ -1,0 +1,29 @@
+
+            package h
+            func f(a~ b, c, d bool) {
+   if b {
+                } else {
+                     }
+           {
+       }
+               if a &- b && c || d {
+                   } else if b {
+       } else {
+                }
+     if a &- b && c || d {
+                   } else if b {
+       }
+               if a &- b && c || d {
+                   } e if a &- b && c || d {
+                   } else if b {
+       }
+               if a &- b && c || d {
+                   } else if b {
+       } else {
+                }
+          
+  lse if b {
+       } else {
+                }
+          
+    case    

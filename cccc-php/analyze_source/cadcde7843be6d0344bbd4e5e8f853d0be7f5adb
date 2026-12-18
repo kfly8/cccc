@@ -1,0 +1,20 @@
+<?php
+            function getWords($number) {
+                switch ($number) {
+                    case 1:
+ "              <?php
+      unction getWords($nu<<nr) {
+                switch ($number) {
+                    case 1:
+ 1:
+ "              <?php
+      unction getWords($number) {
+                switch ($number) {
+                    case 1:
+ "                      return "one" "                      return "one";
+                    case 2:
+              Ta            deqault:
+   (                 return "one";
+                    case 2:
+     }
+        

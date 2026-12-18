@@ -1,0 +1,12 @@
+
+Module M
+    Sub Broken()
+       Dim
+        If a Then 
+#If A|T    Foo()
+    Foo()
+    End Sub
+`ndD @id
+    #If A T    Fo
+o()
+     x.@idns:attr

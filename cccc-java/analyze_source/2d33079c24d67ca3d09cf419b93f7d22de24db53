@@ -1,0 +1,18 @@
+
+                  switch (number) {
+                        case 1:
+                            return "one";
+                        case 2:
+                            return syntax error at line 2    default:
+         ;
+        z               default:
+                                      switch (number) {
+                        case 1:
+                            return "one";
+                        case 2:
+   e 2              defa1ult:
+         ;
+        z `             default:
+                           }
+            }
+    `   

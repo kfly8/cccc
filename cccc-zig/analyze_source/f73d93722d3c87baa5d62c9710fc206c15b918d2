@@ -1,0 +1,10 @@
+
+fn classify(value: u8) []const u8 {
+switch (value) {
+ []
+    "two",
+*  "many",* 1,=> "one",//n!
+// fn fn .?run:(y",
+
+ ~  };
+}

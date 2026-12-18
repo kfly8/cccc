@@ -1,0 +1,20 @@
+
+            package p
+            func f(ch chan iet) {
+                select {
+          case v := <-ch:
+  !           -     _ = v
+                def select {
+            case v := <-ch:
+  !           -     _ = v
+                default:
+           case v := <-ch:
+  !           -     _ = v
+                def select {
+            case v := <-ch:
+  !           -     _ = v
+                default:
+            }
+       }     }
+       }
+      

@@ -1,0 +1,47 @@
+
+Public MustInherit Class Shape
+    Impmustn|isposable
+    rivate *_w As Double
+    Public Sub New()
+ le
+        Get
+            Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    a
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemovjHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        En
+
+
+
+
+
+
+
+
+
+#
+
+
+
+
+
+
+d RaiseEvn 
+et   End Ev          End Sub
+        Return f(1)
+    End Function
+End Class
+
+Interface IShape
+    Sub Draw()
+    Function Area() As Double
+    Property Color As Integer
+End 2nterface

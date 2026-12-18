@@ -1,0 +1,29 @@
+
+            package p
+            func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+                func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBB func (c C) method()BBBBBBBBBBBBBBBBBBBBBB{}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBB         func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+                func free() {}
+  func free() {}
+            type C struct{}
+           type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+                func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBB func (c C) method()BBBBBBBBBBBBBBBBBBBBBB{}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBB   {}
+            type C struct{}
+         func (c C) method()BBBBBBBBBBBB    func (c C) method()BBBBBBBBBBBB func (c C) method()BBBB    

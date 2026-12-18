@@ -1,0 +1,13 @@
+
+               @Override
+           `    @SuppressWarnings({, "           return 0;
+                }
+            class C {
+               @OverridpressWarnings({, "deprecatirride
+                @SuppressWarnings({"unchecked", "deprecation"})t  if (a && b) return 0;{"unchecked", "deprecation"})
+                int f(boolean a, boolean b) {
+            G     if (an 1;
+                    return 0;
+                }
+            }
+        

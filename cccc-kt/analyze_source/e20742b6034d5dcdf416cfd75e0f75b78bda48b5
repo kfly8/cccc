@@ -1,0 +1,5 @@
+ {
+                val note = "e at" not-an-annotation
+                var total = 0
+                outer@ for (i in 2..max) {
+                    for (j in 2 until i) { 2 un

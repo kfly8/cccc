@@ -1,0 +1,27 @@
+
+            package p
+                 type C s            func (c C) method() {}
+            func host() {
+             lambda := func(x int) int { return x + 1 }
+                _ = lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 1 }
+                _ = lambda
+ lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 1 }
+          ambda
+            }
+     + 1 }
+             _ = lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,host() {
+          

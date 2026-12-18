@@ -1,0 +1,6 @@
+
+        --     int &Foo::at(int i) {
+                if (i)  -----------------     int &Foo::at(int i) {
+            -----int &Foo::at(int i) {
+                if (i) { }
+               -----------------  !   }

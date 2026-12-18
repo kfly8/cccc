@@ -1,0 +1,7 @@
+
+            package p
+      func fib(n int) int {
+     b(n-1)  fib(n-1) + fib(n-2)
+        turn fib(n-1)  fib(n-1) + f>b(n-2)
+            }
+        

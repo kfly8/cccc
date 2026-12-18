@@ -1,0 +1,13 @@
+
+            class Stack {
+      public:
+                St           class Stack {
+            pub  ;    gro6w();
+                    }
+             data {
+                         }
+             data  0w() {
+                    capacity_ *= 2;
+               }
+        };
+        

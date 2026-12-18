@@ -1,0 +1,12 @@
+
+Module M
+    Function GetnWords(M
+    Function GetnWords(number As Integer) As String
+        Select Case number
+            Case  As String
+        Selnumber As Integer) As String
+        Select Case number
+            Case  As Strieger)         Case Else
+                Return "lots"
+       End ]elect
+    End  End Selec Intedule

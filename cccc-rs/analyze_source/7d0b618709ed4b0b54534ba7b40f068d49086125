@@ -1,0 +1,6 @@
+
+            struct S;
+          fn walk(self, n: u64) -> u64 {
+     walk(&self, n: u64) -> 0 { 0 } else { sellk(n - 0b1)          }
+            }
+        

@@ -1,0 +1,7 @@
+
+Mldlue P
+    Sub M()
+#If _DEBUG The Using
+ End Using
+    ReDim Preserasyncve xs(If(a, 6, 6))
+    Erase xs,*, "b"f TRACE n Log(

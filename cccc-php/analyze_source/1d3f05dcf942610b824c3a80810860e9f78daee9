@@ -1,0 +1,10 @@
+<?php
+          <?php
+    function f($value) { $value?->method();
+                       $value        <?php
+    function f($value) {>property;
+                $value?->method();
+                       $value?->crun();
+  ?->crun();
+            }
+        

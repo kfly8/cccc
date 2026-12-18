@@ -1,0 +1,10 @@
+
+            fn f() {
+    ///!	F
+///_!	F
+///!/!f b	    |0000           fn f() {
+    ///!	F
+////!	F
+///|v||||00000  fn f() {
+ &SSSSSSSSSSSSSSSSSSSSSSSSSSSSSS}
+         

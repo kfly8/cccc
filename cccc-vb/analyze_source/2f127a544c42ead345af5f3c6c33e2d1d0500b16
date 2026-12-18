@@ -1,0 +1,53 @@
+
+      If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 /hen Foo() Else    ElseIf a < 0 Then
+      If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 /hen Foo() Else      Bar()
+    Else
+        Baz()
+    End I()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 /hen Foo() Else    ElseIf a < 0 Then
+      If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 /hen Foo() Else      Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 Then Foo() Else Bar()    Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 Then Foo() ElIF a THEN
+ = 1
+        x IF af
+    If a = 5 Then Foo() Else Bar()    Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 Then Foo() ElIF a THEN
+ = 1
+        x IF a THEN
+ = 1
+        x.yyyyyyyyyyyyyyyyyyyyyyyyyyyyy)yyyyyyyyyyyyyyyyyb

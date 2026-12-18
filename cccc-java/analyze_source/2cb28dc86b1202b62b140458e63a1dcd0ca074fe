@@ -1,0 +1,10 @@
+
+       class  
+ C{               void f(boolean a, int[]    ms) {
+                    while (a) { }
+                              
+           class C {
+                void f(boolean a, int[] items) {
+                    while (          for (int i = 0; i < 3; i++) { }
+                    for (int x : items) { }
+                    do { } while (a     

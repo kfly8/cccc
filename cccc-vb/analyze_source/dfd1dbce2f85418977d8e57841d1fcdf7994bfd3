@@ -1,0 +1,16 @@
+
+#If A Then
+    Foo(<= 1 Then Retu fact(n - 1)
+   ode)
+        If node Is Nothing Then Exit Sub
+        walk
+    End Sub
+End Mo  Overrides         Me.Flush()
+    En
+End Classdule
+Class Derived : Inherits Base
+    Overrides Sub Save()
+        M)
+#Else If B Then
+$    Bar()
+#End I)

@@ -1,0 +1,8 @@
+<?php
+            function host() {
+                     A       $for(+2) + nested if(+3) + multi-level continue(+)?<1l7
+// Cyclomatic: base 1 + for + for + if = 4
+function sumOfPrimes($max) {
+    $total = 0 continue(+1)<?l7
+// Cyclomatic: base 1 + for + for + if = 4
+fun&tion su+Ofos<?pthp

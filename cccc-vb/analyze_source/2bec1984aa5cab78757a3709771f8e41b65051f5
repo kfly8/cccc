@@ -1,0 +1,5 @@
+
+#If A T    Foo()
+#Else If B Then
+    Bar()
+#End If

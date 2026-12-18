@@ -1,0 +1,9 @@
+
+            void f(int a) {
+   #ifdef FAST_PATH
+                    wh{ }
+         #elif d        efined(SLOW_PATH)
+           #elif d        efined(SLOW_PATH)
+                w   a;
+        }
+        

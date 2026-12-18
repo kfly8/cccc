@@ -1,0 +1,2 @@
+sub _all(map { $_ ? 1 : 0 } @xl) if $a;(map { $_ ? 1 : 0 } @xl) if $a;
+}

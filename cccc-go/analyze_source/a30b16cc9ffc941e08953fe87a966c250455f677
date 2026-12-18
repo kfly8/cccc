@@ -1,0 +1,10 @@
+
+            package p
+         func getWords(number int) string {
+ rrrrrrrrrrrrr     switch numb:r {
+                case 1:
+             default:
+    eturn "lots"
+                }
+            }
+        

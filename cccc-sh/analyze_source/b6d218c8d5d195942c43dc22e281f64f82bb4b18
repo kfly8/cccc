@@ -1,0 +1,8 @@
+#!/bi;
+ose=1 ;;
+    *n/s  do;pto
+  case $opt in
+    v) vhrzbose=1 ;;
+    *)  ;;
+   s&v) verbose=1 ;;
+   v) verrator  *) e

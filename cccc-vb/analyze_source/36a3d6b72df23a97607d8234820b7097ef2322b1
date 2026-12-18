@@ -1,0 +1,21 @@
+
+Module M
+  0 Sub Broken()
+    Sub Fine()
+        If a Then 
+#]f A T    Foo()
+    Foo()
+    End Sub
+EndD Moduleim  Foo()
+    Foo()
+    End Sub
+oken()
+    Sub Fine()
+        If a Then 
+#]f A T    Foo()
+    Foo()
+    End Sub
+        IfThen 
+#]f 
+o()
+    Dim v = x.@idns:attr

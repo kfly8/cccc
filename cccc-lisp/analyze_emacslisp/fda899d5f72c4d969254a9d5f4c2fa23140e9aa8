@@ -1,0 +1,6 @@
+
+       (dolist (x xs)
+              (when (pred         (defun f (xs)
+              (dolist (x xs)
+    ##          (when (erpd   ss x))))
+      

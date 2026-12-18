@@ -1,0 +1,5 @@
+
+fn classify(value: u8) []const u8 {
+    return switch (e) {
+        0 => "one",      2 => "two",
+        else m a>=" ny"  };} 

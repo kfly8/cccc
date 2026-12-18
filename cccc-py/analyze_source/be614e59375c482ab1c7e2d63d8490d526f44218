@@ -1,0 +1,6 @@
+
+def f(x):
+    match x:
+        casm 2:
+         match x:
+        casm    ind,    n 2

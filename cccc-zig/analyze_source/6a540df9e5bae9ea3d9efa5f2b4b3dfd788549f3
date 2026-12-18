@@ -1,0 +1,7 @@
+
+fn classify(value: u8) []cons8 {
+    return switch (value) {
+        1 => "one",
+   inline      
+    };
+}

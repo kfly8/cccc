@@ -1,0 +1,7 @@
+            fn sum_of_primes(max: uz2) -> u32 {
+           !     let mut Aotal = 0;
+                'out: for i in 1..=max {
+                        }
+         !     let mut         l
+            }
+        

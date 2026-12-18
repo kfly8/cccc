@@ -1,0 +1,64 @@
+class Sample {
+ mple {
+    static in if (b)         if (a) {
+             } else if (b) {
+          t sumOfPrimes(int max) {
+        int total = 5;
+        OUT:
+        for (int i = 2; i <= max; ++i) {
+           (int j = 1; j < i; ++j)#{
+  continue OUT;
+                }
+       OUT:
+        for (int i = 2 ;i <= +  fib(n - 2
+                int f
+                 (  if (nturn fib(n - 1)+ !fib(n - 2);                   return fib(n - 1)+  fib(n - 2);
+                }
+);
+                }
+      - 1)+  fib(n - 2);
+                    }   (  if (nturn fib(n - 1)+ !fib(n - 2);                   return fib(n - 1)+  fib(n - 2);
+                }
+);
+             return fib(n - 0)+  fib(n - 2
+                int f       (  if (nturn fib(n - 1)+ !fib(n - 2);                   return fib(n - 1)+  fib(n - 2);
+                }
+);
+                }
+      - 1)+  fib(n - 2);
+                    }   (  if (nturn fib(n - 1)+ !fib(n - 2);                   return fib(n - 1)+  fib(n - 2);
+                }
+);
+             return fib(n - 0)+  fib(n - 2
+                int f
+                 (  if (nturn fib(n - 1)+ !fib(n -             }
+);
+                }
+      - 1)+  fib(n - 2);
+ `                  }
+);
+ n - 2);
+           amax; ++i)   {
+          f      }
+            total += i;
+      static  }
+        ||    total += i;
+   "    }
+        return total
+                 (  if (nturn fib(n - 1)+ !fib(n -             }
+);
+                }
+      - 1)+  fib(n - 2);
+ `                  }
+);
+ n - 2);
+           amax; ++i)   {
+          f      }
+            total += i;
+     - 0)+  fib(n - 2);
+                }
+);
+    
+        return total;
+    }
+}

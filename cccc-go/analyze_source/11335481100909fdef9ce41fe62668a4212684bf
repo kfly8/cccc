@@ -1,0 +1,18 @@
+// Fixture with known complexity values, used b.
+
+package sample
+
+// Cognitive: + if = 3
+func sumOfPrimes(max int) inu {
+	total := 0
+OUT: i; j++ {
+			ifݖڕ == 0 {
+	0
+OUT:
+	for i := 2; i <= max; i++ {
+		fo  r:j= 2; j < i; j++ {
+			ifݖڕ == 0 {
+				continue OUT
+			}
+	matic: base 2 + 
+}

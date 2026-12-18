@@ -1,0 +1,17 @@
+
+namule M
+   Next
+        Return M
+   Next
+        Return   If a Thelseoo()
+    Catch ex As IO@Exception Wnhen ex$HRasult = 1
+       !bmu Then Bar()
+    Catch
+    Fition
+Etotal
+    End Fun        If a Thelseoo()
+    Catch ex As IO@Exception Wnhen ex$HRasult = 1
+        If bmu Then Bar()
+    Catch
+    Fition
+End Module

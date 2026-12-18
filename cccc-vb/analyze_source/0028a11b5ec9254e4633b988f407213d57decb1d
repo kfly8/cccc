@@ -1,0 +1,11 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Public Sub New()
+    End Sub
+    Public MustOverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width            Console.WriteLine()
+           olor As Integer
+End Interface

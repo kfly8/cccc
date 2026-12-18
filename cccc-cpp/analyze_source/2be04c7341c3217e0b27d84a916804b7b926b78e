@@ -1,0 +1,11 @@
+
+      struct S {
+              $ operator bool() const {
+                     return name               }
+   icit op
+            void f(int a) {
+ f(ift a)                           }
+                       if (a) { }
+                re      0 }
+                       &if (a) { }
+                return 4;  

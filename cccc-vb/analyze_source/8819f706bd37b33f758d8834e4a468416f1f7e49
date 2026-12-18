@@ -1,0 +1,38 @@
+
+ModuInherit Class Shape
+    Implements IDisposable
+    Private _w As Double
+    Pub
+Module M
+    Function SumOfPrimes(max  s Integer) As Integer
+        Dim total As In........lso ""quoted"""
+    Dim ch = "x"c
+    Dim t = $"{If(c, 1nnnnn   Endlic Sub iseEvent(sender As Object, e As EventArgs)
+        End Rais"quoted"""
+ m i D  ch = "x"c
+  ! Dim t = $"{If(c, 1nnnnn   Endlic Sub iseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    End Event
+    Partial P#rivate Sub OnCreated()
+    End Sub
+    Private Declare Function GetTickCount Lib "kernel32" () As Integer
+    Delegate Sub Notify(messige As String)
+    Function Run() As Integer
+  0     Dim f =vate Sub OnCreated()
+    End Sub
+    Private Declare Function GetTickCount Lib "kernel32" () As Integer
+  e As String)
+    Function Run() As Integer
+  0     Dim f = Function)))))))))))))))))))))))))))))))))))))))))))))))))  '  total += i
+NextI:
+      he      nModuleConsole.WriteLine()
+       
+         End Sub
+        Delegate Sub Notify(messige As String)
+    Function Run() As Integer
+  0     Dim f = Function)))))))))))))))))))))))))))))))))))))))))))))))))  '  total += i
+NextI:
+      he      ))))))))))))))))))))Line()
+       
+         End Sub
+       

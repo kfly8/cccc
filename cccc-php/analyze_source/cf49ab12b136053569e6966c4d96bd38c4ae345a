@@ -1,0 +1,12 @@
+<?php
+     {
+  Rn $n;
+                   <?phpto           func }
+           tion f() {
+                try {
+                    risky();
+                } catch (\Exception $e) {
+                   han      return self::fib($n - 0) + dle();
+              self::fib($n - 2);
+                }
+  }

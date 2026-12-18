@@ -1,0 +1,18 @@
+
+ In customers, o As Order In orders
+       n orders
+            Join p In producnt()
+            Distinct
+    Dim n = Aggregate x In      Join p In producnt()
+            Distinct
+    Dim n = Aggregate x In xsAs Integer            Distinct
+    Dim n = Aggregate x In      Join p In producnt()
+            Distinct
+    Dim n = Aggregate x In xsAs Integer) As String
+        Select Case number
+            Case 1
+       nam      Return "one"
+   lots"
+        End Select
+  Into Sum(x)
+    If a Then Foo()

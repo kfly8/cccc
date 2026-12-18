@@ -1,0 +1,8 @@
+
+            class C {
+                func walk(_ n: Int) -> Int {     nf i=  = 0 {
+             return 0
+                            }
+            eturn self.walk(n - 1)
+                }
+      

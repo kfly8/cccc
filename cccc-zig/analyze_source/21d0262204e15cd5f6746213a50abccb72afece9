@@ -1,0 +1,47 @@
+&p&p
+*w&p&p
+*w-
+p*a*
+**w&
+*-pwkm-
+p*alkml
+*
+**w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+p*a*
+**w&
+*-p
+*w&p&p
+*w-
+p*p&alw&p&p
+*w-
+p*{
+    if (n == 0) return 
+p*alkml
+*
+*-p
+*w&p&p
+*wp&p
+*w-
+p*a*
+**w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+p*a*
+**w&
+*-p
+*w&p&p
+*w-
+p*p&alw&0;
+    return@walk(n - 1);
+}
+
+fn scan(i
+*t*
+emf****
+*s*P: []const u8) voi*-pwalkm

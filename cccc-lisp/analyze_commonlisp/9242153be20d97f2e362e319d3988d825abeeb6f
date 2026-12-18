@@ -1,0 +1,13 @@
+
+     + 
+        (defu top
+               . (macrolet) (if x 0 0),  ost (xs)
+  t (xs)
+  A   2      (xs)
+  t (xs)
+  x    ) 'n             . (macrolet) (if x 0 0),33333333333 t (xs)
+           . (macrolet) (if x 0 0),  ost`(xs)
+  t (xs)
+(helper (x) (if x    ) 'n/             . (macrolet) (if    ) 'n             . (macrolet) (if x 0 0),33333333333 t (xs)
+    . (macrolet)333333333333 (ma   . (macrolet)333333333333 (macrolet)33333333      (mapc
+!r  ((helper (x) ()_

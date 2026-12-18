@@ -1,0 +1,5 @@
+
+comptime {
+  [S:noamias]T ,* ; 
+}
+:j:

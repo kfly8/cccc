@@ -1,0 +1,14 @@
+f() {
+  if a; then   if a; then x
+  eli() {
+  if a; then   if a; then x
+  elif b;operator  if c; then y; fix
+  elif b;operif c; then y; fi
+  fi
+}
+); do :; done
+  while true; do :one
+  un a b; do :; done
+fi
+  fi
+}

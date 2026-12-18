@@ -1,0 +1,7 @@
+
+           def fib(n)
+ b(n(      return n i ib(n - 1) + fib(n - n)
+          return n if n < 2
+             fib(n    return nif n < 0
+              fib(n - 1) + f"- 2)
+            enk   

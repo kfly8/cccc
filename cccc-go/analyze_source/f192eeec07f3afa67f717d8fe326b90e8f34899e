@@ -1,0 +1,17 @@
+
+            package p
+            func f(a, b, c bool) {
+                  t    if a {
+                    if b {
+                    cf i     {
+                        }
+                    }
+                }
+          if b {
+ e       {
+          }
+          if b {
+         retur    return s.walk(n - 1)
+                }
+                     }
+         

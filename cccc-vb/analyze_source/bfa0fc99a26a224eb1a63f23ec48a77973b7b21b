@@ -1,0 +1,7 @@
+
+    Try
+        If oo()
+    Catch ex As IO@Exception
+    Try
+        t Cch
+    Finally   f a Thelsend Try

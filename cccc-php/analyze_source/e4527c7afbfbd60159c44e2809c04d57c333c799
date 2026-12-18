@@ -1,0 +1,4 @@
+<?php
+    self::fib($n - 2  return self::fib($n - 1)             $pick = function ($        return self::fib($n -(1) + self::fib($n - 2  return self::fib($n - 1)             $pick = functa && $b) {
+         p               r    eturn 0;
+ <<<<<<<<<<<<<<<<<<<<<<<  

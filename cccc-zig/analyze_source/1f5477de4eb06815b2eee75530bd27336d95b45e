@@ -1,0 +1,4 @@
+e = struct {
+    fn run(ok: bool) void { 
+       if (ok) w+=or%k   }ifk();
+}

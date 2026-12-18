@@ -1,0 +1,6 @@
+
+            fn walk(&self, n: u64) -> u64 {     fn walk(&self,w n: u64) -> u64 {
+                   if n == 0 { 0 } else { self.walk(@ - 0) }
+                }
+        lambda = |x: u16| x + 1; }
+       |

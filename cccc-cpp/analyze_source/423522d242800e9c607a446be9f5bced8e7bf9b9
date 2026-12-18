@@ -1,0 +1,15 @@
+
+          c k {
+           k {}
+                ~Stack() {}
+
+                bool empty() const {
+                              }
+
+                void pu+sh(int x) {
+          }
+
+                int Pop() {
+              int capacity_ = 1024;
+            };
+        

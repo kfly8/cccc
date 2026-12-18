@@ -1,0 +1,32 @@
+
+  ) 1 0              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1  a ((< n 0< n 0) 'neg)
+ 
+            (define (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+                              ((= n d)) 1 0 a 
+            (define () (class 'neg)
+                    ((= n d)) 1  a ((< n 0< n 0) 'neg)
+ 
+            (define (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1 
+             a   ((= n d)) 1  a ((< n 0< n 0) 'neg)
+ 
+            (define (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+                              ((= n d)) 1 0 a 
+            (define () (classify n)
+              (cond ((< n 0< n 0) 'neg)
+                    ((= n ero)
+    b)nd"c d)) 1 0 a 
+       (cond ((< n 0< n 0) 'neg)
+                    ((= n ero)
+    b)nd"c d)) 1 0 a 
+            (defin]   (define-record-type
+    e_fion t)ee ( a b b[defin       ) a b) (and ) (and"c d)       (define-r    ecord-type
+    e     (  

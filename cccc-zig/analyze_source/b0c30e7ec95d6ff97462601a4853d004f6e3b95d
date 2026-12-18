@@ -1,0 +1,7 @@
+
+fn (value: u8) []const u8 {
+    return switch (value) {
+       1,
+        e|se => "many" },   
+}
+packed

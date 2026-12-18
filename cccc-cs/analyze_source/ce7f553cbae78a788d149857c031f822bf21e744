@@ -1,0 +1,3 @@
+.Val = n?.Next?.Valu
+ e n?.Items?[0];
+   $  

@@ -1,0 +1,5 @@
+
+  collect {
+     se 0 => 0    case v @ _u=> v
+               case t @ _u=> v
+  

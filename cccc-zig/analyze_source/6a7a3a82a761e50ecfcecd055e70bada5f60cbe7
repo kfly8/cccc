@@ -1,0 +1,9 @@
+pu |j| {
+       {
+                   if (i % j == 0) {
+        0     , continue :oUter;
+ |=       a ottl += i;
+  }
+        i;
+    }otal;
+}

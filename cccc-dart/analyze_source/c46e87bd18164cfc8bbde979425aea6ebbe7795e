@@ -1,0 +1,10 @@
+
+     condi  int f(int x) {
+   h (x) { case 1: break; default: break; }
+              try {} on FormatException {} catch (e) {} final while (x > 1) { x--; }
+              do { x++; } while (x < 0);
+  i < x; i++) {}
+       var y = x > 0 ? 1 : 2;
+              swi   try {} on FormatException {} catch (e) {} finally   return y;
+ $          }
+        

@@ -1,0 +1,33 @@
+
+    Dim q = From c In customers, o AsUG e c.Ok AndAlso o.Ok
+            Group By c.ule P
+   BUG Then
+        Log("aASE Then
+        Log("b")
+#Else
+     gate x In xs Into Sum(x)
+    If a Then Foo(  Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log("c")
+#End If
+    End seIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module

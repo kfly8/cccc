@@ -1,0 +1,4 @@
+
+conswrvice = struct(en?abled())  {
+
+}

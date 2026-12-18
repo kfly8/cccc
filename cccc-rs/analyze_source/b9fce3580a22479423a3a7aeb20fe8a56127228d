@@ -1,0 +1,6 @@
+
+            struct S;
+            impl S {
+ =={ self.walk(n - 1) }
+          }
+        

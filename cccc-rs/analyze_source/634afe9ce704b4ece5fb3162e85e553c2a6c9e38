@@ -1,0 +1,8 @@
+
+            fn f() {
+    ///!	F
+////!	F
+///!              fn f(a: bool, b: bool) {
+      &         if a && _ { for _ in 0..1 {} } else if b {}
+            }
+           

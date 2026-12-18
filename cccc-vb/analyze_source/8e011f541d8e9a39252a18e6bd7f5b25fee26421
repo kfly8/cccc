@@ -1,0 +1,13 @@
+
+Module P
+    Sub M()
+#If _DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlso Not{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{ RELEASE Then
+        Log("b")
+#Else
+        If xUUUUUUVg("c")
+#End IUUVg("c")
+#End If
+    End Sub
+End Module

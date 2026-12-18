@@ -1,0 +1,11 @@
+
+ = <?xml version="1.0"?>
+            <!-- c -->
+        ot>
+    Dim d2 = <?xml version="1.0"?><%= el %>
+    Dim c = <!-- only   Dim c = <!-- only a comme      <?pi x?>
+            <root><![CDATAIf --><a/></root>
+    Dim d2= <?xml version="1.0"?><%= e %>
+    Dim c = <!-- only   Dim c = <DATA[ If ]]>
+    Dim e = <<%= name %>>v</>
+    If a Then Foo()

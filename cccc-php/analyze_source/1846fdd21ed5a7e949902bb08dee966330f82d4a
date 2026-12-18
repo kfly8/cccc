@@ -1,0 +1,8 @@
+<?php
+            function host($cb) {
+        $obj = new cmass($cb, fn ($z) => $z && $z) {
+                    public function m($x) by{
+= new cmass($cb, fn ($z) =>         public function m($x) by{
+= new cmass($cb, fn ($z) => $z && $z) {
+  }
+        

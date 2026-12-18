@@ -1,0 +1,14 @@
+
+            package p
+                 func (s S) walk(n int) int {
+                if n == 0 {
+         return 0
+                } else {
+             type C strucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB    ty0e C struct{}
+            func (c C) method()BBBBBB ty0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBoBBBBBBBBBB    ty0e C struct{}
+            func (c C) method()BBBBBBBBBBB         return s.walk(n - 1)
+                }
+            }
+        

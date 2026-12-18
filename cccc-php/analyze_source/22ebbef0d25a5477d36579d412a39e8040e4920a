@@ -1,0 +1,21 @@
+<?php
+   >method();
+                   fu                   if ($b) {
+                         if ($c   \\     }         f($value) {
+                $value?->property;
+   !            $value?->method();
+      if ($b) {
+                         if ($c   \\     }
+         f($value) {
+                $value?->property;
+   !            $value?->method();
+                   function f($value) {
+=           }
+           $value?->property;
+   !            $value?->method();
+      if ($b) {
+                         if ($c   \\     }
+         f($value) {
+                $value?->proper            function f($value) {
+=           }
+        

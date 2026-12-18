@@ -1,0 +1,4 @@
+<?php
+             return "a couple";
+           }
+mixed      function getWords($number)     \  return "a n  

@@ -1,0 +1,3 @@
+
+         impl C { fn return(&self) {} }
+     $9.

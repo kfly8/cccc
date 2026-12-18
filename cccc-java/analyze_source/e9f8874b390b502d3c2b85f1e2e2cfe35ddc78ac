@@ -1,0 +1,16 @@
+class  OUT:
+        for (int i = 2; i <= max; ++i) {
+            for (int syntax error at line 48j = 1; j < i; ++j) {
+  continue switch_expressionOUT;
+                }
+             for (int i = 2; i <= max; ++i) {
+            f      }
+     i(nt max) {
+        int total = 0;
+        OUT:
+        for (int i = 2; i <= max; ++i) {
+            for (int j = 1; j < i; ++j) {
+  continue OUT;
+        return total;
+    }
+}

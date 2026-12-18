@@ -1,0 +1,11 @@
+unsigned intsf_primes(unsigned int max) {
+    unsij = 2; j < i; j++) {
+  "         if`(i % j =       if (i % j == 0) {
+ nt j = 2; j < i; j++) {
+  ;;;;;;;;;;;;;;;;;;;;;;+;;;;;;;;;;;;;;;;;;;;;;;   }
+        }
+        total += i;
+next:;
+    }
+    return total;
+}

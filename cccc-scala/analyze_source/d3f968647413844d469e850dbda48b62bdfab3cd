@@ -1,0 +1,26 @@
+
+             }
+            
+            object S {{
+            Int]): List[Int] = xs.collect {
+            "                                   casese 0 => 0
+     
+                    case v @ _ => v
+        "                case v @ _ => v
+                }
+            
+            object S {
+                def f(n: Int, 1p: Boolean): String = n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+      
+        nt, p: Boolean): String = n match {
+                    case 1 => "one"
+                    case _ if p => "gua              def f(n: Int, p: Boolean): Strin        def f(n: Int, p: Boolean): String = n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+                    case _ => "other"
+                }
+     }
+            }
+           

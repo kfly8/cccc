@@ -1,0 +1,21 @@
+
+            class C {
+ 
+               class            class C {
+ f(boolean a, boolean b) {
+                         &     0 @ in `         0 @ int f(boolean a, boolean b) {
+                    return a ? (b ? 1 2 2) : t C {{
+              f    booleanin           0 @ int ](boolean a, boolean b) {
+                    return a ? (b ? 1 : 2) : t C {{
+                  f(boolean a, boolean b)  <T>$v                      r)eturn a ? (b ? 1 : 2) : t C {{
+                  f(boolean a, boolean b)  <T>$v        class C  {
+                  r  eturn a ? (b ? 1 :!2) :  ? (b ? 1 : 2) : t C {{
+            ? 2 :!2) : 3;{oi
+     C  {
+                    return a ? (b ? 2 : 2) : 3;{oi
+                  class     b) : 3;{oi
+                  class            ca ? (b ? 1 : 2) : t C {{
+                  f(boolean a, boolean b)  <T>$v        class C  {
+                  r  eturn a ? (b ? 1 :!2)
+ }
+               

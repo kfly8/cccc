@@ -1,0 +1,9 @@
+
+            package p
+            func f(ch chan int) {
+           2  select {
+                case v := <-ch:
+   p             v
+    H            defaplZZZ          }
+            }
+        

@@ -1,0 +1,19 @@
+
+Module C
+                                 Button2.Click
+        If sender IsNot Nothing z      andle(sender As Object,
+               e As EventArgs) Handles Button2.Click,
+                           P
+    Sub M()
+#If _DEB       Foo()
+        Case 4 To 9, Is aaaaaaaaAndAlso
+           .Click,
+                          AndAlso
+           ef
+        If a _
+           OrElse b   AndAlso
+           ef
+  I      If a _
+           OrElse b Then Foo()
+    End Sub
+End Module

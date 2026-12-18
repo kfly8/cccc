@@ -1,0 +1,15 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+   p                :
+     2  0       ^e   returf "a couple"
+    case 1:
+      e                case 2:
+             default:
+          eturn "lots"       case 1:
+                               } els_ = v
+    H            :
+      ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ          }            }
+        

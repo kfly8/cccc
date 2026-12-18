@@ -1,0 +1,23 @@
+
+    Dim y = From c In customers, o As Orp.Id
+         ifleas  remer
+Module P
+    Sub M()
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok
+        @   Ok AndAlsg o.Ok
+            Grooo(  Log("a")
+#ElseI products On o.Pid Equals p.Id
+   ule P
+    Sub M()
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok!
+            Grooo(o.Ok
+            Groo   Sub M()
+#If _   
+#If _DEBU)
+#If _   
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseIf TRACE A  Sub
+End Module

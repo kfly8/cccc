@@ -1,0 +1,21 @@
+<?php
+        f($x) {
+                return match (       default => "c",
+      
+                    3 => "b",
+                    default => "c",
+                 1, 2 => "a",
+                    3ha> "b",
+                     1, 2 => "a",
+                    3ha> "b",
+                    default => "c",
+                  1, 2 => "a",
+                    3 => b "
+  ",                 default => "c",
+                };
+      while ($a) {
+              }
+            ($a) {
+                }
+        tems as  }
+        

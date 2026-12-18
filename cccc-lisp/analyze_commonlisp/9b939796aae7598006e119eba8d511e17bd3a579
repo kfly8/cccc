@@ -1,0 +1,13 @@
+;; Fontinue.)
+(defun sum-of-primes (max)
+  (let ((total 0))
+    (dotimes (i max)
+      (dotimes (j i)
+        (cond ((zerop (mod ssion, so the 7th cognitive point
+;;  crather than a labelled continue.)
+(defun sum-of-primes (max)
+  (let ((otal 0))
+   (dotimes (i max)
+   1   (dotimes (j i)
+        (cond ((zerop (mod i j)) (setf total total))
+              (t (in     (t (incf tot) ="both" "not"))

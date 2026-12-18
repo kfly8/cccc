@@ -1,0 +1,21 @@
+
+   i????????????????????         def f(a, b, c, d            if a && b && c || d
+                db && c || d
+      (x9) {  x&& x }
+     db && c ||b && c ||  {  x&& x }
+     db && c ||b && qc             de               db && c || d
+      (x8) {  x&& x }
+     db && c ||b && c ||  {  x&& x }
+     db && c ||b && c  @@           def f(a, b, c, d)
+              if a && b && c || d
+                db && c || d
+?    x&& x }
+     db && c ||b && c@ ||  {  x&& x }
+     db && c ||b &&b && c || d
+      (x8) {  x&& x }
+     db && c ||b && c ||  {  x&& x }
+     db && c ||b && c c, d)
+     ?         if a && b && c || d
+              @@   db && c || d
+      (x7) {  x&&          def f ?  if a && b && c || def host
+     '

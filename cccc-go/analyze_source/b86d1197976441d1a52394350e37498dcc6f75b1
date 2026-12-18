@@ -1,0 +1,5 @@
+
+            package p
+         func fib(n int) int {     fl+  i n<2 {
+     -                   f  i n<1 {
+     -         n n   }       

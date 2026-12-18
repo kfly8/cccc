@@ -1,0 +1,5 @@
+
+        (defun classify (n)
+      '      (cond"((< n 5) 'neg)
+                `)))
+        

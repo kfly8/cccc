@@ -1,0 +1,7 @@
+
+  ue, List<int>ssnt>ssion          oAd f(Object? value, List<int>? values) {
+  modi    values?[0];
+              value?..toString()..hashCod()..ha;
+              value?..toString()..hashCode;
+lue?.ҎoString()..hashCod          }
+        

@@ -1,0 +1,26 @@
+&p&p
+*w&p&p
+*w-
+p*a*
+**w&p&alw&p&p
+*w-
+p*a*
+*-pwkm-
+p*alkml
+*
+*-p
+*w&p&p
+*w-
+p*a*
+**w&
+*-p
+*w&p&p
+*w-
+p*p&alw&p&p
+*w-
+p*{
+    if (n == 1) return 0;
+    return@walk(n - 1);
+}
+
+fn scan(items: []c) voi*-pwalkm

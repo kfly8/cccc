@@ -1,0 +1,10 @@
+de
+   if a && b && c || d
+   b && c || d
+      b && c || d
+       db && c || d
+        db && c ||       }
+    if a && b && c || d
+   b && c || d
+                db && c || done
+   

@@ -1,0 +1,12 @@
+
+Module P
+    Sub M()
+#If _DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+        If x Thun Log("c")
+#End If
+    End Sub
+End Module

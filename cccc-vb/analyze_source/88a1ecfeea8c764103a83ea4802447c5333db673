@@ -1,0 +1,23 @@
+
+Module M
+    Sub A()
+  ==========() Exitu ,bS 2t Sub, 2)
+    E   Swb B()
+       ===========;===========      Foo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   Swb, 2t Sub, 2)
+#If
+    E   Swb C()
+  ==========      Foo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   Swb, 2t Sub, 2)
+#If
+    E   Swb C()
+  ()
+        ub
+Endb ()
+        ub
+Endb C()
+  ()
+        ub
+End Mod)ule

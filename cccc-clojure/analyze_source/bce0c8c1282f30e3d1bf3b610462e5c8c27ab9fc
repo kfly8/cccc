@@ -1,0 +1,10 @@
+
+                    (defn classify [n]
+              (cond
+                (< n 0) :neg
+        
+       fmetho
+            (defnlc assify [n]
+ (= nl        (defn a),    (= n 5) :zero
+                         (< n     (        (= n 5) :zero
+            (      (defn classify  "two"      

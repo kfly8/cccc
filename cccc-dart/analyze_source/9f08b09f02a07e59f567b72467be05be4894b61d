@@ -1,0 +1,8 @@
+
+               String f(Object valu) => switch (value) {
+         0        [int first && > 0, id && < 10] => 'matched',
+             $    _2=> 'other',
+                 => 'other',
+         }ing f(Object val           => 'other',
+         };
+            

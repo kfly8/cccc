@@ -1,0 +1,7 @@
+
+ure 'try';
+sub f {
+    try { risky(); }
+    catch ($e) { handle(); }
+    finally { cleanup(); }
+}

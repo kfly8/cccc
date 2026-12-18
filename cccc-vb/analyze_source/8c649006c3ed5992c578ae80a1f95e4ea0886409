@@ -1,0 +1,12 @@
+
+Module M
+    Function Pick(Of T)(x As T, n As Integer) As T
+  `     SDim t = (
+    Dim p As New Person(If(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For Each x In a
+\\\\\\\\\\\\\\\\\\\\\\\\Person(If(2, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For Each x In a
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\b
+    

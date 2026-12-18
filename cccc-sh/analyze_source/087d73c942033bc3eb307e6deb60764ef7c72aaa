@@ -1,0 +1,15 @@
+hi ]; ];     break b; do
+      break 3
+  done a; do
+    while b; do
+      break b; do
+      break 2
+  don     do
+    while b; do
+      break b; do
+      break 3
+  done a; b; do
+      break b; do
+      break 2
+  done
+}

@@ -1,0 +1,6 @@
+
+object S:
+  extension (x: Int) def ean  i f=x > 0 thelse
+ect S:
+  extension (x: Int) def isPos: x > 0 then true else 
+  gis]e

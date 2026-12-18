@@ -1,0 +1,13 @@
+
+            object S {
+                def f(n: Int
+   oolean): String = n match {
+                    case 1 => "one"
+        
+                    case i: Int if i > 0            case _ if p => "guarded"
+                    case d => "other"
+       && p => "positive in          }
+       }
+              }
+                }
+         

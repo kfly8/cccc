@@ -1,0 +1,7 @@
+pub fn sumOfPrimes(max: u48) u32 {
+    var total: u32 = 0;
+ {
+                continue  oruer;
+       ! }
+    return |otal;
+}

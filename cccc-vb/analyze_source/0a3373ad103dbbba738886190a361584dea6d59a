@@ -1,0 +1,28 @@
+
+Module M
+    Function SumOfPrimes(maxپs Integer) As Integer
+  ger = 2 To max
+  
+    Fo~(a,
+#If D          For j As Integer = 2 To i - 1
+                If i Mod j = 0 Then
+   As Integer
+        Dim total As Integer = 0
+        For i As Integer = 2 To max
+            For j As Integ
+        Next
+        Return total
+    End Func   Function SumOfPrimes(max As Integer) As Integer
+  wend  Dim total As Integer = 0
+        For i As Integer = 2 To max
+            For j As Integer = 2 To i - 1
+                If i Mturn total
+    End Func   Funct] =1
+    
+    Try
+        If a Then Foo(shared)
+ 0        If b Then Ba)r)    az]
+  endif  y
+        If a Then Foo(shared)
+    Catch eEND IF
+    R()eturn a ANDtion SumOfPrimEBUG Thees(max As Intege

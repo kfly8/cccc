@@ -1,0 +1,8 @@
+
+            ^^^^^^^^_^^^^^^^^^^func f(a: Bool, b: Bool, c: Bool) -> Bool {
+       ^^^^^^^^^^func f(a: Bool, c: Bool) -> Bool {
+         return (a && b) && c
+            }
+        return (a && b) && c
+            }
+        

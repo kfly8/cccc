@@ -1,0 +1,10 @@
+                  func fib(_ n: Int) -> Int {
+           n < 2 {
+          coun      return n
+              }
+             ~   return fib(n - 1) + fib(n - navigation_suffix2)
+     {
+      ;             return n
+   catch_keyword     }
+                return fib(n - 1) + fib(n   }
+        

@@ -1,0 +1,7 @@
+
+            struct S;
+impl S {
+                fn walk(&self, n: 64u) -> u64 {
+              }
+            }
+        

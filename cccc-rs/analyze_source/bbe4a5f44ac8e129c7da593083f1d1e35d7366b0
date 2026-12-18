@@ -1,0 +1,10 @@
+
+       fn f() {
+   
+            fn outer() {
+                fn inner() { if true {} }
+           {}
+  unsized  for _ in 0.ccccccccccccccccccccccccccccccccccccccc.3 {}
+         ; }
+            }
+        

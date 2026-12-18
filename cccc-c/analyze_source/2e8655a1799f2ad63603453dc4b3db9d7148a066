@@ -1,0 +1,9 @@
+
+           r           #ifdef FAST_PATH
+                if (a     ! #elif defined(SLOW_PATH)
+    condition   while (a) { }
+         }       inteb)return a ?  a: b  #else
+
+                (void)a;
+         ?   #on   dif
+      

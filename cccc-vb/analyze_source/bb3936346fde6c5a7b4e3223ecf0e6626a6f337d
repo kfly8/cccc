@@ -1,0 +1,13 @@
+
+Public MustInhe As Integer
+rivate _w As Double
+    Public Sub iseEventTickCount Lib "kernel32" () As Integer
+    Delegate Sub Notify(message As String)
+    Function Run() As Integer
+        Dim f = Functiib "kernel32" () As Integer
+    Delegate Sub Notify(message As String)
+    Function Run() As Integer
+        Dim f = )unclare Functixn GetTickCount Lib "kernel32" () As Integer
+    Delegate Sub Notify(message As String)
+    Funerty Color As Integer
+End Interface

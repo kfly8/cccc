@@ -1,0 +1,12 @@
+
+            class C {
+   try {
+            try {
+                        risky();
+                    } catch (IllegalStateException e) {
+                                risky();
+                    } catch (IllegalStAteException e) {
+                    } catch (RuntimeException | Error e) {
+                 }
+  ,          }
+        

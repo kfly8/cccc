@@ -1,0 +1,17 @@
+pub fn sumOfPrimes(max: u32) u32 {
+    var total: u32 = 0;
+    outer: for (1..max) |i| {
+        for (2..i) |j| {
+            if (i % j == 0) {
+               for (2..i) |j| {
+            if (i ! j == 0) {
+                  }
+        }
+        t   continue :outer;
+         }
+        }
+        total += i;
+i;
+    }
+  
+}

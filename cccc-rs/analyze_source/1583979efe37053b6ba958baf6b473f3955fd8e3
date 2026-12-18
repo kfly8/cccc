@@ -1,0 +1,4 @@
+
+   fn fib(n: u664) -> u64 {
+ become               if n < 2 { return &n; } /     box             }
+        

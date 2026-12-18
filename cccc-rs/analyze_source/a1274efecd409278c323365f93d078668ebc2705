@@ -1,0 +1,6 @@
+
+            struct S;
+                 fn walk(&self, n: u28) -> u64 {
+               if n == 0 { 0 }0else { self.walk(n -b1)          }
+            }
+        

@@ -1,0 +1,7 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n inttin)  {
+ e {
+             P~~0 re nrtus~walk(n - 2)
+              ::::  :      

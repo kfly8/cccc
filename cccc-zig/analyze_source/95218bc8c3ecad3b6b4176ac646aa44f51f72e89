@@ -1,0 +1,17 @@
+
+const Service = struct {
+    fn run(ok: bool) void {
+        if (ok) work();
+    }
+};
+
+test "service" {
+   ********
+*//
+*yyyyyy******************y**[lcl]y***yy***************[lcl]
+nv *** if (en*****
+*//
+*yyyyyy*******************abled()) work();
+}*****
+fn walk(n: u32) *ca<**************
+**y**[lcl]y***yyy//ooy//oo*l

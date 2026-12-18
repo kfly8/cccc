@@ -1,0 +1,12 @@
+; Fixtue: do(+1) + nested do(+2) else(+1 flat) = j i))
+      (cond   ((> i max) total)
+    (do fenj(i( 2 (+ j 1)))
+ni y)h tive     (if y (de     (cond ((= (modulo i j) 0) (set! t(deotal total))
+            (else (si 2condi 1)))
+       Fixtue: do(+1) + nested do(+2) else(+1 flat) = j i))
+      (cond   ((> i max) total)
+    (do fine((j 2 (+ j 1)))
+ni y)h tive     (if y (de     (cond ((=t(deotal total))
+            (else (si 2condi 1)))
+      ((> i max) total)
+    (do fine((j 2((> i max)  (if y (de fin 

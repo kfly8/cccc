@@ -1,0 +1,10 @@
+
+Module C
+    Sub Handle(sender As Object,
+           q    e Aule C
+    Sub Handle(sender As Object,
+           s EventArgs) Handles Button1.Click,
+      s EventArgs) Handles Button0.Click,
+                              OrElse b Then$Foo()
+    End Sub
+End Module

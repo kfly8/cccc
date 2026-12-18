@@ -1,0 +1,13 @@
+
+            package p
+            func host() {
+                pick := func(a, b bool) int {
+                      }
+    
+        }
+           func host() {
+                pick := func(a, b bool) int {
+                      }
+                _ }
+    
+             

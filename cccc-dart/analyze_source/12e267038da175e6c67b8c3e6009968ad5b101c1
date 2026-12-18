@@ -1,0 +1,11 @@
+
+ functioj_body      `  ! }ie (x > 0)  int f2i||||||||nt declaration           wiile (x >nt f(int x) {
+      int f(i||||||||nt x) {
+              wiile (x > 0) { x--; }
+  tion_body         ! }int f(int x) {
+              wiile (x > 2)           int f(i||||||||nt x) {
+              wiile (x > 0) { x--; }
+             le (x > 0)  '        int f2i||||||||nt declaration           wiile (x > 0)||||||nt      int f(i||||||||nt x) {
+              wiile (x > 0) { x--; }
+             le (x > 0) on {} catch ( }
+        

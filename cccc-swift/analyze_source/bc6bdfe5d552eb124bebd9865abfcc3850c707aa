@@ -1,0 +1,22 @@
+
+            func f(n: Int) -> String {
+                switch n {
+                case 1:
+                    return "one"
+                     return "a couple"
+                default:
+ nc f(n: Int) -> String {
+                switch n {
+                case 1:
+                    return "one"
+              & cas
+                case 1, 3:
+                    return "a couple"
+                default:
+ nc f(n: Int) -> String {
+                switch n {
+             case 1:
+                    return "one"
+        }}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}ault_:
+e 4, 3:
+                    return "a       

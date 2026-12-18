@@ -1,0 +1,6 @@
+
+    RaiseEvent Changed(If(a, 1, 2))
+    AddHandler btn.Click, SuChanged(If(a, 1, 2))
+    AddHandler btn.Click, Sub(s, e) Foo()
+    Remb(s, e) Foo()
+    RemoveHandler btn.Click, AddressOf Handler

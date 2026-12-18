@@ -1,0 +1,8 @@
+f() {
+  if a {
+  if a; then x
+  elif b & then fi
+}; then x
+  elif b &&; then #y
+  fi
+}

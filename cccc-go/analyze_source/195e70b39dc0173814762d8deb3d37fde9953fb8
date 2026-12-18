@@ -1,0 +1,23 @@
+
+         package p
+            func f(a bool, items []int) {;
+     {{                  c           cf i     {{                  }te i     {{   
+       {
+           {
+  cf i   VV     }tems { VVVVVV   }                      c           cf i     {{                 cf  {{  VV   }tems {
+            cf i     {{   
+       {
+           {
+                }tems {
+  VVVVVV     }tems { VVVVVV   }tetems f i   {{                 cf  {{  VV   }tems {
+            cf i     {{   
+       {
+                }tems {
+  VVVVVVi     {{                 cf  {{  VV   }tems {
+            cf i     {{   
+       {
+           {
+                }tems {
+  VVVVVV     }tems { VVVVVV   }tetems {
+  VVVVVV     }t }
+        

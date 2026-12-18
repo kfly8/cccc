@@ -1,0 +1,12 @@
+
+            int get 1top => 1;
+          set top(int value) {}
+         la     }
+  ator +(C other) => this;
+   C() 0{}
+A () => C();
+              int get value => 0;
+              st value(int valde) {}
+              C operator +(C other) =>this;
+  
+   

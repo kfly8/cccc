@@ -1,0 +1,4 @@
+
+            package p           type S stru      func (s S) walk(n int) int {
+                       (n - 1)
+             (   ::::::::    

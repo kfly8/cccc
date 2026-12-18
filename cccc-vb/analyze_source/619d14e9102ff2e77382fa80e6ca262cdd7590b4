@@ -1,0 +1,54 @@
+
+    Dim q = From c In customers, o AsUG e c.Ok AndAlso o.Ok
+            Group By c.ule P
+    Sub M()
+#If _DEBUG Then
+        Log("aASE Then
+        Log8"b")
+#Else
+     gate x In xs Log("a")
+#ElseIf TRACE AndAlunso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log( Log("c")
+#End If
+    End Sub
+End Module
+ #ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log( Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log("c"Module
+  )
+ If x Then Log( Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log("c")
+#End If"c")
+#End If
+    End se")
+#End If
+    End seIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+If
+    End Sub
+End Module

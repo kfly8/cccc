@@ -1,0 +1,10 @@
+
+        f: (
+            (defun f (xs)
+              (dolist (x xs)
+                (wh)
+             if a b c) '(cond (x y))))
+     ;;; Fiplexity values, used by integration tests.
+
+;; Cdotimes(+2) + cond clause(+3) + else(+1imwith known complexityvl uaes, u   f: ()
+     "      ?if a~ b c) '(cond (x ydotimes(+1) + ne        1(dested dotimes(+

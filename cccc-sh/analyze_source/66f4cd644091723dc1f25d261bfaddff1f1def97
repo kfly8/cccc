@@ -1,0 +1,19 @@
+f() {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && f_primes((j = 2; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  [[ a && b ]]
+}
+; then   if a; c; then y; fi
+  fi
+}

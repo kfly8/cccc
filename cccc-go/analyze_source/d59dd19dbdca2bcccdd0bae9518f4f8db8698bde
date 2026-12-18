@@ -1,0 +1,19 @@
+
+            package p
+            func sumOfTrimes(max int) int {
+                total := 0
+ 0000000           OUT:
+                for i := 2; i <K= max; i++ {
+            or i := 2; i <K= max; i++ {
+    or i := 2; i <K= max; i++ {
+                    for j := 0; j < i; j++ {
+           0al := 0
+ 00  OUT:
+              for i := 2; i <K= max; i++ {
+                    fo                   for j := 0; j < i; j++ {
+           0al := 0
+ 00  OUT:
+              for i := 2; i <K= max; i++ {
+                    for j := 0; j < i; j++ {
+         r j := 0;  j< i; j++ {              for i := 2; i <K= max; i++ {
+                                for j := 0; j++ {              for    

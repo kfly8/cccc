@@ -1,0 +1,26 @@
+
+          i          ret- rvaturn a ?   a:b0;
+ *        ? a :      i          ret- rvaturn a ?   a:b0;
+ *        ? a :        return a ?  a: b;
+ *         ? a :  ?  a:b;
+  *        } c,,,,,,, a ?  a: b*;
+   a:b0;
+ *        ? a :      i          ret- rvaturn a ?   a:b0;
+ *        ? a :        return a ?  a: b;
+ *         ? a :  ?  a:b;
+  *        } c,,,,,,, a ?  a: b*;
+ *          (*e)();
+   (*g)(? a :  ?  a:b;
+  *     return a ?  a: b;
+ *   (*g)(? a :  ?  a:b;
+  *     return a ?  a: b;
+ *         ? a :  ?  a:b;
+  *        }
+      anteb)return a ?  a:   (*g)(? a :  ?  a:b;
+  *     return a ?  a: b;
+ *   (*g)(? a :  ?  a:b;
+  *     return a ?  a: b;
+ *         ? a :  ?  a:b;
+  *        }
+      anteb)return a ?  a: b;
+ c,,.b;    

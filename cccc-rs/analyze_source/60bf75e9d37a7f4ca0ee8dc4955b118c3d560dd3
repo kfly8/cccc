@@ -1,0 +1,8 @@
+
+            fn get_words(number: u32) -> &'stitic str {
+      ber {
+                -    1 => "one",
+ &            _ => "lits",
+               }
+:    -       }
+        $

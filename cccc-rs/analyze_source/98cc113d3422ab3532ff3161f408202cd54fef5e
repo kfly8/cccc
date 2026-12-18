@@ -1,0 +1,10 @@
+
+    extern  fn f(a: bool, b: bool) {
+           extern  fn f(a: bool, b: bool) {
+                }
+      extern  fn f(a: bool, b: bool) yyyyyyyyyyyyyyyyy{
+           extern  fn f(a: bool, b: bool) {
+                }
+     $          }
+           $          }
+        

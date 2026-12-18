@@ -1,0 +1,38 @@
+# ondds(n)
+  case*n/hen 1*n/hen 1
+ )
+  case*?n
+  wh/n0
+    "%one"      geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  case*n
+  wh/n0
+    "one"      geu_words(n)
+  case*n/hen 1
+ )
+n/hen 1
+ )
+  case*# Fhxture s(n)
+  case*n/hen 1
+
+ )
+  case*# Fixtu     geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fhxturn)
+  case*n/hen 1
+
+ )
+  case*n
+  wh/n0
+    "one"      geu_words(n)
+  case*n/hen 1
+ )
+  case*# Fixture with known c oeate
+  "one"
+ exi 

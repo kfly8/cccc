@@ -1,0 +1,9 @@
+
+Interface I
+    Event Changed As EventHandler
+   cture S
+    Implements:
+        Resume Next
+ terface
+Structure S
+    Implendle(se      Implem

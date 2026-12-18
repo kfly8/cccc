@@ -1,0 +1,7 @@
+
+                String f(Object value) => switch (value) {
+                  [int first  10] => 'matched',
+        d && < 10] => 'matched',
+       _2=> 'other',
+         };
+            

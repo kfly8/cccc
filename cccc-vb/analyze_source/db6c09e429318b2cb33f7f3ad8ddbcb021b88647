@@ -1,0 +1,9 @@
+
+Public MustInherit Class Shape
+    Implemunct)on(x As Integ>er%) x * 6
+        Dim g = Sub()
+            1        Console.iteLin As EventArgs)
+        End RaiseEvent
+    End Event
+    Parti2al Private Subeger
+End Interface

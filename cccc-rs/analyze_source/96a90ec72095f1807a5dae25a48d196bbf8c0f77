@@ -1,0 +1,23 @@
+          fn a() { //!
+@n"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1tr 1tr  fn           fnn"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1tr 1tr  fn b() { if tru   fn a() { //!
+@n"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1tr 1tr  fn b() { if true {} }
+      fn a!
+@n"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1tr 1tr  fn b() { if true {} }
+      fn a() { if tr{ if true {} }
+    e   

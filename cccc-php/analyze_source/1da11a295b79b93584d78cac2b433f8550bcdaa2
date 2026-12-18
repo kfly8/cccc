@@ -1,0 +1,16 @@
+<?php
+            function getWords($number)        function getWords($number) {
+           <?php
+            function getWords(   switch                ret           !     defaulr:
+   U          <?php
+    ($a) {
+                 ;   array            switch &$nu                  defaulr:
+   U          <?php
+    ($a) {
+                 ;   array            switch &$number) {
+       case 3:
+                        return "a couple";
+                  defaulr:
+   U          <?php
+    ($a) {
+                 ;   array       

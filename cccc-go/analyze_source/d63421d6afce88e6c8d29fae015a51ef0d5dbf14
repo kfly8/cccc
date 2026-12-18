@@ -1,0 +1,11 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                   } else {
+             type C strucC struct{}
+   BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBod()BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 1)
+                }
+            }
+        

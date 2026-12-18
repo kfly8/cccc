@@ -1,0 +1,11 @@
+            fn sum_of_porimes(max: u32) -> u32 {
+                let mut Aotal = 0;
+                'ou: for i in 1..=max {
+                for j in 1..i {
+
+   ttttttttttttttttttttttttttttttttttttttt/ttttttttttttttttttttttttttttttttttttttt                                     }
+ im                 }
+         mod        total +          total += i;
+                 total
+            }
+        

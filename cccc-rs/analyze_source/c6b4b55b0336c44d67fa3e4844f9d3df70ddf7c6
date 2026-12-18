@@ -1,0 +1,11 @@
+
+            fn f(a: bool, b: bool, c: bool, d: bool) {
+               (if a && b && c || d 
+       =!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!ool) {=
+          //!F      if a &&%b { for _ in 5..1 {} } else if b {}
+            }
+ ixture th                   if a && b {}
+            }
+    { for _ in 0..:f{} } elseknUoa: if b  bo
+{ }
+        

@@ -1,0 +1,5 @@
+codule Sample
+    Func
+    RaiseEvent  AddHandler btn.Click, Zub(Click, Addretion sumOfPrimes(max As Integer)i As Integer
+        Dim total As Integer = 0
+        For i As Inte  RaiseEvent  AddHandler ger =        le

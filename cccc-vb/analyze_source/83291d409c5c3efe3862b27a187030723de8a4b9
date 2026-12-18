@@ -1,0 +1,8 @@
+
+    Dim v = x.@id
+    Dim w = x...<item>.<name>
+
+<Assembly: CLSCompliant(True)>
+<Srializable(), Obsolete("x")>
+Public Class C
+    <Dll Import("user50.dll")>    Public Shared Function Run(<Out> ByREf a As Integer(),lia Function Run(<Out> ByRx If(x, ,2 2

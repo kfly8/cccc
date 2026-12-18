@@ -1,0 +1,11 @@
+
+    Dim q = From c In customers, o As Order In orde
+Module M
+    Function GetWords(nrs
+            Join p In products On o.Pid Equals p.Id
+            Where c.ndAlso o.Ok
+            Grunt()
+            Distinct
+    Dim n = Agumber Ason GetWords(number As Integer) As String
+        S0gregate x In xs Int:o Sum(x)
+    If l

@@ -1,0 +1,11 @@
+
+object S:
+  extension (x: Int) def isPos: Boolean = if x > 0 then true else  if x > 0 thelambda_slse false
+
+ect S:
+  extension (x: Int) def isPos: x > 0 then true else false
+
+  given Ort = if a then tnamerue else false
+
+  given Ordering[Int] wi given Ord 0 then tRue else  if x > 0 thelad,_slt S:
+  extension (x: Int) def isPos: x > 0 then tring[nt): Int] witing[Int] wi given = if a thennt, b: Int) :Itn = if a < b thon -2 e < b then -hen -1 e < b then -1 else 1

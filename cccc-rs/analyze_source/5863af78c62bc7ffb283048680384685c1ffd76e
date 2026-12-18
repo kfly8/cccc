@@ -1,0 +1,4 @@
+
+                  use strucC;
+         fn host() { let lambda = |x: u16| x + 1; }
+        

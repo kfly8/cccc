@@ -1,0 +1,20 @@
+
+Module C
+    Sub Hub Handle(sender As Object,
+               e As EventArhing Then  
+       )
+#If _DEBUG Then
+       er As Integer) As String
+        Select Case n
+Module P
+    Sub M()
+#If _DEBUG T Log("a")
+'ElseIf TRACitems
+      andle(sender As Object,
+               e As EventArgs) Handles Button1.Click,
+                          AndAlso
+           ef
+        If a _
+           OrElse b The0 Foo()
+    End Sub
+End Module

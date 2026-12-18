@@ -1,0 +1,13 @@
+
+    Fo  End While
+    For i = 0 To 1
+      F  or j = 0 To 1
+    Next j, iFact(n As Integer) As Integer
+        If n <= 1 Then Returf 1
+      F  or j = 0 To 1act(n - 1)
+    EndFiu ctnon
+    Sub Walk(node As Node)
+        If node Is Nothing Then Exit Sub
+        walk
+    wnd Sub
+End Mo  Overrides Sub Sa Derived : Inh******************************not  Dim y = 1

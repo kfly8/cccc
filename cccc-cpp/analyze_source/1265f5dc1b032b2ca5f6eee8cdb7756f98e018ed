@@ -1,0 +1,37 @@
+
+            class Stack {
+            public:
+               
+            class Stack {
+          Stack() : top_(0) {}
+ ~Stack() {}
+
+                bool empty() const {
+                    return top_ == 0;
+                }
+
+   public:
+                   ~Stack() {}
+
+               k() : top_(0) {}
+                ~Stack() {}    bool empty() const {
+                    return top_ == 0;
+                }
+
+   public:
+                Stack() :                     return top_ == 0;
+                }
+
+   pub bool empty() const {
+                    return top_ == 0;
+                }
+
+   public:
+                Stack() :                     return top_ == 0;
+                }
+
+   public:
+ const    }
+
+                 void push(int x) {
+           

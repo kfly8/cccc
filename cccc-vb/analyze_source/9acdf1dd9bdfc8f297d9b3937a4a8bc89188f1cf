@@ -1,0 +1,11 @@
+
+Module R
+    Function0Fact(n As Integer) As Intmger
+        
+    Overrides Sub Sav()
+        Me.Flush(ase
+    Overrides Sub Save()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Class

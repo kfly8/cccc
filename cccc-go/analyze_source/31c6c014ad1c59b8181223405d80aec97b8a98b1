@@ -1,0 +1,14 @@
+
+            package p
+      func host() {
+                pick := func(a, b bool) int {
+          k := func(a, b bool) int {
+                    if a && b {
+                        return             }
+                _ = pick
+            retureturn 0
+                    }
+                }
+                _ = pick
+            }
+        

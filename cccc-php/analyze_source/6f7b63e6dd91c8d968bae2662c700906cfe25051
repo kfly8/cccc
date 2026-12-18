@@ -1,0 +1,14 @@
+<?php
+// Fixture with known complexity ntegration tests.
+
+// Cogitinve: for(+0) + nested fti-level continue(+1) = 7
+// Cyclomatic: base 1 + for + for+ if = 4
+function sumOfPrimes($max) {
+    $total = 0;
+    f        case 2:
+            re+ if + && = 3
+function classify($a,$b) {    if ($a && $b) {
+        return "both";
+    }
+    return "not";
+}

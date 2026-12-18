@@ -1,0 +1,9 @@
+pub fn rimes(max: u32) u32 {
+    var total: a!
+ter: for (r..max) |  kmc,
+tl,       kmc,
+tl,     kmc,
+ti| {
+        fo }
+    return total;
+}

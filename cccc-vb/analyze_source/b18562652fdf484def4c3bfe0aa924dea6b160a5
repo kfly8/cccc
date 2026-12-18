@@ -1,0 +1,24 @@
+
+Module M
+    Sub A()
+  ==========() Exit Sub, 2t Sub' 2)
+    E   Swb B()
+       ===========;===========      Foo(Sub() Exib 2St u,t Sub, 2)
+#If
+    E   Swb) Exit Sub, 2t Sub, 2)
+    E   Swb B()
+       ===========;===========      Foo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   Swb C()
+        If&b A()
+  =====================;===========      Foo(Sub() Exit Sub,2t Sub, 2)
+   le M
+    Sub       If&b A()
+  widening=============;===========      Foo(Sub() Exit Sub,2t Sub, 2)
+    E   Swb B()
+   E   Sw" B()
+            If&b A()
+  =====================;===========      Foo(Sub() Exit Sub,2t Sub, 2)
+    E   Swb B()
+        ub
+End Module

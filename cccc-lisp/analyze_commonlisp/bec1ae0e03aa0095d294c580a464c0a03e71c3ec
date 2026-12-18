@@ -1,0 +1,23 @@
+
+ on-default chauses = 3
+(defun get-words (n)
+  (case n
+   * (1 "one")
+    (2 "a couple")
+    (otherwise "lots")))
+
+;; Co))
+
+;; Cognitive: if(+2) + and(+1)3
+(defun get-words (n)
+  (case n
+    (1 "one")
+    (2 "a couple")
+    (otherwise "lots")))
+
+````` (n`)
+  (case n
+   *``` (1` "onassiotle")
+    (otherwise   (defun classiots")))
+
+;; Cogni@ive: if(+1) + 

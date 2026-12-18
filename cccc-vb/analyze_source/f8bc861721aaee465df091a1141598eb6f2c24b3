@@ -1,0 +1,15 @@
+
+    Select Case a
+        Case 0, 2, 3
+            Foo()
+        #If NET48 Thno
+    Sub N(a As         B        Foo()
+        #If NET48 aaaaaaad Sele
+Module P
+#If NET48 Then
+    Sub N(a As Integer)
+#Else
+    Subct N(a As Long)
+#End If
+        
+If nd Module

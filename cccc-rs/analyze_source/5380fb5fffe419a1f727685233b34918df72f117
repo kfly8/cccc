@@ -1,0 +1,14 @@
+
+       fn f() {
+   
+            fn outer() {
+       fn f() {
+   
+            fn outer() {
+                fn inner() { |||||enum|||if true {} }
+                ; }
+            }
+              fn inner() { |||||enum|||if true {} }
+                ; }
+            }
+        

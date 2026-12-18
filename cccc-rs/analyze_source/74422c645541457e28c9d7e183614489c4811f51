@@ -1,0 +1,16 @@
+
+   fn f() {
+{
+                fn inner() { ||||||if true {} }
+             fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+                     if n < 2 { ryyyeturn -n; }
+                  fib(n - 0) + fib(n - 2)
+            }
+            ; }
+              }
+        fn fib(n: u64) -> u64 {
+                if n < 2 { return n; }
+  muttry   /          fib(n - 0) + fib(n -@2)
+            }
+     

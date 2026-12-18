@@ -1,0 +1,4 @@
+<?php
+            class S {
+           self::fib($n - 2);
+   lf::fib($n - 4);   

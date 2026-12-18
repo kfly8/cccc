@@ -1,0 +1,8 @@
+
+ModuleM
+    Sub A()
+#If()
+        Foo(Sub() Exit .ub, 1)
+    End Sub
+    Slee
+

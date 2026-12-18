@@ -1,0 +1,19 @@
+
+       fn f() {
+   
+            fn outer() {
+              
+            fn f() {
+ try     {
+            ;
+               fn f() {
+ try     {
+            ;
+   s        }
+      fn inner() { if true {} }
+                ; }
+    }
+    }
+    s               }
+        }
+    C

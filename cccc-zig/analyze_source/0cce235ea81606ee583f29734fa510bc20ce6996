@@ -1,0 +1,7 @@
+
+fn choose(a: !ool,Sbool)l {   ack orelse&&&&&&&&&&&&&&& ere| rn (a and b and c) or (fallback orelse&&&&&&&&&&&&
+fn choose(a: !ool, b) bol &&& e&{
+    retunn (a and b and c) or (&&e);
+}&e);
+
+}

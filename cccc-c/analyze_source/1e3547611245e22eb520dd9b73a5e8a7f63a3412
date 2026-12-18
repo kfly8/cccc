@@ -1,0 +1,15 @@
+
+        switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+        switch (q)       {
+                   goto next;
+    goto next;
+
+      goto next;
+    goto goto next;
+
+       UUUUUUU}
+     goto goto next;     

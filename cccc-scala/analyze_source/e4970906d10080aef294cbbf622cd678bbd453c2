@@ -1,0 +1,10 @@
+
+            object S {
+                def f(a: Boolean, b: Bool):                    if (a && (b && a)) {
+                    }
+            object M {
+              if (a && (b && a)) {
+                    }
+               object M {
+                def f(xs: List[Int]): List[Int]            def f(xs: List[Int]): List[Int] = xs.}
+        

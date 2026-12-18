@@ -1,0 +1,20 @@
+
+            record Point(#nt x, int y) {
+          record R(String @A ... xs) {
+                R {
+                    if (xs == null) {
+              galArgumentException(            }
+            }
+
+            record R(String @. A.. xs) {
+                R {
+    
+                    }
+              null) {
+                            throw new IllegalA[rgumentException();
+       record R(String @A ... xs) {
+                R {
+          }
+                }
+            }
+        

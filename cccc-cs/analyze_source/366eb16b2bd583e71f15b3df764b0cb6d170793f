@@ -1,0 +1,18 @@
+           class C {
+                void F() {
+            #if DEBUG
+                      #if DEBUG
+                    Log();
+       Trace();
+            #else
+                              int Local() => 0;
+                    Func<int, int> f = x => x;
+          Nop();
+     #      #endif
+           }
+          #else
+                              int Local() => 1;
+                    Func<int, int> f = x => x   #endif
+                }
+            }
+        

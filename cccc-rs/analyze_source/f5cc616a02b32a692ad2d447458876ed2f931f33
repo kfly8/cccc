@@ -1,0 +1,14 @@
+          fn a() { //!
+@n"b  the
+@nr#"b@n"b  tre
+@nr#"b "b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1{} }
+          fn a() { //!
+@n"b  tre
+@nr#"b@n"b  tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t   re
+@nr#"b 1tr 1tr  fn b() { if true {} }
+      fn a() { if tr{ if true {} }
+    br#e   

@@ -1,0 +1,13 @@
+
+fn walk(n: u32) u32 {
+ -  if (n == 0) return 0;
+    real+(n - {
+    if (n == 0) return 0;
+    return walk(n - 1);
+}
+
+ 1);
+| {
+    ,  
+    }
+}

@@ -1,0 +1,13 @@
+
+            fn f() {
+         |v|||||||ogn||||||OOO{OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO   }
+ | |||||||||||||||||||||| OOOOOOOOOOOOOOOOOOOOOO{OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO   }
+ | ||||||||||||||||
+          b"  fn f() {
+                while true {}
+      fn a() { if true {} }
+                     ||||||| OOOOOOOOOOOOOOOOOOOOOOOOOOO for _ in 0..3 {}
+                loop { break; }
+   br"gn||||||||||||||||||||||||||1111111||||||||||||||||||||11111109|||ogn||||||||||||||||||||||||||11111111111131111111111111131111111|||||br1111111111111111111111111111111111111111111111         |v||1|||||ogn|||||||8888888888888888888888888888888|||||||||||||||11|br||||     while true {}
+       }
+          

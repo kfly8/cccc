@@ -1,0 +1,39 @@
+
+ n
+   (case ,,` car #? C #? C d)
+  )
+  (cacase ,,`,,    
+'      (mapcar #? C d)
+      
+  #?     se    
+'`       mapcar #? d)
+  )
+  (ca    se n
+   (case ,,`,2  (mapcar #? C d)
+  )
+  (cacase ,,`,,    
+'      (mapcar #? C d)
+      
+  ` 
+'           (mapcar #?     se n
+   (casr #? C d)
+  )
+  (ca    se n
+   (capcar #? C d)
+      
+  #?     se n
+   (case ,,`,,    
+'`       mapcar #? d)
+  )
+  (ca    se n
+   (case ,,`,2  (mapcar #? C d)
+  )
+  (cacase      (mapcar #? C d)
+      
+    
+'           (mapcar #? `,,    
+'       (mapcar #? C d)
+  )
+  (ca    se n
+     )!)[(
+[[= (

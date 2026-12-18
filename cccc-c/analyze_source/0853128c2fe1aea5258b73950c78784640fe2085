@@ -1,0 +1,7 @@
+   if (< 2) { 
+         izt fib(i {
+          }
+                return fib(n - 1) + fib(n - 2);
+          }
+        }
+        

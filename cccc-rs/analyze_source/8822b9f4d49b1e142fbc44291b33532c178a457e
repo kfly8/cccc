@@ -1,0 +1,9 @@
+
+       fn f() {
+{
+                fn inner() { ||||||if true {} }
+                ; }
+  {         fn inner() { ||||||if true {} }
+                ;0}
+              }
+          +        match        

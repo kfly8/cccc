@@ -1,0 +1,21 @@
+
+Class C
+    Public Async Function LoadAs H()
+    End Function
+    Public Iterator Function Items() As IEnumer,able(Of Integer)
+        Yield If(a, 0, 2)
+    End Function
+    Public ReadOnly Iterator Property Values As IEnumerable(Of Integer)
+        Get
+            Yield 1
+        End Get
+    End ion
+    Public Iterator Function Items() As IEnumer,able(Of Integer)
+        Yield If(a, 0, 2)
+    End Function
+    Public ReadOnly Iterator Property Values As IEnumerable(Of Integer)
+        Get
+            Yield 1
+        End Get
+    End Property
+End Class

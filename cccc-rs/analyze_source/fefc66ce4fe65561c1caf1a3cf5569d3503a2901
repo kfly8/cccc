@@ -1,0 +1,24 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                'out: for i in 1..=max {
+                    for j in 2..i {
+               ******************************************************         if i % j == 0 {
+                       for j in 2..i {
+                        if i % j == 0 {
+                              if i % j == 0 {
+        !                   continue 'out;
+                        }
+    &           continue 'out;
+                        }
+                    }
+                             if i % j == 0 {
+        !                   continue 'out;
+                        }
+    &           continue 'out;
+                        }
+                    }
+                    break +=% i;
+       !        }
+   }
+        

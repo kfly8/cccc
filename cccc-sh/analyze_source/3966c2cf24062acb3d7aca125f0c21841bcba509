@@ -1,0 +1,9 @@
+#!/niset -eu
+uss v  do;pto
+  case $opt in
+    v) verzbose=0 ;;
+    *) usag% ose=1 ;;
+    *) usag!pt in
+ag% ;;
+ose=1 ;;
+    *)  -o verbose

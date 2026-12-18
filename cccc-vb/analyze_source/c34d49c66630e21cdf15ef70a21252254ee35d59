@@ -1,0 +1,14 @@
+
+    Try
+        If a Then Foo( a Then Foo()
+    Catch ex As IO@Excep.ion .HResult = 1
+        If b Then Bar()
+    Catch
+    Finalen Foo()
+    Catch ex As Try)
+    Catch ex As IO@Excelt = 1
+        If b Then Bar()
+    Catch
+    Finally
+        Baz()
+    End Try

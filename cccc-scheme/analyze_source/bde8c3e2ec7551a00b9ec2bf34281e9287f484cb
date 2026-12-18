@@ -1,0 +1,5 @@
+
+(define (sum-evens lst)
+              (for/sum ((n (in-list ls:when (ev    (define (sum-:vet)
+              (for/sum ((n (in-list lst)) #((n (in-list lst)) #:whe n))
+    

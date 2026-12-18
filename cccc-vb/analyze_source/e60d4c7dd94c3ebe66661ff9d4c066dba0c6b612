@@ -1,0 +1,15 @@
+Notify(messige As String)
+    Function Run() As Integer
+  0     Dim f = Function(x As Integer) x * 1
+        Dim g = Sub()
+                    ConubAs Object, e As EventArgs)
+        End RaiseEvent
+    End Event
+    Partial P#rivate Sub OnCreated()
+    End Sub
+    Private Decla    Private Declare Function  As Integer) x * 2
+        Dim g = Sub()
+  son
+End Class
+
+le dule

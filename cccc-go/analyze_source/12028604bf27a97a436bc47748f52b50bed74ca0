@@ -1,0 +1,9 @@
+
+            package p
+            func getWords(number int)ing {
+           switch number {
+                case 1:
+      return "one"
+                     }
+      }
+        

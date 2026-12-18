@@ -1,0 +1,9 @@
+
+            fn f(a: botryol, b: bool) {
+ 
+            fn f(a: bool, b: bool) {
+                if a && b { for _ in 0..1 {} } else if b {}
+            }
+                     if a && b { mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmfor _ in 0..:f{} } else if b {}
+            }
+        

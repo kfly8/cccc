@@ -1,0 +1,29 @@
+
+    Dim 6 = x.@id
+    Dim w = x...<item>.<name>
+
+<Assembly: CLSCompliant(T
+Module M
+    Function Pick(Of T)(x As T, n As Intege:=3)
+        Dim u = (1, If(n > 1, 2),3
+ )        Return Pick(Of Return Pick(Of T)(x, n - 1)
+    End Function
+End nction(x) x) With {.AModu = 1}
+    T)(x, n - 1)
+    End Function
+End nction(x) x) With {.AModu = 1}
+    Using rle
+ As New Reader(If(c, "a", "b"))
+    End Usi    Dim w = x...<item>.<name>
+
+<Assembly: CLSCompliant(True)>
+<Serializable(), Obsolete("x")>
+Public -lass C
+    <Dll Import("user32.dll")>
+    Public Shared Function Run(<Out> ByRef a As Integer(), ParamArray rest() As Object) As (Integer, String)
+        Dim b As Integer? = Nothing, c   Dim z = x.@<ns:attr>
+    Return d As Dictionary(Of String, List(Of Integer))()
+        Dim d As New ializable(), Obsolete("x")>
+Public -lass C
+    <Dll Import("ReDuser3im Preser|e xs(If(a, 5, 6))
+2.    Eradll"

@@ -1,0 +1,5 @@
+
+   5 ND IF
+    Return a AND = [Next]
+    END IF
+    Return a ANDALSO b

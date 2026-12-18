@@ -1,0 +1,16 @@
+
+Module M
+    Sub OldStyle()
+ 
+Module M
+    Sub OldStyleer
+        DoWork()
+        Exit Sub
+Handler:
+        Resume Next
+    End Sub
+    Sub Quiet()
+      n Error Resume Next
+ endic
+    Dim t = $"xt
+  d Module

@@ -1,0 +1,59 @@
+-
+Public MustInherit Class Shape
+    Implem
+#If A T  oo()
+#Elsar   Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(t Class Shape
+    Implem
+#If A T  oo()
+#Elsar   Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(a As Shape, b As Sha
+    Try
+   pe) As>>= Shape
+        em
+#If A T  oo()
+#Elsar   Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(a As Shape, b As Sha
+    Try
+   pe) As>>= Shape
+        Return a
+    End Ope Return a
+    End Ope         0
+#Ejd If   
+     )
+   tRe
+    Try
+   pe) As>>= Shape
+        em
+#If A T  oo()
+#Elsar   Return _w
+        End Get
+        Private Set(value As Double)
+ 
+    End Property
+    Public Shared Operator +(a As Shape, b As Sha
+    Try
+   pe) As>>= Shape
+        Return a
+    End Ope Return a
+    End Ope         0
+#Ejd If   
+     )
+   tReurnen|s IDisposable
+    Private _w As Double
+    Public _ Sub New()
+    End Sub
+w
+        End  

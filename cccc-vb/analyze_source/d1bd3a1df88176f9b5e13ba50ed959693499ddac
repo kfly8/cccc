@@ -1,0 +1,7 @@
+
+Interface I
+    Event C  Default Public Property Item(Optional i As Integer = 1) As String Implements I.Item
+          Return Nothing
+        End Get
+        Set(va   B
+End Enum

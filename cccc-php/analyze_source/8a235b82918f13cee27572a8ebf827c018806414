@@ -1,0 +1,11 @@
+<?php
+        f($x) {
+                return match ($x)   return match ($x) {
+                    1, 2 => " "a",
+              h (${ )
+x                    1, 2 => "a",
+                    3 => "b",
+      \\        $y    default => "c",
+                };
+            }
+        

@@ -1,0 +1,11 @@
+
+  , p: Boolean): String = o match {, p: Boolean): Str+ng = n match {
+                    case 1 =>            case i: Int if i > 0t S {
+    early_de    def f(n: In ,tp: Boolean): String = n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+                    case _ =>             case _ => "other"
+          }
+              }
+                }
+         

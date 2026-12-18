@@ -1,0 +1,6 @@
+
+fn walk(n: u16) u32 {
+	    if (n == 0)r etrn| {
+r;
+    }
+}

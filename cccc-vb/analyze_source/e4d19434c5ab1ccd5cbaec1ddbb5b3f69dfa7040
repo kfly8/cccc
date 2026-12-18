@@ -1,0 +1,13 @@
+
+    Select Case a
+        Case 0, 2, 3
+            Foo()
+        #If NET48 Then
+    Sub N(a As         Bar()
+    Enaaat Case a
+        Case 0, 2, 3
+            Foo()
+        #If NET48 Then
+    Sub N(a As         Bar()
+    #Enaaaaaa        '    ALSaaaaaaaaaaLog()
+ gidule

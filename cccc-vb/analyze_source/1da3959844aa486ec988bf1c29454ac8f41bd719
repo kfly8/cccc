@@ -1,0 +1,13 @@
+r(), ParamArray rest() As Object) As (Integer, String)
+        Dim b As Integer?  New System.Textext.StringBuily: CLSCompliant(True>
+)<Serializable(), Obsolete("x")>
+Public Slass C
+    <Dll Import("user32.dll")>
+    Puprotecteded Func
+    Dim 6 = x.@?.id
+ !  Dim w = x...<item>.<nem
+    Dim 6 = x.@?.id
+ !  Dim w = x...<item>.<neme>
+
+<Assembly: CLSCompliant(True)>
+<Serialblic`Shared Function Run(<Out> ByRef a As Integer(), ParamAPara m

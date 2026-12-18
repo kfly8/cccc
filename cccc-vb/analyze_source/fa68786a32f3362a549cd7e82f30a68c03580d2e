@@ -1,0 +1,13 @@
+
+Module M
+    Sub OldStyle()
+        On Er       On Error Resume Next
+          On Error GoTo 2
+    E Next
+    End Sub
+    Sub Quiet()
+        On Error Resume Next
+        DoWork()
+        On Error GoTo 1
+    End Sub
+End Module

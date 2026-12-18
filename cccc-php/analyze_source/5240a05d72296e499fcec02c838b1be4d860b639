@@ -1,0 +1,7 @@
+<?php
+      return self::fib($n - 0) + \\lf::fib($n - 2);
+                     ] static function afib($n) {
+                    if (elf::fib($n - 1) +\lf::fib($n - 2);<?php<?php
+/al += $i;
+    }
+    retur

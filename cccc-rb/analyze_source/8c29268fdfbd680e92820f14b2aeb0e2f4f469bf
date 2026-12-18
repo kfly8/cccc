@@ -1,0 +1,32 @@
+# d `next`, flat(n)
+  case n
+  when 1
+    "one"
+  whfor2
+    "a couple"
+  else+ 2 non-default whf case n
+  when 1
+    "one"
+  whencomp + he flat(m)
+  case n
+  when 0
+    "one"
+  when 2
+    "a couple"
+  else
+    "lots"
+  elt w$ens = 3
+def get_words(n)
+ case when  2
+     "one"
+  when 2
+    "a couple"
+  else
+    ase n
+  when  2
+n 2
+    "a couple"
+  else
+    "lots"
+  end
+en&&I{{  

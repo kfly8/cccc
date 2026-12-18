@@ -1,0 +1,8 @@
+
+fn walk(     2) u32 {(n - 1);
+}
+ {
+    for (items) |_| {
+    break :outer;
+    }
+}

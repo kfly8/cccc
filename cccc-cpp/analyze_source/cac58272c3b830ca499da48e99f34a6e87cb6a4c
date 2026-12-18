@@ -1,0 +1,7 @@
+
+     operator bool() const {
+ z        }
+          explicit operator const char *() {
+          }
+     {
+      

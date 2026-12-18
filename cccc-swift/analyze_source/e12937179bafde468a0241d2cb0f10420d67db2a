@@ -1,0 +1,10 @@
+
+            struct Example {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input: [Stny]) {
+               et params = input["params"] as? [String: Any] else { return }
+                        open(params)
+                    default: return
+                }
+          
+          

@@ -1,0 +1,19 @@
+/
+            class C {
+                C() { }
+                ~C() { }
+                void M(    int Local() => 1;
+                    Func<int   int Q => 2;
+                int R { get; init; }
+          R { get; init; }
+                string this[int i] { get =>
+"" } ;                event EventHandler E { add {  } }
+     get; init; }
+            ) {
+                    int Local() => 1;
+                    Func<       int R { get; init; }
+                string this[int i] { get => ""; }
+                event EventHandler E { add { } remove { } }
+ get { return 0; } set { }               int I.X { get { return 0; } set { } }
+            }
+        

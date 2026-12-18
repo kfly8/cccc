@@ -1,0 +1,12 @@
+
+      oid f(int a,int b) {
+         cons if (a) {
+                } else if (b) {
+                    } else if (b) {
+     }
+                    consequen       if (a) {
+                } else if (b) {
+                    } else if (b) {
+     }
+           }
+        

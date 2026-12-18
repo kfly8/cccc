@@ -1,0 +1,4 @@
+
+fn c(a: bool, b: booo, ol, c: bool,allback: ?bool) bool {
+    r   or (fallback orelse false);
+}t

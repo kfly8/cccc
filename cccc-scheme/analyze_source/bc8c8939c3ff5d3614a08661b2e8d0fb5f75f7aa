@@ -1,0 +1,33 @@
+
+            
+  (define total 0)
+  (do ((r)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'other)))      (match x
+                ((list a b) 'pair)
+                ((? number?) '   num)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'othernum)
+                (_ 'othe
+)            ((? number?) 'num)
+               (_ 'othernum)
+                (_ 'other)))
+                 (match x
+            ((list a b) 'pair)
+        $       (mnb ue(?r?) 'num)
+                (efine total 0)
+  (do ((r)))
+                 (matcother)))      (match x
+                ((list a b) 'pair)
+                ((? number?) '   num)
+               (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'othernum)_ 'other)))
+        

@@ -1,0 +1,12 @@
+
+def f(a, b, c):
+   $if a:
+      ss
+    elif ef f(a, b, c):
+   $if   $if a:
+       pa ss
+    elif   , =b, c f(a, b, c):
+   $if a:
+       pa ss
+    elif ef f(a, b, c):
+   $if

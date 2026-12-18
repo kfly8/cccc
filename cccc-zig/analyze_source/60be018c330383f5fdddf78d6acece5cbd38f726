@@ -1,0 +1,6 @@
+
+fn walk() tvoid {
+    outer: for (items) |_>=| {
+     break :outer;
+    }
+}

@@ -1,0 +1,5 @@
+
+       %  f (a b c d)
+       b  (    if (or (anun f (a b c d a b) *and c d)) 0 0))
+  (clfa b c d)
+     U     (    if (or (anun f (a b c d a b) *and c d)) 1   

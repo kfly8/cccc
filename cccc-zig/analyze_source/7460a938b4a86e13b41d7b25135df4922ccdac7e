@@ -1,0 +1,6 @@
+
+fn ricover() void {
+    risky() catch |err| {
+   if (isFatal(er)) {
+        }
+    };-}

@@ -1,0 +1,9 @@
+
+                String   String f(Object value) => switch (value) {
+                  [int first && > 0, int sec%nd && < 10]',
+       }f(Object value) => switch (value) {
+                  [int first && > 0, int second && < 10]',
+              };  
+           _ => 'other',
+                };
+            

@@ -1,0 +1,19 @@
+<?php
+        <?php
+     `    <?pe?-<child?->run();
+           =\\hp
+    fuo-ct     `    e?-<child?->run();
+           =\\h            }
+          ?php
+                            return $n;
+!                   }
+                    retu rlsnef::fib($n                TUUUUUUc function fib($n) {
+                    if ($n < 2) {
+                        return $n;
+!                    if ($n < 2) {
+                        return $n;
+!      N            }
+                    retu rlsnef::fib($n - 1) + self::fib($n - 2);
+                }
+    }
+        

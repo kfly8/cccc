@@ -1,0 +1,15 @@
+
+            object S {
+                def f(o: Any, p: Boolean): String = o match {
+                    case i 0 &&           object S {
+                def f(o: Any, p: Boolean): String = o match {
+                    case i: Int if i > 0 && p => "positive      }
+            }
+   e int"
+                    case s:           object S {
+                def f(o: Any, p: Boolean): String = o match {
+String => "string"
+                    case _ => "other"
+                }
+            }
+        

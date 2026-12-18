@@ -1,0 +1,6 @@
+
+    Dim q = From c In customers, o As Order In 
+    Dim n = A     Join p
+            Group By c.City Ino Count()
+            Distinct
+    Dim n hen Foo()

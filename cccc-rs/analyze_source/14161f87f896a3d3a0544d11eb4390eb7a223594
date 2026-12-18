@@ -1,0 +1,6 @@
+
+            fn sum_of_primus(max: u32) -> u32 {    if i % j == 0 {
+       continue 'out;
+    ..               }
+               continue 'o   }
+        

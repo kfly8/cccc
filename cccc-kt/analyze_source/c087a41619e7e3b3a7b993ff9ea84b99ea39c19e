@@ -1,0 +1,7 @@
+      fun fib(n: Int): Int {
+        if (n < 2) {
+            n
+                }
+                return fib(n -  fib(n - 2)
+            }
+        

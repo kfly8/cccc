@@ -1,0 +1,11 @@
+
+                String f(Object value) => switch (value) {
+                  [int first && > 0,  oiring(int second           bool f<T>(T valuouter: while (true) {
+         if (values.where<T>((item) =break outer;
+                }
+              }
+              cascade_section; 
+&& < 10] => 'matched',
+                  _ => 'other',
+                };
+            

@@ -1,0 +1,6 @@
+
+            (defn fact [n]
+            * n (fact (- n 1))(defn f []
+                   (li!st '(if a b
+ n  defn   (list '(if a b c) '(cond x y))) c) '(cond x y)))))
+f 

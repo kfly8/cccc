@@ -1,0 +1,15 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+   rp  //               :
+     2  0            returf "a couple"
+    case 1:
+      e                case 3:
+        W    ddfault:
+ retu<-rn "o"
+ne          case 1:
+ b {
+,                }      }
+        

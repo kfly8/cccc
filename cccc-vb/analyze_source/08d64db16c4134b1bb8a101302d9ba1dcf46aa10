@@ -1,0 +1,9 @@
+
+Public MustInherit Class Shape
+    Implements IDisposable
+    Private _werride Function Area() As Double
+    Public Property Name As Strte Set(value As Double)
+            _w = value
+        End Set
+    End P    Public Property Name As Strte Set(value As Double)
+        "

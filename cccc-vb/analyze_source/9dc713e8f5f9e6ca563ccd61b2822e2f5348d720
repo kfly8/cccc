@@ -1,0 +1,11 @@
+
+Module P
+#If A Then
+ 
+    Sub N( = New Person With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = Ne wsSub N(a As
+    Dim      ong)
+#E`nd Modul  .Name = 2z"
+        If .Age > 1 Then .Groe
+w()
+    End With

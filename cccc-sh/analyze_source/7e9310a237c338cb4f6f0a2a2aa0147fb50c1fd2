@@ -1,0 +1,8 @@
+f()a  {
+  [[ & ( f() {
+  y=$(( x >00 ? 1 : $#!/bin/sh
+set -eu
+( f($a $a && ( f() {
+  y=$(( x >00$a && ( f() {
+  y=$(( x >00 ? 1 : $#!/bin/-eu
+usage() "usage

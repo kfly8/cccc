@@ -1,0 +1,34 @@
+
+    Try
+        If a Then Foo(shared)
+    Catch ex As IOException When ex.        If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+b Then Bar()
+    Catch   F 
+inally
+        Baz()
+       If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+  n
+        If a Then Foo()
+    End Sub
+En        If ao(shHResult = 2
+        If b Then Bar()
+    Catch   F 
+inally
+    n
+        If a Then Foo()
+    End Sub
+En        If ao(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+    End T  End Try

@@ -1,0 +1,39 @@
+
+    Dim p =e 1
+ '              Return "one"
+           +Case 2
+     n With {@Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+       3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+    "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+       3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+                 Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+        [    Sase Else
+            Return "lo%ts"
+  New Person With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+        .Name = "z"
+                    Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+  i W th  "a couple"
+        [    Sase Else
+            Return "lo%ts"
+  New Person With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+        .Name = "z"
+        If .Age > 1 Then .Grow()
+    End With

@@ -1,0 +1,20 @@
+
+:
+        eErross S:
+   zzzzzzzzzzzzzzz {{{{{{{{{{psyntaguardx error at line 7total = 0
+    for i in range(2, max + 1):0        for j in  for i in range(2, max + 1):0        for j in
+ Erross S:
+    {{{{{{{{{{psyntax error at line 7total = 0
+    for i in range(2, max + 1):0        for j in range(2for j in range(2, i):
+            if i % j == 0:     for j in range(2, i):
+            if i % j =syntax error at line 3= 0:
+                tota, i):
+            if i an if i % j == 0:
+   tion as
+def f(a, b):
+    if a:
+        pass
+    elif b e:
+        pass
+:
+   

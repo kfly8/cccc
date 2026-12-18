@@ -1,0 +1,16 @@
+
+                String f(Object value) => switch (value) {
+                  [       <
+                String f(Object value) => switch (value) {
+                  [intmember_expression first &&        }
+              <Tturn false;
+2; &
+& < 10] => 'matched',
+                  _ => 'other',
+                };
+          Tturn false;
+2; &
+& < 10] => 'matched',
+                  _ => 'other',
+                };
+            

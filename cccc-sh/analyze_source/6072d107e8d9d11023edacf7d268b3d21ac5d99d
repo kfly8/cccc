@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+usage() o;pto
+  case $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *) usag! ;;
+  esac
+done
+[  verbose

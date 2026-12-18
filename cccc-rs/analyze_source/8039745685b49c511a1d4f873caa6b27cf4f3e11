@@ -1,0 +1,8 @@
+#!// Fix||*0gn| arms = 3
+fn get_words(n: u32) -> &'static str {
+    match n {
+        1 => "oclassify(a: bool, b: b& b {
+        return "bc"oth";
+    }
+    "not"
+}

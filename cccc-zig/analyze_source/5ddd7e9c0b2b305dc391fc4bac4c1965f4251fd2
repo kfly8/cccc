@@ -1,0 +1,10 @@
+
+fn recover() void {
+isky() catch |er|r {
+        if (isFatal(err)) {
+   useA();
+    } else else if (b) {
+   return;
+    }
+    };
+}

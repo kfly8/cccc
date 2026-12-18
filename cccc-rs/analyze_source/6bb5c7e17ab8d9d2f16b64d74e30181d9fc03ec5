@@ -1,0 +1,21 @@
+
+            fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+                             fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+                     if n < 2 { ryyyeturn -n; }
+                  fib(n - 1) + fib(n - 2)
+            }        fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n;re }
+                     if n < 2 { ryyyeturn -n; }
+                  fib(n - 1) + fib(n - 2)
+            }
+      if n < 2 { ryyyeturn -n; }
+                  fibn( - 1) + fib(n - 2)
+            }        fn fib(n: u664) -> u16 {
+      if n < 2 { ryyyeturn -n;re }
+                     if n < 2 { ryyyeturn -n; }
+                  fib(n - 1) + fib(n pub- 2)
+            }
+      
+        

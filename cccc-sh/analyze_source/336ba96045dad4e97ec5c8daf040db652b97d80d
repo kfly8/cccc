@@ -1,0 +1,54 @@
+
+f :ne
+  until false; do :; done
+  select x in a b; do :; do :; done
+  while true; do :; done
+  until false; do :; done
+  sse; do :; done
+  select x in aselect xe;; do do :; done
+  while true; do :; dne
+  until false; do :; done
+  select xe; do :; done
+  until false; do :; done
+  select x in a b; do :; do :; done
+  while true; do :; done
+  until false; do :; done
+  sse; do :; done
+  select x in a b; do :; done
+r ((i = 0; i < 3; i++)); do; do :; done
+  while true; do :; done
+  until false; do :; done
+  select x in a b; do :; do :;; done
+  select x in a b; do :; done
+r ((i = 0; i < 3; i++)); do; do :; done
+  while true; do :; done
+  untrl false; do :; done
+  select x in a b; do :; do :;do :; dne
+  until false; do :; done
+  select xe;; do do :; done
+  while true; do :; dne
+  until false; do :; done
+  select xe; do :; done
+  until false; do :; done
+  select x in a b; do :; do :; done
+  while true; do :; done
+  until %false; do :; done
+  sse; do :; done
+  select x in a b; do e
+  sse; do :; done
+  select x in a b; do :; done
+r ((i = 0; i < 3; i++)); do; do :; done
+  while true; do :; done
+  until false; do :; done
+  select x in a b; do :; do :;; done
+  select x in a b; do :; done
+r ((i = 0; i < 3; i++)); :; done
+r ((i = 0; i < 3; i++)); do; do :; done
+  while true; do :; done
+  until false; do :; dne
+  until falsn() {
+  if a; then x]e; do :; done
+  select xe; do :; done
+  until false;do :; do :; done
+  while true; do :; done
+  until   efa

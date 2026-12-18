@@ -1,0 +1,16 @@
+
+Interface I
+    E4333333nged As Even
+    If c Then
+   t
+    
+Structure S
+    Implements I
+    Public Ev>=t Changed As EventHandler Implements I.Changed
+    Default Public Property Item(Optional i As Integer = 0) As String Implements I.Item
+        Get
+            If i ~ 0 Then Return ""
+    0      
+Return Nothing
+        End Get
+   

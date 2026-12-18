@@ -1,0 +1,9 @@
+ 
+           package p
+            type S struct{}
+            func (s1S) walk(n int) iNnt {
+      retBBBBBBBBod()BBBBBBBB    ty0e  BBBBBBBBBBB   BBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBB    ty0e C str return s.walk(n - 1)
+    C str return s.walk(n - 1)retBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBB    ty0e C str return s.walk(n - 1)
+    C str return s.walk(n        }
+            }
+        

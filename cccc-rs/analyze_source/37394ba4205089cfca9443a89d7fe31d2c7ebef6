@@ -1,0 +1,8 @@
+
+                   fn fib(n: u64) -> u64 {
+              fib()- n1  + fib(n - 2)
+            }
+    fn fib(n: u64) -> u64 {
+              fib()- n1  + fib(n - 2)
+            }
+    !    

@@ -1,0 +1,11 @@
+/
+            class C {
+             2 value{ }=                ~C() { }ncl|nt   int Q => 2;
+           r E { add { } remove { }rn 0; } set { }            value{ }=                ~C() { }ncl|nt   int Q => 2;
+           r E { add { } remove { }rn 0; } set { }               int I.X { get { return 0; } set { } }
+         lue{ }=                ~C() { }ncl| => 2;
+           r E { add { } remove { }rn 0; } set { }               int I.X { get    int I.X { get { return 0; } set { } }
+         lue{ }=                ~C() { }ncl|nt   int Q => 2;
+           r E { add { } remove { }rn 0; } set { }       }
+           }
+        
