@@ -81,11 +81,11 @@ jobs:
 
       - name: Build (zigbuild)
         if: matrix.tool == 'zigbuild'
-        run: cargo zigbuild --release --target ${{ matrix.target }} --bin cccc
+        run: cargo zigbuild --release --target ${{ matrix.target }} --bin cccc --features raku
 
       - name: Build (cargo)
         if: matrix.tool == 'cargo'
-        run: cargo build --release --target ${{ matrix.target }} --bin cccc
+        run: cargo build --release --target ${{ matrix.target }} --bin cccc --features raku
 
       # Smoke-check the produced binary where it can run natively (host == target):
       # x86_64 Linux/Windows runners and the arm64 macOS runner.
@@ -95,8 +95,10 @@ jobs:
         run: |
           bin="target/${{ matrix.target }}/release/cccc"
           "$bin" --lang ruby --format table crates/cccc-cli/tests/fixtures/sample.rb
+          "$bin" --lang raku --format table crates/cccc-cli/tests/fixtures/sample.raku
 
       - name: Smoke-test the native binary (Windows)
         if: matrix.target == 'x86_64-pc-windows-msvc'
         run: |
           & "target/${{ matrix.target }}/release/cccc.exe" --lang ruby --format table crates/cccc-cli/tests/fixtures/sample.rb
+          & "target/${{ matrix.target }}/release/cccc.exe" --lang raku --format table crates/cccc-cli/tests/fixtures/sample.raku
