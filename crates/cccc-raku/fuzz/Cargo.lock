@@ -149,7 +149,7 @@ checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 [[package]]
 name = "mutsu-syntax"
 version = "1.0.0"
-source = "git+https://github.com/tokuhirom/mutsu?rev=75935993ff29ccbe6e33d46482eeea465ecf6916#75935993ff29ccbe6e33d46482eeea465ecf6916"
+source = "git+https://github.com/tokuhirom/mutsu?rev=c47c4afb9c690e5094d8c670f1dea8f458ceabe6#c47c4afb9c690e5094d8c670f1dea8f458ceabe6"
 dependencies = [
  "bincode",
  "foldhash",

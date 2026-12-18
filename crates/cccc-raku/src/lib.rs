@@ -61,7 +61,6 @@ use std::path::Path;
 use cccc_core::guard;
 use cccc_core::ir::{LogicalOp, Node, SwitchCase};
 use cccc_core::report::FileReport;
-use mutsu_syntax::core_infix_names::rakudo_declares_infix;
 use mutsu_syntax::rakuast::{origin::origin_of, unit_source::LINE_ATTR};
 use mutsu_syntax::{
     Diagnostic, Item, ItemView, RakuAstField, RakuAstFieldValue as Value, RakuAstNode,
@@ -117,260 +116,18 @@ fn after_comment(input: &str) -> &str {
         .unwrap_or_else(|| input.find('\n').map_or("", |i| &input[i..]))
 }
 
-/// Return the contents and remainder, respecting escapes and repeated
-/// paired delimiters (e.g. <<...>>). An unmatched opener may be an operator.
-fn quote(input: &str) -> Option<(&str, &str)> {
-    let open = input.chars().next()?;
-    let close = mutsu_syntax::source_comments::matching_bracket(open).unwrap_or(open);
-    let width = if open == close {
-        1
-    } else {
-        input.chars().take_while(|&c| c == open).count()
-    };
-    let body = &input[width * open.len_utf8()..];
-    let mut chars = body.chars();
-    let mut depth = 1;
-    let mut previous = None;
-    let mut run = 0;
-    while let Some(c) = chars.next() {
-        if c == '\\' {
-            chars.next();
-            run = 0;
-            continue;
-        }
-        run = if previous == Some(c) { run + 1 } else { 1 };
-        previous = Some(c);
-        if run < width || (c != open && c != close) {
-            continue;
-        }
-        run = 0;
-        if c == close {
-            depth -= 1;
-            if depth == 0 {
-                let rest = chars.as_str();
-                let end = body.len() - rest.len() - width * close.len_utf8();
-                return Some((&body[..end], rest));
-            }
-        } else {
-            depth += 1;
-        }
-    }
-    None
-}
-
-fn after_named_quote<'a>(
-    word: &str,
-    input: &'a str,
-    heredocs: &mut Vec<&'a str>,
-) -> Option<&'a str> {
-    if !matches!(
-        word,
-        "q" | "qq" | "Q" | "qw" | "qx" | "qww" | "qqw" | "qqww" | "qqx" | "rx" | "m" | "s" | "tr"
-    ) {
-        return None;
-    }
-    let mut delimiter = input.trim_start();
-    let mut heredoc = false;
-    while let Some(adverb) = delimiter.strip_prefix(':') {
-        let tail = adverb.trim_start_matches(char::is_alphanumeric);
-        if tail.len() == adverb.len() {
-            return None;
-        }
-        heredoc |= &adverb[..adverb.len() - tail.len()] == "to";
-        delimiter = tail.trim_start();
-    }
-    let open = delimiter.chars().next()?;
-    if open.is_alphanumeric() || matches!(open, '_' | '=' | ';' | ',' | ')' | '}' | ']') {
-        return None;
-    }
-    let (content, rest) = quote(delimiter)?;
-    if heredoc {
-        heredocs.push(content);
-    } else if matches!(word, "s" | "tr") {
-        // s/a/b/ shares the middle slash. s{a} = EXPR has a code RHS.
-        let second = if mutsu_syntax::source_comments::matching_bracket(open).is_none() {
-            &delimiter[delimiter.len() - rest.len() - open.len_utf8()..]
-        } else if word == "s" && rest.trim_start().starts_with('=') {
-            return Some(rest);
-        } else {
-            rest.trim_start()
-        };
-        return quote(second).map(|(_, tail)| tail);
-    }
-    Some(rest)
-}
-
-fn after_identifier(mut rest: &str) -> &str {
-    loop {
-        rest = rest.trim_start_matches(|c: char| c.is_alphanumeric() || c == '_');
-        if let Some(tail) = rest.strip_prefix(['\'', '-'])
-            && tail.starts_with(char::is_alphanumeric)
-        {
-            rest = tail;
-        } else {
-            return rest;
-        }
-    }
-}
-
-/// Match the longest core operator, including set operators like (elem).
-fn symbolic_infix(input: &str) -> Option<&str> {
-    input
-        .char_indices()
-        .take("(cont)".len())
-        .map(|(i, c)| &input[..i + c.len_utf8()])
-        .filter(|op| rakudo_declares_infix(op))
-        .last()
-}
-
-// Workaround for https://github.com/tokuhirom/mutsu/issues/22627:
-// mutsu-syntax's parse() overflows the stack on a long infix chain and
-// aborts the process. Remove this pre-parse guard (and the larger stack)
-// once parse() returns a diagnostic instead.
-//
-// With the pinned parser on arm64 macOS (release), an assigned chain
-// of +, -, *, ~, div or x overflows at 9,781 terms on 256 MiB and
-// 19,564 on 512 MiB. Leave room for different frames and enclosing
-// syntax while allowing the parser's own depth diagnostic at 1,017.
+// mutsu-syntax's parse, the RakuAST walk and the drop of the tree recurse
+// per nesting level. Run them on a dedicated stack and arm mutsu's guard, so
+// a too-deep file becomes a parse error instead of a stack overflow
+// (https://github.com/tokuhirom/mutsu/issues/22627). In a release build on
+// arm64 macOS, 512 MiB scores a 300,000-term infix chain; 64 MiB already
+// reports a 50,000-term chain as too deep.
 const PARSE_STACK: usize = 512 << 20;
-const INFIX_CHAIN_LIMIT: usize = 12_000;
-
-/// Count operators at one expression level, preserving the outer chain
-/// across grouped operands. Sigilled names cannot introduce quote forms.
-fn excessive_chain(source: &str, limit: usize) -> bool {
-    if source.len() < limit {
-        return false;
-    }
-    let mut rest = source;
-    let mut groups = Vec::new();
-    let mut heredocs: Vec<&str> = Vec::new();
-    let mut count = 0;
-    let mut term = false;
-    let mut line_start = true;
-    let mut declarator = false;
-    while let Some(c) = rest.chars().next() {
-        let input = rest;
-        rest = &rest[c.len_utf8()..];
-        if c.is_whitespace() {
-            if c == '\n' {
-                line_start = true;
-                for marker in heredocs.drain(..) {
-                    for line in rest.split_inclusive('\n') {
-                        rest = &rest[line.len()..];
-                        if line.trim() == marker {
-                            break;
-                        }
-                    }
-                }
-            }
-            continue;
-        }
-        if line_start && c == '=' && rest.starts_with(char::is_alphabetic) {
-            rest = after_pod(input);
-            continue;
-        }
-        line_start = false;
-        let declaration_name = std::mem::take(&mut declarator);
-        match c {
-            '#' => rest = after_comment(input),
-            '\'' | '"' | '‘' | '“' | '｢' | '«' | '/' | '<'
-                if (!matches!(c, '/' | '<') || !term)
-                    && let Some((_, tail)) = quote(input) =>
-            {
-                rest = tail;
-                term = true;
-            }
-            '(' if term && let Some(op) = symbolic_infix(input) => {
-                rest = &input[op.len()..];
-                count += 1;
-                term = false;
-            }
-            '(' | '[' | '{' => {
-                groups.push(count);
-                count = 0;
-                term = false;
-            }
-            ')' | ']' | '}' => {
-                count = groups.pop().unwrap_or_default();
-                term = true;
-            }
-            ';' | ',' => {
-                count = 0;
-                term = false;
-            }
-            '+' | '-' if rest.starts_with(c) => rest = &rest[1..],
-            '$' | '@' | '%' | '&' if rest.starts_with(|c: char| c.is_alphabetic() || c == '_') => {
-                rest = after_identifier(rest);
-                term = true;
-            }
-            c if c.is_alphabetic() || c == '_' => {
-                rest = after_identifier(rest);
-                let word = &input[..input.len() - rest.len()];
-                declarator = matches!(word, "sub" | "method" | "submethod");
-                if !declaration_name
-                    && let Some(tail) = after_named_quote(word, rest, &mut heredocs)
-                {
-                    rest = tail;
-                    term = true;
-                } else if term
-                    && (rakudo_declares_infix(word)
-                        || matches!(word, "ff" | "fff" | "cross" | "zip"))
-                {
-                    count += 1;
-                    term = false;
-                } else {
-                    term = !matches!(
-                        word,
-                        "if" | "unless"
-                            | "for"
-                            | "while"
-                            | "return"
-                            | "say"
-                            | "print"
-                            | "given"
-                            | "when"
-                    );
-                }
-            }
-            c if c.is_numeric() => {
-                rest = rest.trim_start_matches(char::is_numeric);
-                term = true;
-            }
-            _ => {
-                if let Some(op) = symbolic_infix(input) {
-                    rest = &input[op.len()..];
-                    if rest.starts_with('=') && !op.ends_with('=') {
-                        // Compound assignment terminates the left expression.
-                        rest = &rest[1..];
-                        count = 0;
-                    } else if term {
-                        count += 1;
-                    }
-                    term = false;
-                } else if c != '.' {
-                    term = false;
-                }
-            }
-        }
-        if count >= limit {
-            return true;
-        }
-    }
-    false
-}
 
 /// Parse `source` and lower it to the complexity IR, returning the unit-level
 /// nodes plus any parse-error messages. When mutsu cannot parse a statement it
 /// skips it and the rest is still lowered.
 pub fn to_ir(_path: &Path, source: &str) -> (Vec<Node>, Vec<String>) {
-    if excessive_chain(source, INFIX_CHAIN_LIMIT) {
-        return (
-            Vec::new(),
-            vec![format!(
-                "infix chain reached {INFIX_CHAIN_LIMIT} operators; file skipped"
-            )],
-        );
-    }
     // Keep parsing, traversal and destruction of the recursive AST on
     // the same stack. Only the IR crosses the thread boundary.
     std::thread::scope(|scope| {
@@ -1477,93 +1234,17 @@ mod tests {
     }
 
     #[test]
-    fn chain_scan_skips_non_code() {
-        // Use a small limit so each example exercises the scanner.
-        for text in [
-            "# 1 + 2 + 3\n",
-            "#`{ outer { 1 + 2 + 3 } }",
-            "=begin pod\n1 + 2 + 3\n=end pod\n",
-            "=for para\n1 + 2 + 3\n\n",
-            "=head1 1 + 2 + 3\n\n",
-            "=item 1 + 2 + 3\n\n",
-            "=finish\n1 + 2 + 3\n",
-            "'1 + 2 + 3'",
-            r#""1 + 2 + 3""#,
-            "qq[1 + 2 + 3]",
-            "qq:to/END/;\n1 + 2 + 3\nEND\n",
-        ] {
-            assert!(!excessive_chain(text, 2), "{text}");
-        }
-        assert!(excessive_chain("1 + #`{ + } 2 # +\n + 3", 2));
-        assert!(excessive_chain("=begin pod\ntext\n=end pod\n1+2+3", 2));
-    }
-
-    #[test]
-    fn chain_scan_skips_quotes_and_resumes_after_them() {
-        for text in [
-            "Q｢1+2+3｣",
-            "q⟦1+2+3⟧",
-            "qq{1+2+3}",
-            "qw<1+2+3>",
-            "qx/1+2+3/",
-            "｢1+2+3｣",
-            "«1+2+3»",
-            "<<1+2+3>>",
-            "rx/ a+a+a /",
-            "m:i[ a+a+a ]",
-            "s/a+a+a/1+2+3/",
-            "tr[a+a+a][1+2+3]",
-            "/ a+a+a /",
-            "q:to/A/; q:to/B/;\nfoo\nA\n1+2+3\nB\n",
-        ] {
-            assert!(!excessive_chain(text, 2), "{text}");
-            assert!(excessive_chain(&format!("{text}; 1+2+3"), 2), "{text}");
-        }
-    }
-
-    #[test]
-    fn chain_scan_counts_symbolic_and_word_infixes() {
-        for op in [
-            "-", "*", "+", "~", "/", "%", "==", "<", "eq", "div", "x", "and", "&&", "+^", "~^",
-            "~~", "×", "(elem)",
-        ] {
-            assert!(excessive_chain(&format!("$x {op} $y {op} $z"), 2), "{op}");
-        }
-        assert!(excessive_chain("1-2-3", 2));
-        assert!(excessive_chain("sub s($q) { $q / $q / $q }", 2));
-    }
-
-    #[test]
-    fn apostrophe_identifier_does_not_hide_a_chain() {
-        let src = format!(
-            "sub don't-stop($a) {{ {} }}",
-            vec!["$a"; 12_500].join(" + ")
-        );
-        assert!(report(&src).parse_errors[0].contains("file skipped"));
-    }
-
-    #[test]
-    fn chain_scan_counts_only_infix_operators() {
-        for text in [
-            "$a++", "++$a", "$a--", "--$a", "$a += 1", "$a ~= 1", "+$a", "~$a", "+-----+",
-        ] {
-            assert!(!excessive_chain(text, 1), "{text}");
-        }
-        assert!(!excessive_chain("1+2, 3+4; 5+6, 7+8", 2));
-        assert!(excessive_chain("5+6 && 7+8", 3));
-        assert!(excessive_chain("$a+($b+$c)+$d", 2));
-        assert!(excessive_chain("'a' ~ 'b' ~ 'c'", 2));
-    }
-
-    #[test]
-    fn excessive_infix_chains_are_refused() {
-        for op in [" + ", " ~ ", " - "] {
-            let src = format!("sub f($a) {{ {} }}", vec!["$a"; 12_500].join(op));
+    fn long_infix_chains_are_scored() {
+        for (op, cyclomatic) in [(" + ", 1), (" ~ ", 1), (" && ", 20_000)] {
+            let src = format!(
+                "sub f($a) {{ my $x = {}; }}\nsub g {{ 1 }}\n",
+                vec!["$a"; 20_000].join(op)
+            );
             let r = report(&src);
-            assert!(r.functions.is_empty());
-            assert!(r.parse_errors[0].contains("file skipped"));
+            assert!(r.parse_errors.is_empty(), "{op}: {:?}", r.parse_errors);
+            assert_eq!(scores(&src, "f").1, cyclomatic, "{op}");
+            assert_eq!(scores(&src, "g"), (0, 1));
         }
-        assert_eq!(scores("sub ok { 1 }", "ok"), (0, 1));
     }
 
     #[test]
