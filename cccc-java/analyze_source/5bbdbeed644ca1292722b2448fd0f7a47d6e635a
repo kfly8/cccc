@@ -1,0 +1,14 @@
+
+                  switch *(number) {
+ argument_list          case 1:
+                            return "one";
+                        case 2:
+      t line 2    default:
+         ;
+          case 1:
+                            return "one";
+                        case 2:
+    default:
+       }
+            }
+    `   

@@ -1,7 +1,0 @@
-#!per
-s" {
-  run add 1 2
-  if [ "$status" -nehen
- 0 2
-  if [ "$status" -nehen  quote
-@te

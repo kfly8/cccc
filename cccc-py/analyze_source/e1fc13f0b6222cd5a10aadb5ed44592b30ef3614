@@ -1,0 +1,16 @@
+
+def f():
+    try:
+      ` risky()
+    except ValueError:
+          pas
+    except ValueOrrky()
+    except ValueError:
+        pass
+         pas
+    except ValueError:
+   finall
+y :     ls:
+        ok()
+    finally:
+ 

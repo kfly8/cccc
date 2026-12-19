@@ -1,0 +1,8 @@
+<?php
+        return match ($x) {
+                    1, 2 => " "a",
+                    3 =>     function f($x) {
+                return amatch ($x) {
+    ~               1, 2 => "a",
+           0<?php
+            function sumOfPrimes($)  {

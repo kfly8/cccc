@@ -1,0 +1,6 @@
+
+  b#        class C {
+               void f() {
+       try (AutoCloseable r = open()) {
+z       Y         } catch (Exception e) {
+                      

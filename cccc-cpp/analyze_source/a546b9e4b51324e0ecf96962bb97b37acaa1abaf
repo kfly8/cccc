@@ -1,0 +1,6 @@
+
+   voi spec<int>(int x) {
+                
+         int& Foo<int>::get<char>() {
+     }
+        

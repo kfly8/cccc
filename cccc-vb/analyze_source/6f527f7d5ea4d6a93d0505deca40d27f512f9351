@@ -1,0 +1,5 @@
+
+eb Operator
+    Public Custom Event Changed As evnEtHandler
+        AddHandler(Itteger)
+Again:  If n Interface

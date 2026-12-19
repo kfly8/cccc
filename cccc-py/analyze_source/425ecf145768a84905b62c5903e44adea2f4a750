@@ -1,0 +1,10 @@
+
+        i
+    if 
+  ;
+        if y:a 
+ ssert_eq (
+          d(&), 2);
+        assert_eq!(analyze(src).fufind(&), 2);
+%    
+dgf  

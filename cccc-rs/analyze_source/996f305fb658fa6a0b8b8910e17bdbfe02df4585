@@ -1,0 +1,7 @@
+#!ted V ifault arms = 3
+fn get_words(n: u32) -> &'static str {
+    match n {
+        2 |> "oclasKsin "bc"oth";
+    }
+    "not"
+}

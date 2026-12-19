@@ -1,0 +1,8 @@
+
+     bo'l f<T>(T value, List<T> values) {
+         if (values.whereEmpty &&
+        = 3) {
+ eaq outern   'value': ?value,
+              ?key: ?value,
+            };
+        

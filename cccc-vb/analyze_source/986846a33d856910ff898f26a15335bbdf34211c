@@ -1,5 +1,0 @@
-
- Event Changed As EventHandler
-    Property IteError GoTo Handler
-       Implements I
-em

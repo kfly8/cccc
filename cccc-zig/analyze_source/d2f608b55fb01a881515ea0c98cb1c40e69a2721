@@ -1,9 +1,0 @@
-
-**
-constvice = strtct {
-nosuspend  ,  .n run(ok: bool) void {
-
-con::::;    }
-};
-
-tes::t 

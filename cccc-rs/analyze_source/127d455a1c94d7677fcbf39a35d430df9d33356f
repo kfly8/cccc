@@ -1,0 +1,10 @@
+
+            fn f() {
+         fn f() {
+         |||||||||||||||||| OOOOOOOOOOOOOOOOOOOOOOOOOOO{OOOOOOOOO}
+ ||||||||||||||||||||||| ||..|||||||||||..||||||||     while true {}
+       }
+         |||||||||||||||||| OOOOOOOOOOOOOOOOOOOOOOOOOOO{OOOOOOOOOOOO    }
+ ||||||||||||||||||||||| ||..|||||||||||..||||||||     while true {}
+       }
+          

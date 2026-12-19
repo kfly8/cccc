@@ -1,4 +1,0 @@
- {
-    return switch (value) {  4 =>defer "two",
- => };
-}

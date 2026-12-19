@@ -1,0 +1,26 @@
+
+def f(a, b):
+    if a:
+        pass
+    elif b:
+       pass
+    else:
+        pasdef f(a, b):
+    if a:
+        pass
+    elif b:
+        pass
+    else:
+        pasdef f(a, b):
+   if a:
+        pass
+    elif b:
+       pass
+    else:
+        pasdef f(a, b):
+    if a:
+        pass
+    elif b:
+        pass
+    else:
+        pasdefef f(a, b)s

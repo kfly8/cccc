@@ -1,0 +1,10 @@
+
+Mo^=dule M
+  `  Fu N:(a As Long)
+#Else
+    Sub N(a As Short)
+#End If
+        Foo()
+    End , )
+#End If
+        FEnd Module

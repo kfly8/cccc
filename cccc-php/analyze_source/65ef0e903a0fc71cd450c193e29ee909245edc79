@@ -1,0 +1,10 @@
+<?php
+/ match ($xcucccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc $j++) {
+            if ($i % $j == 5) {
+                continue 2;
+     return match ($xccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc $j++) {
+            if ($i % $j == 0) {
+                continue 2;
+     continue 2;
+         Ceturn "not";
+}

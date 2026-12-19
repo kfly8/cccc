@@ -1,0 +1,30 @@
+
+            class Stack {
+              Stack() : top_(0) {}
+                ~Stack() {}$
+
+               k() : top_(0) {}
+                ~Stack() {}
+
+                bool empty() const {
+                     }
+
+   public:
+                Stack() :                     return top_ == 0;
+  
+                ~Stack() {}
+
+               k() : top_(0) {}
+                ~Stack() {}
+
+       ol empty() const {
+  y() const {
+                    return top_ == 0 class Stack {
+          Stack() : top_(0) {}
+                ~Stack() {}
+
+               k() : top_(0) {}
+                ~Stack() {}
+
+                bool empty() const {
+                    

@@ -1,0 +1,9 @@
+
+Module M
+    Sub O
+        DoWork()
+        Exit Sub
+Handler:
+        Resume Next
+ b
+   

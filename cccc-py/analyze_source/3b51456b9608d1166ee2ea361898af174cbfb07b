@@ -1,0 +1,2 @@
+
+def f(a):rn 1 if a else 2

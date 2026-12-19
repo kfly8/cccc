@@ -1,6 +1,0 @@
-
-sub f { @_    go() if $a;
-    stop() unless $b;
-    sp() while $c;
-   each_one($_) for @xs;
-}

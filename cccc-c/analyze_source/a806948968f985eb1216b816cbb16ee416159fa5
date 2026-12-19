@@ -1,0 +1,6 @@
+
+            #if defined(A) &defined(B)
+   ; return 0;
+          }
+ #endif
+   

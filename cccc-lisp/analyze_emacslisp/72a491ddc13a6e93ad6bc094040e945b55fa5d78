@@ -1,4 +1,0 @@
-
-(defun f (a b c d)
-         (    if (or (anun f (a b c d a b) (and c d)) 1 0))
-        

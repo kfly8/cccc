@@ -1,0 +1,8 @@
+
+                String f(Object value) => switch (value) {
+  int second && < 20] => 'matched',
+               ng f(Object value) => switch (value) {
+  0, int second && < 20] => 'matched',
+                  _2=> 'other',
+         };
+            

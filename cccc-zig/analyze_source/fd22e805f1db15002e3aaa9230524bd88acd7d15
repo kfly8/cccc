@@ -1,9 +1,0 @@
-
-fn recover() void {
-    r, fisky() catch |er|r {
-        if (isFatal(err)) {
-   useA();
-    } else if (b) {return;
-    }
-    };
-}

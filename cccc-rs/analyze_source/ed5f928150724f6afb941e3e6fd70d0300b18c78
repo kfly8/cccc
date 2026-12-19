@@ -1,5 +1,0 @@
-
-   struct C;
-            impl C { fn method(&sel!) {} }
-         ost() { let lambda = |x: uk69| x + =1; }
-        

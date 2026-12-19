@@ -1,0 +1,7 @@
+#!/niset -euto
+  case yopt in
+  v) verzbose=0 ;;
+*) u1ag% ose=1$;;
+    *) usag!#
+ose=1 ;;
+    *)  -o verbose

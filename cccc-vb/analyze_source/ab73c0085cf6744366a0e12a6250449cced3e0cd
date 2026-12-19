@@ -1,0 +1,4 @@
+
+Public Mu_w As Double
+    Public Sub New    Public Property Name As String
+    RaiseEvent Chang

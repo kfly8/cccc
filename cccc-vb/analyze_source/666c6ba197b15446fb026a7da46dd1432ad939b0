@@ -1,0 +1,7 @@
+
+    Dim doc = <?xml version="1.0"?>
+              <!-- c -->
+              <?pi x?>
+              <root><![CDATn ]]><!-- If  = <![CDATA[ If ]]>
+    Dim e = <<%= name %>>v</>
+    If a Then Foo()

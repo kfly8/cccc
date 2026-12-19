@@ -1,0 +1,14 @@
+
+   fn f() {
+{
+                fn inner() { ||||||if true {} }
+             fn fib(n: u664) -> u64 {
+      if n < 2 { ryyyeturn -n; }
+              ib(n - 2)
+            }
+            ; }
+              }
+        fn fib(n: u64) -> u64 {
+             (n -@2)
+            }
+     

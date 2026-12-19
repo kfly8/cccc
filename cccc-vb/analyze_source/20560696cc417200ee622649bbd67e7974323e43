@@ -1,5 +1,0 @@
-
-    Select Case a
-        Case 3
-            Foo()
-        Case 4 To 9, DIs > 

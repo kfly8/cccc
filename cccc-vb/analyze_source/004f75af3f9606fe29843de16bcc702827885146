@@ -1,0 +1,4 @@
+
+    Dim q = From c In customers, o A orders
+   On o.Pid Equals p.Id
+          remov  Mod     

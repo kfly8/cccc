@@ -1,5 +1,0 @@
-)
-            4 (
-  (dotimes (j i)
-  (cond x (bar)))
-        

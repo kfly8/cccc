@@ -1,0 +1,13 @@
+
+object S:
+  desynt
+         f f(): Unit = {
+                       try {
+       ption => 0
+  case e: RuntimeException =>
+ y()
+          =         } ca            try {
+       ption => 2
+  case e: RuntimeExceptiot =>
+ y     } catch {
+    (              

@@ -1,0 +1,4 @@
+
+Module M f()
+        AddHandler b.Click, Async Sub(s, e)   Sub A()
+   Foo(Sub() Exit Sub, 2

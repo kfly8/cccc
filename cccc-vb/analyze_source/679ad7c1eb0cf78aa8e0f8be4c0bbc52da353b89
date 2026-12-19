@@ -1,5 +1,0 @@
-
-    Try
-        If a Then Foo()
-    Catch ex As IO@E ex.HResult = 1
-       b Thry

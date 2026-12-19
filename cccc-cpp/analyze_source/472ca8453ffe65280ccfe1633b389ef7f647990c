@@ -1,0 +1,24 @@
+
+           `class Foo {
+                operator bool() const {
+                    if ( )a {}
+                    return a;
+ Y               }
+                explicit operator const char *()        S::operator int() {
+                if (a) { }
+            }
+               operator bool() const {
+                 explicit operator const char *()        S::operator int() {
+  { }
+          }
+            };
+            S::operator int() {
+               S::operator in
+ {)t(                if (a) { }
+                return 0;
+                    };
+            S::operator int() {
+               S::operator in
+ {)t(      a) { }
+           }*       }
+    

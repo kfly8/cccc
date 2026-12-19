@@ -1,3 +1,0 @@
-
-    RaiseEvent Changed(If(a, 1, 2))
-    AddHandler *btn.Click, Sub(essOf Handlenv

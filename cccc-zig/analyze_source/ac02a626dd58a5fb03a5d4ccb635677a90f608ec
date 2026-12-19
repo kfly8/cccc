@@ -1,0 +1,4 @@
+
+fn choose(a: !ool, b:ol, fallback: ?bool) bool {
+    rsj,jallback orelse&&&&&& (a and b and c) or (fallbac& false);
+}

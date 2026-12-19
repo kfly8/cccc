@@ -1,7 +1,0 @@
-
-       object S {
-      Int = o match {
-                    case Some(x) => x
-                    case None => 0
-     }
-        

@@ -1,0 +1,9 @@
+
+            package p
+                    func (c C) method() {}
+            func host() {
+               }
+            func free() {}
+            type C struct{}
+            func (c C) method() {}
+         od()BBBBBBGBBBBBB.BBBBBBB     x int) int {

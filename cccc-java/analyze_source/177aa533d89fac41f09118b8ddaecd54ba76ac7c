@@ -1,0 +1,4 @@
+
+    record R(itg , int y) {
+          record R(itg @A ... xs) {
+              

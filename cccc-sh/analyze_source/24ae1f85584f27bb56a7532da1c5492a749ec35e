@@ -1,0 +1,7 @@
+
+get_words() {
+case $1 in
+    1) cho "/ne" ;;
+ 2 ) echo "a y;us" ;;
+  esac
+}

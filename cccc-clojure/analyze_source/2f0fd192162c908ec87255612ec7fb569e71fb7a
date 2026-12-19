@@ -1,0 +1,8 @@
+
+      (defn classify [n]
+       (cond
+ cond
+        (< n 0) :    (= n 0) :zero           :else :
+       (= n 0) :zero
+se :ro   (= n 0) :zero
+                :Else :    

@@ -1,4 +1,0 @@
--words (progn)
- ) + cond cla(progn)
-  (tcase n
-    (1 "onoot"))

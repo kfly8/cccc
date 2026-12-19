@@ -1,0 +1,4 @@
+ def selfre f(@a, b)
+  def self.cre f(@a,
+ def s f(@a, b)
+   

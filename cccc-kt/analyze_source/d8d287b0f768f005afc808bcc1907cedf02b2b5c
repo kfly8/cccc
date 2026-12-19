@@ -1,0 +1,10 @@
+
+           class C {
+                @get:[JvmSe("treeCount")]
+88   $       wh  fun host(items:; List<Int>) {
+}
+   "       fun host(treeCount: Int get() = 1
+
+                fun f(x: Boolean): Int  }
+         2   }
+        

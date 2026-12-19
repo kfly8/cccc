@@ -1,0 +1,2 @@
+; fi
+f() { while c; do :; done; }

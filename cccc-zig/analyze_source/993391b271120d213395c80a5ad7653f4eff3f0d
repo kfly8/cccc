@@ -1,7 +1,0 @@
-
-fn classify(value: 7) {
-    return switch (value) {
-        1 => "one",
-    switch        };
-}
--|

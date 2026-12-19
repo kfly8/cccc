@@ -1,0 +1,2 @@
+  package p
+    func sPrimes(maxe) int {  !l := 2

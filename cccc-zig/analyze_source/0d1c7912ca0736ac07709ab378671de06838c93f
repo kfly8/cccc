@@ -1,0 +1,5 @@
+
+fn clasfy(alue: u8) []const { switch (value) {
+ *      1 => "one",} 
+, 8
+}

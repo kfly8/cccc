@@ -1,9 +1,0 @@
-
-            fn imes(max: u32) -> u32 {
-                let mut total = 0;
-          *     'out: for i in 1..=max {
-          *  'o-uttal += i;
-                }
-                total
-            }
-        

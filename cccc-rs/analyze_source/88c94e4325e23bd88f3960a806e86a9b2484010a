@@ -1,8 +1,0 @@
-
-            fn f() {-
-    ///!	F
-////11                i
-                            continue 'out;
-      |||br||||     while true {}
-       }
-           

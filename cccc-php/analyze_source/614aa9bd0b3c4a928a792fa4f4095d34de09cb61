@@ -1,0 +1,6 @@
+<?php
+            cla[ss S {
+                function walk($& $ {
+         lse {
+            return $this->walk($n - 1);
+                     

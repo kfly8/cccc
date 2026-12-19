@@ -1,5 +1,0 @@
-
-            (defn f [xs]
-  "        (let [n (if (seq 0)]
-              n))
-        

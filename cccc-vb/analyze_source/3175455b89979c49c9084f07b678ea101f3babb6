@@ -1,0 +1,7 @@
+
+    Try
+ Foo(shared)
+    Catch e1x As IOException When hen Foo(shared)
+   caC th ex As IOExcep4io.        If a Then Foo(shared)
+    Catch ex As IOExcn When e T  E Foo(shared)
+    Catch ex As IOExcn When e T  End Tzy

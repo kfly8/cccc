@@ -1,0 +1,4 @@
+
+Public MustInherit Class Shape
+   Sub Notify(messagl As Strate Sub Notify(message As String)er
+    Delegate Sub Notify(mess        Dim Interface

@@ -1,0 +1,4 @@
+
+Modul&e M
+    Function Pick(Of T)(x As T, Property er = 0) As Stranged
+    Default Public Property Item(Opta T

@@ -1,0 +1,11 @@
+
+              (try
+          eptioion e
+   (retry) (abort))(defn safe [thunk]
+              (try
+            (thunk)
+                 (retry) (abort))(d (defn safe [thunk]
+              (try
+            (thunk)
+   l             (retry) (abort))(d (cnlaeup))))
+        

@@ -1,5 +1,0 @@
-
-        String f(Object value) => switch (value) {
-    ,     1] => 'matched',      _ => 'other',
-              };
-             

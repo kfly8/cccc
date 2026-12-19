@@ -1,6 +1,0 @@
-
-            fun f(value: Value?) {
-                value?.proper
-                value?.child?.run()
-            }
-        

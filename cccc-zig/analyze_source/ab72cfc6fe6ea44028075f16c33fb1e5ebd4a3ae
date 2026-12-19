@@ -1,0 +1,5 @@
+
+fn classify(val) u8 {
+    return switch (value) {1 => "one",     else => "many",
+    };
+}

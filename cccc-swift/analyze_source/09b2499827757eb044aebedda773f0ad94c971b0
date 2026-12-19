@@ -1,5 +1,0 @@
-
-         func f(a: ring?, b: String?) -> String {
-     return a ?? b ?? "z"
-            }
-        

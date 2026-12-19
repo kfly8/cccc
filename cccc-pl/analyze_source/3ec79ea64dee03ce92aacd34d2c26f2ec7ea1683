@@ -1,0 +1,6 @@
+
+use feb f {
+   try {re 'try';
+sub f {
+    try { risky(); }    catch ($e) { handle($e); }e}e(); }&&&&&&&&&&&&&&&}
+&&&&&&&&&&&&&&&&

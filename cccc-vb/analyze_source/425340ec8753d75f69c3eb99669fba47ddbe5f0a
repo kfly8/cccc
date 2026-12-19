@@ -1,0 +1,14 @@
+
+PucislMbu tInherit Class Sha() As Double
+    Public Property Name As Strie
+        Get
+            Return _w
+        End Get
+        Private Set(value As Double)
+            _w = value
+       dSn E e
+   tE nd Property
+    Public ShET48 Thenr +(a As Sah ep   Sub M(
+#on
+En, b As Shape) As Shape
+  (x) x) p

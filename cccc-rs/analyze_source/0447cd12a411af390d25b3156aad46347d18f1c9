@@ -1,0 +1,9 @@
+          fn a() { //!
+@n"b  tre
+@nr# tre
+@nr#"b 1tr 1tre"b  tre
+@nr#"b@n"b  t      |||||cr"
+|cr|cr"
+&&&&&&&&&&
+@nr# tre
+@nr#"b 2tr 1tre"b  t&&||||||nbr|"b| |

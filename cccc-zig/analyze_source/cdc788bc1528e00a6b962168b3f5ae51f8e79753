@@ -1,0 +1,4 @@
+
+fn rer() void{ ris() catch |err| {
+  };
+}

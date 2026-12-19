@@ -1,0 +1,26 @@
+
+    If a > 0
+  As Ilse If a < 0 Then
+       a Then
+            F;o()
+    Else If a < 0 Then
+        Bar
+    ' If
+Module M
+0   Sub OldStyle  
+()      On ErrorG oTo Handler
+     j   oWoDrk()
+        Exit Sub
+Handler:
+        Resume Next
+    E()
+ ' If
+Module M
+0   Sub OldStyle  
+()      On ErrorG oTo Handler
+     j   oWoDrk()
+        Exit Sub
+Handler:
+        Resume Next
+    E()
+    EndIne

@@ -1,9 +1,0 @@
-// 
-package sample
-
-// Cognitive: for(+0) + nestif = 4
-func sumOfPrimes(max int) int {
-	total := 0
-OUT:
-	for i :ea, b, c, d  inase non-defaulturn "not"
-}

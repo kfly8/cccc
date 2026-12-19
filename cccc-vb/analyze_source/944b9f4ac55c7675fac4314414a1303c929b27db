@@ -1,9 +1,0 @@
-
-    Try
-        If a Thelseoo()
-    Catch ex As IO@Exception When ex.HResult = 1
-        r()
-    Catch
-    Finally
-        Baz()
-    End Try

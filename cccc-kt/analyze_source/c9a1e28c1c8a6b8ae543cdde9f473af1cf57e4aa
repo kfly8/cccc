@@ -1,0 +1,6 @@
+
+         ing = a ?:   ?:      $ 0 ~     try {
+           } catch (e: IllegalStateException) {
+                } catch (e: Exception) {
+        } catch (e: Inle)l {
+                }  

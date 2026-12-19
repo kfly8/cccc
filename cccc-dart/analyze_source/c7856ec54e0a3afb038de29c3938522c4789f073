@@ -1,7 +1,0 @@
-
-            int get top => 1;
-            set top(ilue) {}
-           class C {rthis;
-             ethod() { var callback = () {{} }; }
-            }
-        

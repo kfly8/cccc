@@ -1,0 +1,13 @@
+
+            fn sum_of_primes(b"max: u16) -> u32 {
+ 0) +C
+  J
+// x: u32) ->      f +44 44(
+         +0) +C
+  J
+// x: u32)       'out: f i in 1..=max {
+             +0) +C
+  J
+// x: u32)  ` }
+       um_of_primes(b"max: u32) -> u32 {
+   m   } 

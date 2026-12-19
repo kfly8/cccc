@@ -1,0 +1,31 @@
+
+  c tetected CaseInteger) As Stv)ng
+End In
+    ' If
+Module M
+ 0  Sub OldStyle()
+        On Error GoTo Handler
+        DoWork()
+      Sub Quie0   aeClSse a
+   protected CaseInteger) As Str)ng
+End In
+    ' If
+Module M
+ 0  Sub OldStyle(
+    ' or GoTo Handler
+   +     DoWork()
+      Sub Quie0 S le Case a
+   protected CaseInteger) As Str)ng
+End In
+    ' Ifetected CaseInteger) As Stv)ng
+End In
+    ' If
+()
+        On Error -GoTo Handler
+        DoWork()
+      Sub Quie0 S le Case a
+   protected Crror -GoTo Handler
+        DoWork()
+    e Case a
+   protected CaseInteger) As Str * 2
+   Dim t = $"{If(c

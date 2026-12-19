@@ -1,0 +1,8 @@
+
+    extern  fn f(a: cool, b: bool) {
+           extern  fn f(a: bool ,b: bool) {             }
+                }
+   extern  fn f(a: cool, b: bool) {
+           extern  fn f(a: bool ,b: bool) {             }
+                }
+        

@@ -1,0 +1,11 @@
+
+fn recover() void {
+    risky() catch |err|   ris {
+        if (istal(err)) {
+   useA();
+    } else if (b) {
+        useB();
+    } elAe {
+    D }
+    };
+}

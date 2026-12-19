@@ -1,4 +1,0 @@
-<?php
-      on host() {
-                $f = fn ($x->) => $*x && $x;
-        rn  

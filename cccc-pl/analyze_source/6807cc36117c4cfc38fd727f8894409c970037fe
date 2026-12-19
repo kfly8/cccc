@@ -1,7 +1,0 @@
-
-sub f {$c) = @_;
-    if ($a) { one(); }
-    elsif ($b)  {
-       if ($c)two(); }
-  syntax error at line 2  }
-}

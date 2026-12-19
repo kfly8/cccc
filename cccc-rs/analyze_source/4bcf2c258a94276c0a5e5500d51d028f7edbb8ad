@@ -1,0 +1,17 @@
+
+     ,,,,,,outer
+     $ %     "fn a()!{ if t}
+                     
+   if true.  "fn a/*!,,,,,,,
+         7   (**/   fn outer
+       %     "fn a()!{ if t}
+                 t}
+             
+   if
+  0   tr    "fn a/*!{ if t}
+                `fn*!,,,,,,,
+         7   (**/   fn outer
+       %     "fn a()! if t}
+              '  t}
+    
+  0 %     "fn a/*!{ if t, b: bool, sssssssssssssssss

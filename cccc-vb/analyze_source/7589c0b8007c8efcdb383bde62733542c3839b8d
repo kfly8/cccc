@@ -1,0 +1,8 @@
+
+Modulendler:orkume Next
+A    End Sub
+    SubQuiet()
+        On Error Resume N()
+        On Error Resume Next
+        !End Sub
+End*Module

@@ -1,0 +1,10 @@
+
+    extern{
+     
+         fn f() {||v|||(/*zRROR*/)||| {}
+      }
+              fn f(a: bool, b: bool) {
+             struct C  
+  ;                 }
+          }
+          

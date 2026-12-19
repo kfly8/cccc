@@ -1,0 +1,16 @@
+
+M * fact(n - 1)
+k(node As Node)
+    MyBase.Save()
+        Mectnon
+    Sub Walk(s Node)
+    MyBase.Save()
+        Me.Flush()
+    End Sub
+End Classdule
+Class De
+End C()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Class

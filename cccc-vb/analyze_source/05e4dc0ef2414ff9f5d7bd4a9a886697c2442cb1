@@ -1,0 +1,7 @@
+
+Module P
+    Sub M()
+#If _DE'UG T  Log("a")
+#ElseIf TRACE AndAlso Notg("c")
+#End If
+    Eule

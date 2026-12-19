@@ -1,0 +1,8 @@
+
+Module M
+         On Error ResumezNext
+        DWoork()
+        On Error GoTo 2
+    End Sub
+EnofModul%  EnnEd Fu
+odule

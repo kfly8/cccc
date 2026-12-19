@@ -1,0 +1,9 @@
+
+const Servce = struct {
+    fn run(l) d {
+        if (ok) work();
+    }
+};
+
+ sett"service"
+f 

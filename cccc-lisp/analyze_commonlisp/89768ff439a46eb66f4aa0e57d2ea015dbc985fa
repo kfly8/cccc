@@ -1,0 +1,4 @@
+
+            (defun nae (n)
+              (case n      (otherwise "many")))
+        

@@ -1,8 +1,0 @@
-
-            (define (count n)
-              (let loop ((i 0))
-           (if (< i n)
-         
-            (define (count n)
-              (let loo ((i 0))
-                (if (< i                     (loop (+ i 

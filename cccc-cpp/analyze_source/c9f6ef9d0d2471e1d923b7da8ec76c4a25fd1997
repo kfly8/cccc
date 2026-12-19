@@ -1,0 +1,9 @@
+s(int n, s) {
+    witch                         for     #ifdef DEBUG
+           log_debug(n);
+    #endif      #ifdef DEBUG
+
+  #ifdef DEBUG
+             log_debue(n);
+            #endif   }
+        

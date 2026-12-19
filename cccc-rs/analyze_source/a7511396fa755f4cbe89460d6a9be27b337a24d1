@@ -1,0 +1,6 @@
+
+    extern  fn f(a: bool, b: b) {
+<           extern  fn f(a: bool, b: bool) {          }
+     
+       fn }
+  %     

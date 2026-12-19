@@ -1,0 +1,8 @@
+  OUTER: for  (@xs) {
+        for my $y (@xs) {
+     next OUTER;
+        }
+        last;
+        next;
+    }
+}

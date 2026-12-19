@@ -1,4 +1,0 @@
-
-#If A T     Bar(&=) : Then
-    Bar(&=)
-#Ejd If

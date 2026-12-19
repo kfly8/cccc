@@ -1,6 +1,0 @@
-
-         
-      fn outer() {
-   (/*ERROR*/) %   d(&self) {} }
-      impl C { fn meth; }
-        

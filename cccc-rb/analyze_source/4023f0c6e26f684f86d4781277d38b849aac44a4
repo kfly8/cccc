@@ -1,0 +1,16 @@
+
+   i????????????????????      b && c || d
+                db && c ||d
+ 
+     db && c ||b && c ||  {  x&& x }
+     db && c ||x&& x }
+     db && c ||b && c ||   i???????????????      d c ||b && c ||  {  x&& x }
+     db && c ||x&& x }
+     db && c ||b && c ||   b && c ||b && c || && c ||ket_word  {  x&& x }
+        db && c ||i
+ 
+     db && c ||b && c || && c ||ket_word  {  x&& x }
+    db && c ||d
+         db && c ||b
+    a && b && c || def host
+  db &

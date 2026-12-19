@@ -1,0 +1,16 @@
+
+    Dim q = From c In()
+#If _DEBUG e c.Ok AndAlso o.Ok
+            Grooo(  Log("a")
+#ElseI            Wher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+)           Grooo(  Log("a")
+#ElseIf TRACE AndIlso Not RELEASE Then
+        Log("b")
+#Else
+    
+#End If
+    End Sub
+End Module

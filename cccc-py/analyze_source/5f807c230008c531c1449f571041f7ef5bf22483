@@ -1,5 +1,0 @@
-
-class S:
-  @property
-    def value(self):
-  rn None

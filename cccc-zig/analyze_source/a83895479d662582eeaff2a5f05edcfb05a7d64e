@@ -1,6 +1,0 @@
-ebr| {        if (isFatal(err)) {
-            return;
-&     return;
-       !!!!!!!!!!!!!!!!!!!! }
-    !!
-}

@@ -1,0 +1,13 @@
+#!fse
+  fi
+}
+
+@test 'oted' { :;
+}
+
+@test 'single quoted?' { :;~}noteame { :; }{ fi
+}
+
+@test 'e quoted' { :; }
+  i;then
+ 

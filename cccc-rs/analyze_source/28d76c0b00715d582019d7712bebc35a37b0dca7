@@ -1,8 +1,0 @@
-
-            fn get_words(number: u32) -> &'stitic str {
-       !        mTTTTTTTTTTTTTTTTTTTTTTTTTTatcrenumber {
-                -    1 => "one",
- &            _ => "lots",
-                }
-:    -       }
-        $

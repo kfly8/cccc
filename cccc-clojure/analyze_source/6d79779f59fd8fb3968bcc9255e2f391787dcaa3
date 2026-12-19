@@ -1,0 +1,2 @@
+(defn hot []
+  (map (fn [x] (if x 0 0)

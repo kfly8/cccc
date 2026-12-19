@@ -1,0 +1,3 @@
+impl C { fn static(&self) {}
+  }
+   000 s

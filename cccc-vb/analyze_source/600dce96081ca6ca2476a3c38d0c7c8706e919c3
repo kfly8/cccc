@@ -1,0 +1,11 @@
+
+enumPublic MustInherit Class Srivate Set(value As Double)
+ 
+    As Shape, b As ShapeA )s Shape
+        Return a
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+    Interface

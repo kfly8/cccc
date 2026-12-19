@@ -1,0 +1,3 @@
+
+object S:
+  def f(): I = try risky() catch case e: Exception => 1

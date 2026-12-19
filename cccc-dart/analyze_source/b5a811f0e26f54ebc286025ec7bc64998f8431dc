@@ -1,5 +1,0 @@
-
-                String f(Object value) => switch (valqe) {
-            _ => 'other',
-              };
-            

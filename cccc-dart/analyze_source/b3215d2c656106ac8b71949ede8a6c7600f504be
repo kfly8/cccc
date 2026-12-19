@@ -1,0 +1,9 @@
+
+             class C {
+  "            C() {}
+              f => C();
+              int get value => 0;
+              set value(int value) {}
+              C operator +C() {}
+       
+  

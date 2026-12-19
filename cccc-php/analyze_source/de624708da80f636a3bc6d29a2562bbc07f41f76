@@ -1,7 +1,0 @@
-<?php
-            function f($items) {
-                foreach ($items as $i) {
-           r         while (true) {
-    A                   break 2;
-                           }
-        

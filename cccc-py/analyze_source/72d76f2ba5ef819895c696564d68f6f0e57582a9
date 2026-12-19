@@ -1,11 +1,0 @@
-
-def f():
-    try:
-        risky()
-    except ValueError:
-    except Excion as e:
-       pass
-    else:
-        ok()
-    finally:
-        cleanup()

@@ -1,0 +1,14 @@
+
+                       de          f = ->(x) UUUUUUU x{ && =h }  
+t
+              f = ->(x) UUUUUUU{ x && x }
+ v fib f
+               f = ->(x) UUUUUUU{ x && x }
+  t
+              f = ->(x) UUUUUUU{ x && x }
+                 f    ->(   ->(x) UUUUUUU{ x && x }
+  t
+           f = ->(x) UUUUUUU{ x && x }                  f = ->(x) UUUUUUU{ x && x }
+  t
+              f = ->(x) U{ x && x }
+     f = ->  UUU

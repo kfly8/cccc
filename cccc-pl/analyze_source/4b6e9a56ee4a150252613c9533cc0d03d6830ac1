@@ -1,5 +1,0 @@
-     if ($b) {
-               if ($c) { deep(); }
-  if ($c) { deep();
-    }
-}

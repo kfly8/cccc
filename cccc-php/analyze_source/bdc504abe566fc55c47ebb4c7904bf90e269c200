@@ -1,0 +1,9 @@
+<?php
+          <?php
+    function f($value) { $value?->method();
+                       $value           value?->crun();
+  ?->crun();
+         value?->crun();
+  ?->crun();
+            }
+        

@@ -1,7 +1,0 @@
-
-inline 
-
-fn classify(value: u8) [c] on8{ttch (value+|Fatal(err)) {
-  se
-&   };
-}

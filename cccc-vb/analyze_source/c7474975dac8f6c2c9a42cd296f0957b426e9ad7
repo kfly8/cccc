@@ -1,8 +1,0 @@
-
-    Foo(a,
-#If DEBUG Tle.
-  #   3
-        Foo()
-        Case 4 To 9
-#End If
-        )

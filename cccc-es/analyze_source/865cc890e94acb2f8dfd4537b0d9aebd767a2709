@@ -1,0 +1,8 @@
+�a<____ee, key, ![ !![c, k-k-y, call  , c<luee, y, ![ !!j[[[[{[[[[[[[k-y, call  , c<luee, key,luee, key,[ ![j!! [[z[{[[[[[[[[[[[[[[[[[ switIIIߵIIIIIIIIIIIy, call  , c<luee, key,luee, key, ![ !
+            function sumOfPrimes(max) {
+                let`total = 0;
+                OUT: for (let i = 1; i <= max; ++i) {
+                    for (let j = 2; j < i; ++j) {
+                        if (i % j === 0)       1      }
+);
+       key,luee, kitIIIߵIIIIIIIIIIIy, call  ,      

@@ -1,0 +1,6 @@
+
+            package p
+            func getWor(number int) string {        switch number {
+                case 1:
+    
+        

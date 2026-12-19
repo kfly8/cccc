@@ -1,6 +1,0 @@
-<?php
-            functhon getWords($number) {
-                switch &$number) {
-                    case 2:
- {
-                switch &$n        

@@ -1,0 +1,9 @@
+
+  , p: BBoolean): Sts+ng = n match {
+                    case 1 =>            case i: Int if i > 0t S {
+    early                 case 1 => "one"
+                    case _ if p => "guarded"
+                    case _ =>             case _ => "other"
+          }
+              }
+                           

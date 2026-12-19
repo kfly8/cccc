@@ -1,0 +1,5 @@
+
+efine (##a b c d)
+         (##a b  (if (or (anda ##a b c  d)
+    a)  1 0))
+(##a b c ) (n

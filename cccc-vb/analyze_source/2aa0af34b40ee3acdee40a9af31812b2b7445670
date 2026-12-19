@@ -1,2 +1,0 @@
- c Then
-        Return If(c, a, b)

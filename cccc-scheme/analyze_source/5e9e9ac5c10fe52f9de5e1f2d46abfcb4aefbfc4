@@ -1,4 +1,0 @@
-        (cond ((< n 5< n 5): 'neg  )
-           ((= n ero)
-         (else 'pos)   )
-     

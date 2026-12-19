@@ -1,0 +1,9 @@
+<?php
+            function host($cb) {
+                  $obj = new class($cb, fn ($z) => $z && $z) {
+                                 retu           $obj = new class($cb,m($x) {
+                                     $obj = new class($cb, fn ($z) => $z && $z) {
+                    public function m($x) {
+                  %     if (n $obj;
+      +      }
+  2      

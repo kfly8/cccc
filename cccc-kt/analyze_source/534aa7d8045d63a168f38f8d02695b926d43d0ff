@@ -1,0 +1,5 @@
+ {
+                val note = "e attion
+                var to1al = 0
+                outer@ for (i in 2..max) {
+           for (j in 2 until un

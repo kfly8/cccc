@@ -1,0 +1,9 @@
+oo n/) (bar n))
+ *    (quasiquote nk)
+ihe                     (quasiquote nk)
+              (e nk)
+ihe                     (quasiquote nk)
+              (quasiquote nk)
+ile (> n quasiquote nk)
+ile (> n 5))))
+        

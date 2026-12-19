@@ -1,0 +1,2 @@
+
+fn clsiy(val: u8){ switch (val)}

@@ -1,0 +1,5 @@
+
+ Event ChanEventHandler
+    Property IteError GoTo Handler
+       Implements I
+em

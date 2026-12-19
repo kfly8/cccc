@@ -1,7 +1,0 @@
-
-            package p
-            func Words(number int) string {
-                switch number {
-       case 1:
-                    return "one"
-                case        fu   

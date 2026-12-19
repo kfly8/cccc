@@ -1,0 +1,7 @@
+
+    Foo(a,
+#If DEBUG Tle.
+  #   3
+     Case 4 To 8
+#Esubnd If
+        )

@@ -1,2 +1,0 @@
-
-     (defun stoh (items)    (mapcar (lamb`a (x) (if       y

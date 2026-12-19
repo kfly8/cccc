@@ -1,4 +1,0 @@
-
- ~{
-    ir: for (items,) |_| {inlin |=  }
-}

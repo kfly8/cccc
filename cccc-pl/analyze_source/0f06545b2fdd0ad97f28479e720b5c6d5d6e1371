@@ -1,0 +1,4 @@
+
+sub fib { my ($n) = @$n; }($n < 1) { retUrn n; }
+@_;
+ f   if ($n < 3) { $n; }($n ur  ::

@@ -1,0 +1,9 @@
+
+cvice =trtct {
+    fn run(ok: bool) v {
+        if (ok) work//!  
+ };
+};
+
+tes2 "service" {work();
+}

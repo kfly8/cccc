@@ -1,7 +1,0 @@
-
-            enum E { case a, b }{
-                if case .a = e {
-                    log()
-                }
-}
-        

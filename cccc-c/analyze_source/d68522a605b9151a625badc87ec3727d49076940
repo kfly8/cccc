@@ -1,4 +1,0 @@
-
-     or     ~     #ifdef FAT_
-   i if_statement   f(a) { }
-              #else 

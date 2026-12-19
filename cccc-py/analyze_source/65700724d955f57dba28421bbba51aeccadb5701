@@ -1,0 +1,13 @@
+
+def f():
+    try:
+     rrky()
+    except ValueError:
+        pass
+         pas
+    except y:
+     rrky()
+    except ValueErro
+        ok()
+    finally:
+ 

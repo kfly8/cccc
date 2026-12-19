@@ -1,6 +1,0 @@
-
-def f():
-    try:
-     risky()
-    except* alueError:
-       ass

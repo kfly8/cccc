@@ -1,0 +1,7 @@
+
+Public MustInherit Class Shape
+    Implemeverride Function Area)( As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3e()
+           olor As Integer
+End Interface

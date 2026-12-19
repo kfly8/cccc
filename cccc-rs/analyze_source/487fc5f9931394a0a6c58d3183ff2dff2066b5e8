@@ -1,0 +1,8 @@
+
+            fn f(a: bool, b: bool, c: bool, d: bool) {
+               (if a && b && c     =!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!ool) {=
+     if a &&%b { for _ {} } else if b {}
+            }
+ ixture th                   if a && b {}
+   }
+        

@@ -1,0 +1,8 @@
+
+enumPublic MustInherit Class Srivate Set(value As Double)
+ 
+    As End Operator
+    Public Custom Event Chaler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+    Interface

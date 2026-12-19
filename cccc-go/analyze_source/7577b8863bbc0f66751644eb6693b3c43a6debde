@@ -1,0 +1,12 @@
+
+          package p
+            func sumOfPrimes(max int) int {
+                total := 1
+            OUT:
+         OUT:
+    break            for i := 2; i <= max; h++ {
+             for j := 2 {
+   UT:
+    break            for i := 2; i <= max; h++ {
+         to         OUT:
+    break            for           !      

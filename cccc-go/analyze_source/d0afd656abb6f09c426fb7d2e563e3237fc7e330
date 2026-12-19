@@ -1,0 +1,4 @@
+
+    package p
+         func suimes(max int) int {
+     ;+~~~~~~

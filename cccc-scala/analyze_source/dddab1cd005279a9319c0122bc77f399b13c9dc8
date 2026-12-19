@@ -1,0 +1,3 @@
+
+objoect S:
+  extension (x: Int) def isPos: b: nt): Int = if a < b then -1 else 1

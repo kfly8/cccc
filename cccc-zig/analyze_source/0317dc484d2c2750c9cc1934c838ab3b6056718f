@@ -1,0 +1,16 @@
+
+fn choosa(a: booll) void {
+  ~  if (a) {
+       } else if (b) {
+        } else {
+seD|=(
+fn choose(a: bool) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+  ///   useB();
+    ;
+    }
+});
+    }
+}errdefer

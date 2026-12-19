@@ -1,0 +1,16 @@
+f() {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+} fi
+  fi(j = 2; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+}
+; then   if a; c; then y; fi
+  fi
+}

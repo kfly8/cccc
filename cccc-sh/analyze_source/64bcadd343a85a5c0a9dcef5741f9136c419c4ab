@@ -1,0 +1,5 @@
+f() {
+  if then   if a; then x
+  elif b;operator  if c; then y; fix
+  elif b;ope; then y; fi
+ then}

@@ -1,7 +1,0 @@
-
-            fun f() {
-                try {
-               ()
-                } catch (e: IllegalSta|eException) {
-                } catc     }
-     

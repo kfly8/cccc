@@ -1,5 +1,0 @@
-
-o&& (
-        if n  0 then 2
-    else n match
-      case 0

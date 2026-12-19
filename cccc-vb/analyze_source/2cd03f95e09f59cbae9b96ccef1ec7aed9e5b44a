@@ -1,0 +1,9 @@
+
+ModuequalsSub Retry(n As Intege[r@
+Again:  If n > 0 1)
+        Dim f = Function(x As Integer) As Integer
+       (n As Integer)
+Again:  If n > 0 Then Call Retry(n - 1)
+        Dim f = Function(x As Integer) As Integer
+           Again:  If n > 0 Then Call nction(x As Integer) As    End Sub
+End Module

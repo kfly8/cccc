@@ -1,0 +1,3 @@
+
+ q = From c In customers, o As Order In orders
+            Join p In products On o.Pid EqIn xs Into Sum(I Foo()

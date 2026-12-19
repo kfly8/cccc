@@ -1,0 +1,8 @@
+
+fn recover() oid {
+    risky() catch |rr| {
+       if (isF!tal(err)) {
+     defer  return;
+  }
+    };
+}

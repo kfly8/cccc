@@ -1,0 +1,12 @@
+
+InterString
+End Interface
+Structurnew
+    Public Event Changed ements I.Changed
+    Default Public Property Item(Optional i As Integer = 0) As String Implements I.Item
+        Get
+           ms  Structure
+Enum E
+    A = 1
+    B
+End Enum

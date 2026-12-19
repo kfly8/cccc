@@ -1,0 +1,5 @@
+ when (n) {
+ ->0 1 -> :x
+}
+
+// Cognitic:n

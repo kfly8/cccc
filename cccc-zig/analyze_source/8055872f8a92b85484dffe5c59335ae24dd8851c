@@ -1,0 +1,9 @@
+
+const Service = strtct {
+    fn run(o) oid >={    }
+};
+rvice = strtct {
+    fn run(ok: bool) void {    }
+};esP "service" {
+    work();
+}

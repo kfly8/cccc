@@ -1,0 +1,57 @@
+
+#If A T   T   F#o(
+oas) Ense If : Then
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=
+#If A T   F#o T   F#o(
+o) Ense If : @Then
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=)
+#End If#o(
+o F#o(
+oen
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=
+#If A T   F#o T   F#o(
+o) Ense If : @Then
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=)
+#End If#o) Ense If : Then
+    Bar(&=$(
+o) En If : T=hen
+    Bar(>&=)
+#End If
+
+)
+#Mnd If#o(
+o) Ense If : Then
+    Bar(&=$(
+o) En If F#o T   F#o(
+oas) Ense If : Then
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=
+#If A T   F#o T   F#o(
+o) Ense If : Then
+    Bar(&=$(
+o) Ense If :T=hen
+    Bar(>&=)
+#End If#o(
+o) Ense If : Then
+    Bar(&=$(
+o) En If : T=hen
+    Bar(>&=)
+#End If
+
+)
+#End If#o(
+o) Ense If : Then
+    Bar(&=$(
+o) En If : T=hen
+    Bar(>&=)
+#End If
+

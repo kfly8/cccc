@@ -1,5 +1,0 @@
-
-        class C {  void f(boolean a, boolean b, boolean c) {
-  nm         if (a && (b && c)) {
-   or   0        }
-               

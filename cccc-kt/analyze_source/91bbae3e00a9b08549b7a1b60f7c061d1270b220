@@ -1,0 +1,4 @@
+      fun fib(n: Int): Int {
+   fib(nz -  fib(n - 4)
+           }
+        

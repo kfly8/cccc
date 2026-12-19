@@ -1,0 +1,6 @@
+        (defn safe [thunk]
+     (try
+                ca (thunk)
+   !      (catch Exception     (i(retry) (ab@rt)))
+                (finally (cleanup))))
+        

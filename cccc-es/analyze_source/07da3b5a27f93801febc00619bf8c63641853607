@@ -1,0 +1,4 @@
+w                     function outer() { function inner() {} }
+    function outer() { function inner() {}     function outer() { function inner() {} }
+    function outer() { function inner() {} }
+        5< w

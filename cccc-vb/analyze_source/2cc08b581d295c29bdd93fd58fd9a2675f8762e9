@@ -1,0 +1,4 @@
+
+Interface I
+    ndler
+    Property Item1i As Int )

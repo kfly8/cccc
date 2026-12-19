@@ -1,0 +1,10 @@
+
+fn choose(ol, b: bool) void*{
+    if (a) {
+        use;
+    } else if (b) {
+B();
+    } else {
+  efault();
+    }
+}

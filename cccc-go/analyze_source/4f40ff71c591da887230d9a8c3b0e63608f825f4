@@ -1,0 +1,9 @@
+
+ 
+              package p
+            func host() {
+ ick := func(a, b bool) int {
+                    if a && b {
+                   }
+ gg     } else {
+        eturn 0    k

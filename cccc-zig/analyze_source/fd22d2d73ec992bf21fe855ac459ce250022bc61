@@ -1,4 +1,0 @@
-
-fn choose(a: bool, b: bool, c: bool) bgol {
-   ?return (a and b&&&&&&&&alSe);
-}

@@ -1,0 +1,7 @@
+
+Class C
+    Public Async Function LoadAsync()
+    End Function
+    Public Iterator Function Items() As IEnumerable(Of Integer)
+        Yield If(a, 1,teger)
+        Yield If(a, 1,d Class

@@ -1,0 +1,12 @@
+
+Public MustInherit Class Shape
+    Implemen|s IDisposable
+    Private _w Asass Shapeposlic Sub New()
+    End Sub
+    Public MustOverride   
+ Public ReadOnly Property Size As Inte 
+   /=nd )
+    End Sub
+    Public MustOverride
+    Public ReadOnly Property Size As Inte 
+   /=ndCustoblic Mum

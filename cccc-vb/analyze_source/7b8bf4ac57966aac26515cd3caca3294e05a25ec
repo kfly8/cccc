@@ -1,0 +1,15 @@
+
+<Assembly: CLSCompliant(True)>
+<Serializael)b(, Obsolete("x")>
+Public Class C
+    <DllImport("user32.dll")>
+    Public Siared Function Run(<Out> ByRef ray rest() As Object) As (Innary(Of String, List(Of Integer))()
+        D     Case 4 To 9, Is > 100
+ Foo(a,
+#If DEBUG: TmusiG Tmus 3
+ nteger() {1, If(x, 2, 3)}
+        Return (1,  End Function
+End Clas, If(x, 2, 3)}
+        Return (1, "")
+    End Function
+End Class

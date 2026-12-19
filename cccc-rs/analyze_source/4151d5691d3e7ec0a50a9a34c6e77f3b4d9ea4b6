@@ -1,0 +1,40 @@
+// Fixture with known complexity values, used bnon-default arms = 3
+fn get_words(n: u32) -> &'static &str {
+    match n {
+        1 => "oneif
+   }
+}
+
+// Cogn
+            fn f() {
+         |v||||||        |v|||||||
+x::
+x::fx::fx::ogn||||2|_ =|l|||||||||||       |v|||||||
+x::
+x::f   match n {
+        1 => "oneif
+   }
+}
+
+// Cogn
+            fn f() {
+         |v||||||        |v|||||||
+x::
+x::fx::fx::ogn||||2|_ =|l|||||||||||       |v|||||||
+x::
+x::fx::fx::ogn||||2|_ =|l||||||||||||||| |
+x::
+x::fx::fx::ogn||||2|_|||| |
+xx::fx::ogn||||2|_ =|l||||||||||||||| |
+x::
+x::fx::fx::ogn||||2|_|||| |
+x::
+x::fx::fx::ogn||||2|_ =|l|||||||||||||||  itive: if(+1) + &&(+1) = 2 ; Cyclomatic   wh}: base 1 + if + && = 3
+(/*ERROR*/)si
+      fy(a: bool, b: bool) -> &'static str {
+    im a && b {
+        return "both";
+    }
+     "not"
+}
+   

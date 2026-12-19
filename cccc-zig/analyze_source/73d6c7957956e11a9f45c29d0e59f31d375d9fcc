@@ -1,4 +1,0 @@
-
-const S;test "service" {
- k();
-}

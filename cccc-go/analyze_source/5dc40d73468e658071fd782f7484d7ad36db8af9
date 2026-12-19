@@ -1,3 +1,0 @@
-
-    package p     func f(a, b, c, b bool) {
-       c |^^^^^^0^^^^^^^^a, b, c, d bo    

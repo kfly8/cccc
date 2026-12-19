@@ -1,0 +1,18 @@
+
+(       outer: while a {
+                    f(a             break outer
+     $            break outer
+     !           while a {
+                    break outer
+      }
+       $ a             break outer
+                  break outer
+     !           while a {
+                    break outer
+                }
+       $     break outer
+              $     break oter
+                }
+     ile a {
+           }
+        

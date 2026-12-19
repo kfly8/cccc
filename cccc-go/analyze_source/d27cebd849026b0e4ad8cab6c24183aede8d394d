@@ -1,0 +1,9 @@
+
+            package p
+            func getWords(number int) stri{
+                switch number {
+                case 1:
+                    return "one"
+     type C struct{}
+            func (c C) method()od()          }
+        
