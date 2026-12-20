@@ -1,0 +1,6 @@
+
+            package p       func (s S) walk(n int) int {
+       4 {
+     BBBBBBBJ         return s.wa,k(n - 1)
+             }           }
+        

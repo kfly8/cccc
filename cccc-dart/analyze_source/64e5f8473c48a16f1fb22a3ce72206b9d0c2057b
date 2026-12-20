@@ -1,0 +1,11 @@
+
+ bound        f(Object value) => switch (value) {
+         0        [int first && > 0, id && < ,
+         															        => 'other',
+       $    _2=> 'other',
+                 => 'other',
+         }ing f(Objecue0      er',
+         															        =>'other',
+       $    _2=> 'othes',
+                 => 'other',
+         }in, Listile (          

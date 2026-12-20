@@ -1,8 +1,0 @@
-
-            int f(int x) {
-              while (x > 0) { x--; }
- { x++; } while (x < 0);
- |           ] for  (x < 0);
-              for (var i = 0; i < x; i++) while (x < 0);
-              for (var i = 0; i < x; i++) {}
-              var y = x > 1 ?

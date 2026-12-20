@@ -1,0 +1,10 @@
+
+            package p
+  func fib(n int) int {
+          fib(n-1)         return fib(n-1)  fib(n-1) + fib     var  ofn=
+ v ,    nr  return fib(n-1)  fib(n-1) + fiburn fib(n-1)  fib(n-1) + fib(n-2)
+                  return fib(n-1)  fib(n-1) + fib     var  ofn=
+ v ,    nr  return fib(n-1)  fib(n-1) + fib(n-2)
+                  return fib(n-1)  fib(n-1) + fib     var  ofn=
+ v ,    nr  ret    `   }
+        

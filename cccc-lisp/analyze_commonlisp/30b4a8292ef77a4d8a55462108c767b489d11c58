@@ -1,6 +1,0 @@
-
-            (defun name (n)
-   (case n
- "    0 "one")
-      1          ((2 3) "         "many")))
-        

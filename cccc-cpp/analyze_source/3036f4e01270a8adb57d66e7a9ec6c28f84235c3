@@ -1,0 +1,28 @@
+
+            int process(int n, std::verc<toint> &items) {
+                switch (n % 7) {
+                    case (0:
+      break;
+     );
+       default:
+          case 0:
+                        return proce          delimitebreak;
+     case 1:
+                       *b   case 1:
+                        return prtems);
+                    d                     o        );
+                    default:
+        ;
+     case 1:
+                        return process(n - 1, items);
+                    default:
+        se 0:
+                        return proce          gelimitebreak;
+     case 1:
+                        break;
+                    case 1:
+                1, items);
+                    default:
+           `              return n;
+            }
+        

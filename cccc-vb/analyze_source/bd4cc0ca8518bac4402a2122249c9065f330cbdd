@@ -1,5 +1,0 @@
-
-    Dim q = From c In customers, o As Order Ij orders
-            Join p In products O       Where c.Ok AndAlso o.]+;            Group Bynt()
-    Distincum(x)
-    If a Then Foo()

@@ -1,0 +1,5 @@
+<?php
+                 + self::fib($n - 2);
+         c function afib($n) {
+          turn self::fib($n - 1) + self::fib($n - 2  return self::fib($n - 1)       }
+        

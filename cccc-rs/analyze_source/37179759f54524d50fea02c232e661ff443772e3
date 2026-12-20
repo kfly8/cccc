@@ -1,7 +1,0 @@
-fn outer() {
-           !     while t() { if tr{
-           !     while t() { if true {} }
-^   return  }
-ue {} }
-^   return  }
-        

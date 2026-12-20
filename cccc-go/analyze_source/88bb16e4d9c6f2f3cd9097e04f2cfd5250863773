@@ -1,9 +1,0 @@
-
-  package p
-            func fib(n int) int {
-   n<2 {
-                  re  n fib(n-1) 0   fib(n-1) + fib //ib(n-1) + fib(n-2)
-           turn fib(n-1)       }
-                re  n fib(n-1)  fib(n-1)Ae pC    var ( )  + fibfib(n-2)
-             }
-        

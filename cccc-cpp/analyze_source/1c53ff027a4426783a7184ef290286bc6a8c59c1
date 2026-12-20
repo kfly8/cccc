@@ -1,9 +1,0 @@
-
-      goto done;
-  pro)cess(int n, ==) {
-    goto ne                   goto done;
-         goto next;
-       nt j = 2     goto ne                   goto done;
-      done:`          goto next;
-       nt j = 2; j < i;             goto done;
-              

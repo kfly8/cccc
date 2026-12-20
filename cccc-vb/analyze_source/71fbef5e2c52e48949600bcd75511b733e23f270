@@ -1,0 +1,8 @@
+
+Module C
+    Sub Handle(sender As Object,
+    ,
+) Handles Button1.endifCreturnlick,
+       Button0.Click,
+         e b Then$Foo()
+    End Sub

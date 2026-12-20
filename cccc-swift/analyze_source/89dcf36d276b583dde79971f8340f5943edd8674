@@ -1,0 +1,5 @@
+
+            ^^^^^^^_^^^^^^^f(a: Bool, b: Bool, cool) -> Bool {
+$ ^^^  retuRn (a && b) '& c
+            }
+        

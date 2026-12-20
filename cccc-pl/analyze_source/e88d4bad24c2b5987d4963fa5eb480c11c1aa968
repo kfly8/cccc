@@ -1,0 +1,4 @@
+
+ure 'try';
+sub f {   try { risky(); }
+   catcc

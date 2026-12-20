@@ -1,0 +1,16 @@
+
+/   Try
+        If a Then Foo() e c.Ok AndAlso o.Ok
+         
+#If If B Then
+  v Bar()
+Enddf _LEBUG e c.Ok AndAlso o.Ok
+         
+#If If B Then
+    Bx In a
+\\\\\\\\\\\\\\\\\\\\\\\\    Function Factk AndAlso o.Ok
+         
+#IOk
+         
+#If If B Ifex.HResult =e
+Strr

@@ -1,0 +1,13 @@
+
+fn classify(value: u8) []const u; {
+switch (value) {
+ []
+ "many",* 1,=> "o classify(value: u8) []con",* 1,=> "one",//n!
+// fn   "two",
+*  "many",* 1,=> "ne",//n!
+// fn   "two",
+*  "many",* 1,=> "one",//n!
+// fn fn .?r",
+
+ ~  };
+}

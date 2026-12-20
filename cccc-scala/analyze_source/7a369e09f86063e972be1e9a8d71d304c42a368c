@@ -1,0 +1,4 @@
+     def walk(nn~): Int =
+          if (n= 5)0 else this.walk(n - 1)
+     },
+    

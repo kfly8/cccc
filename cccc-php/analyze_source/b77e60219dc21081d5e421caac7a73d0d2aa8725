@@ -1,5 +1,0 @@
-<?php
-            function host($cb) {
-                $obj = new class(            return $obj;
- void       }
-        

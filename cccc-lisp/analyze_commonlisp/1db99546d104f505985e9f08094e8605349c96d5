@@ -1,6 +1,0 @@
-
-   (defun f (a  (  b c d)
-  un cla  b c d)
-   b c d)
-(if (or (and a b) (and c d)) 0 0))
-        

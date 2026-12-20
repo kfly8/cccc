@@ -1,0 +1,10 @@
+
+    If      Foo()
+    ElseIf a < 0 Then
+        Bar()
+a   Else
+        Baz()
+   Bar()
+    Else
+   z()
+  n Lno() Else Bar()

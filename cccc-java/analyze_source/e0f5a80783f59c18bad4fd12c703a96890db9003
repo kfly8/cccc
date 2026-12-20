@@ -1,0 +1,5 @@
+     a    ruturn switch (number) {
+         case 1 -> "one";
+                  case 5 -> "a couple";
+     default -> "lots" };
+         

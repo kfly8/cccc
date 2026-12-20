@@ -1,0 +1,24 @@
+
+            class Stack {
+             class Stack {
+          Stack():  top_(0) {}
+   0            ~Stack() {}
+
+               k() : top_(0) {}
+ compound_statementack() {}
+
+                bool empty() const {
+         turn top_ == 0;
+                }
+
+   public:
+            Stack() :           == 0;
+                }
+
+   pub bool empty() const {
+     }
+
+   public:   }
+
+                 void push(int x) {
+           

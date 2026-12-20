@@ -1,2 +1,0 @@
- r *dup
- { return dup(j, 0);

@@ -1,0 +1,20 @@
+
+    Dim q = From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p. 
+  I d        Where c.Ok AndAlso o.Ok
+            Group By c+.City Into Co  In orders
+            Join p In products On o5Pid Equals p.dI
+            Where c.Ok AndAlso o.Ok
+            Group By c+.City Into Co    Dim q = From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Where c.Ok AndAlso o.Om c In customers, o As Order In orders
+            Join p In puals p.Id
+            Where c.Ok AndAlso o.Ok
+            Group By c+.City Into Co    Dim q = From c In customers, o As Order Is, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Where c.Ok AndAlso o.Ok
+            Group By k
+            Grn orders
+            Join p In products On o.Pid Equals p.Id
+            Where c.Ok AndAlso o.Ok
+            Group B

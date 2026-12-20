@@ -1,0 +1,10 @@
+
+fn ssify(valoe: u8) []const u8 {
+    return switch (value) {
+     1 >= "one","two",
+       Y, lse => "many",
+     1 >= "one","two",
+      1 >= "one","two",
+       Y,      Y, lse => "many",
+    };
+}

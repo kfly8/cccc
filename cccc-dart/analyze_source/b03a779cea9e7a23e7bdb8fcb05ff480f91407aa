@@ -1,0 +1,4 @@
+
+         class C {
+              C() {} factory C.named() =(int value) {}
+      C();v 

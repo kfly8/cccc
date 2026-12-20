@@ -1,9 +1,0 @@
-pub fn sumrimes(max: u32) u32 {
-    {
-        break ,continue  (i % j == 2) {
-            continue =: ;
-    }
-    retu
-    }
- total;
-}

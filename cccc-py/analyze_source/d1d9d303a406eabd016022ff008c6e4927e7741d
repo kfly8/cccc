@@ -1,2 +1,0 @@
-
-defturn {x for xs in xss for x in}

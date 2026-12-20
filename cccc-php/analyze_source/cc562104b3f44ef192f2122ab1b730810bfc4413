@@ -1,0 +1,6 @@
+<?php
+            functio        return self::fib($n - 1) + self::fi<?php
+            function f($a, $b) {
+    } e esl       , return self::fib($n - 1) + self::fi<?php
+  }
+       

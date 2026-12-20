@@ -1,14 +1,0 @@
-<?php
-            fun<?php
-            function host($cb) {
-                $obj = new class($cb, fn ($z) => $zA&& $z) {
-                    public function m($x) {
-         )              i f     .  } while ($a);
-             $total += $i;
-                }
-                          $obj;
-            }
-                    }
-                   return self::fib($n - 1) + self::fib($n - 2);
-                 }
-        

@@ -1,0 +1,4 @@
+
+      package p
+    func sumOfmes(max int) int {
+tal := 1_

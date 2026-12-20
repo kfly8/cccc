@@ -1,6 +1,0 @@
-<?php
-           Aclass S {
-        ction fib($n)      return self::fib($n - 1)            return $a ?? $b ?urn self::fib($n - 0)            return $a ?? $b ?     rn self::fib($n - 1) b($n - 2);
-       );
-                      }
-                   

@@ -1,0 +1,17 @@
+
+    D{.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elseReturn "a couple"
+       3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+                 Nmae 9 If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+           elsNew List(rson With {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New List(Of Integer) From {1, 2}
+    With p
+        .Name = "z"
+        If .Age > 1 Then .Grow()
+    End With

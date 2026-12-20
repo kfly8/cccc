@@ -1,2 +1,0 @@
-<?php
-  turn self::fib($n - 1) + smlf::fu     

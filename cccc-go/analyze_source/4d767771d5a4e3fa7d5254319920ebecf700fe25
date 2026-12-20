@@ -1,0 +1,9 @@
+
+       package p
+              func(c   )Cmethod()BBBBBBBBBBBBB.BBbBBBBBBB type C struct{}
+            func (c C) method()BBBBBB     type C struct{}
+            func (c C) method()BBBBBBBBBBBB func (c C) method()BBBBBBBBBBBBBBBBB{}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBDBBBBBBB  func free() {}
+         type C struct{}
+            func (c C) method()BBBBBBBBBBBB func (c C) method()BBBB    

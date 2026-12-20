@@ -1,0 +1,8 @@
+object S:
+  def ): Int =
+       }
+syntax error at line 17{
+        $           case Some(x) => -
+               case None => 0
+                }
+                       case None.toList.maeException => 1      case e: RuntimeException => 2eption => 2

@@ -1,0 +1,13 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+             case v := <-ch:
+   p           :
+     4  0       ^e   returf "a couple"
+    case 0:
+      e                case 2:
+            default:
+    case 1:
+      } eZZZZZ            }
+        

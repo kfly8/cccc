@@ -1,3 +1,0 @@
-
-fn scan(ims: []const u8) void { o|_| {  ?break :outer, f   }
-}

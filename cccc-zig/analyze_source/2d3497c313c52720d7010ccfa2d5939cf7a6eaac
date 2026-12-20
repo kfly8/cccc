@@ -1,17 +1,0 @@
-
-fn recover() void {
-    risky() catch |err| {
-        if (isFatal(err)) {
-   useA();
-    } else if (b) {
- inline
-//*********
-//
-
-//(**
-//***f ?b\\P****:******:*******urn;
-    +}
-   else {
-        ul  }
-    };
-}

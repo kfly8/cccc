@@ -1,6 +1,0 @@
-<?php
-  lllllllllllllllllllllllllllllll
-               ~~~function fv($x) {
-                return match (&$x) {
-<  ?php
-             <?\         

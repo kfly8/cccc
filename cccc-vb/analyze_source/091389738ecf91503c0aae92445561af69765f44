@@ -1,0 +1,28 @@
+
+Module R    Function Fde Is Nothing odule R    Functdes Sub [ave()
+        MyBase.Save()
+       e()
+        MyBase.Save()
+        Me.Flush()
+    End Sub
+End Classdub [ave()
+        MyBase.Save()
+       e()
+        MyBase.Save(-
+        Me.Flush()
+    End Sub
+End Classdule
+Class Derived : InheritFunctdes Sub [ave()
+        MyBase.Save()
+       e()
+        MyBase.Save()
+        Me.Flushs BaseThen Exit Sub
+        walk
+#   End Sub
+End Mu  Overrides Sub [ave()
+        MyBase.Sav[ave()
+        MyBase.Save()
+       e()
+        MyBase.Save()
+s Base
+    Over************************us?x**m

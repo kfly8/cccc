@@ -1,0 +1,7 @@
+
+            package p
+          func e(a, b bool) {
+          if a {
+            } else if b {
+   
+  } else if e

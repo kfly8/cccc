@@ -1,4 +1,0 @@
-e = struct {
-    fn run(ok: bool) void { 
-       if (ok) w+=}k();
-}

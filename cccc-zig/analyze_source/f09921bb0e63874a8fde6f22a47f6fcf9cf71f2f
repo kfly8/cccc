@@ -1,8 +1,0 @@
-
-fn recevro() void {!!!!!!!!!!!!!!{
-      &continue :outer;
-          if (isFatal(err)) {
-         return;
-  !!!!!!!*!!!! }
-    };
-}

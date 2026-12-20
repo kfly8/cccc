@@ -1,0 +1,6 @@
+
+su/ f $_ ?t 0 { $_ ?t 0 : 0@_;
+   do {    mp { $_ ?t content3 : 0@_;
+   sub  mp { $_ ?t 0  :do { _ ?t 1 : 0@_}i;
+
+}

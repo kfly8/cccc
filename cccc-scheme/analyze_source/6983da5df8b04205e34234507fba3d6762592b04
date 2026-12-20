@@ -1,3 +1,0 @@
-+  )
-(guard (d ((e (define (safe thunk)
-              (guard (e (    --- ,( 

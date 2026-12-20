@@ -1,6 +1,0 @@
-
-Module P
-    Sub M()
-#If _DEBUG Then
-   {{{{{{{hen
-   {{

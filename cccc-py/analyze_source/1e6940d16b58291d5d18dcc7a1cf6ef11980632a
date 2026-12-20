@@ -1,0 +1,7 @@
+if a:
+        if b:
+        if c:
+ 
+ if a:
+ -wf bss
+a

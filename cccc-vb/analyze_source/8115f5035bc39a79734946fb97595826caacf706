@@ -1,7 +1,0 @@
-
-Public MustInherit Class Shape
-    Implemen|srty
-    Public Shared Operator +(a As Shape, b As Shape)   AddHandler(vaw()
-    Function Area() As Double
-    Property Color As Integer
-End Interface

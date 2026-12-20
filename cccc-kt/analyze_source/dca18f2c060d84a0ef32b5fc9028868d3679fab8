@@ -1,4 +1,0 @@
-      fun fib(n: Int): Int {
-     return fib(n -  fib(n - 4)
-           }
-        

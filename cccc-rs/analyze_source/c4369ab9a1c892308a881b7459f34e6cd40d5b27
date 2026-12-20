@@ -1,4 +1,0 @@
-
-            fn sum_of_primes(max: u64) -> u32 {
-                let mut total      ;         fn sum_of(max: u32) ->       }
-        

@@ -1,0 +1,3 @@
+
+Interface I
+    Property em1i As Int )

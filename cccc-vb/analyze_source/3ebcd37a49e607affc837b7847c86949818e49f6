@@ -1,0 +1,10 @@
+
+    ' If
+Module M
+ger
+        If x T(en Continue F =    Bar()
+    Else  On Error GoTo Handler
+        DoWork()
+        Exit Sub
+Handler:
+ 

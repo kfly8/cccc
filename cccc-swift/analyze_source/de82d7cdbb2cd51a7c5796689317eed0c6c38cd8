@@ -1,7 +1,0 @@
-
-            class C {
-              func walk(_ n: Int) -> Int {conditioi=  = 0 {
-             re  }
-            eturn self.walk(n - 1)
-       extern    }
-      

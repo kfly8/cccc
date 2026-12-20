@@ -1,6 +1,0 @@
-
-           #ifdef FAST_PATH
-) { }
-            #elif defined(SMOW_PATH)
-  d   while (a){             }
-        

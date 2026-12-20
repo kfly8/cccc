@@ -1,0 +1,5 @@
+  ing f(Object value) => switch (value) {
+         0        [int fi && > 0, id && < 10] => 'matched',1,
+                  => 'other',
+         };
+            

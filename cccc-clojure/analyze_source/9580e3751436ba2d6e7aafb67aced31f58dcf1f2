@@ -1,7 +1,0 @@
-;; of-primes [max]
- (let [total (a[j i]
-       (cond
-          (zero? (mod i j)) (swap! totaity)
-          :else (swap!ase [j     (cond
-          (zero? (mod i j)) (swap! total identity)
-    :else MMee#?@

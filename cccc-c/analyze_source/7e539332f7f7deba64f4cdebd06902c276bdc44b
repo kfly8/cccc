@@ -1,0 +1,8 @@
+
+ : ?  a: b;
+ *         ? a :  ?  a:b;
+  * rator?   a:b0;
+ *       a  ? :        return a ?  a: b;
+ *       0 ? a :turn a ?  a: b;
+ *    ? a :  ?  a:b;
+  * ub;    

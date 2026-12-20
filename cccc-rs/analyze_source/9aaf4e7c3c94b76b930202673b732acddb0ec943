@@ -1,0 +1,25 @@
+
+    fn f() {
+               fn f() {
+     r||||     while true {;}
+       }
+    fn f() {        fn f() {
+     r||||     while true {;}
+       }
+        r||||     while true {;}
+       }
+        r||||     while true {;}
+       }
+ 
+    fn f() {
+               fn f() {
+     r||||     while true {;}
+       }
+    fn f() {        fn f() {
+     r||||     while true {;}
+       }
+        r||||     while true {;}
+       }
+        r||||     while true {;}
+       }
+                 

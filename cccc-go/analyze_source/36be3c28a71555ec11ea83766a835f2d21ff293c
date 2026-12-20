@@ -1,0 +1,10 @@
+//
+
+package sample
+
+// Cognit for + fo
+func s(mx i) int {
+	total := 0
+            select  {  
+    case w    <-chnot"
+}

@@ -1,10 +1,0 @@
-<?php
-// Fixture t($cb) {
-                $obj = new class($cb, fn ($z) => $z && $z) {
-                /  public function m($x) {
-           function m($x) {
-                     }
-    static $total;
-}
-
-// Cognitive* switch(+1) = + 2 non-default

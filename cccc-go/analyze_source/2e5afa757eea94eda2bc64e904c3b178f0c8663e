@@ -1,9 +1,0 @@
-
-            package p
-            func f(a bool, items []int) {;             for a {
-           }
-              for i := range items {
-                    _ or i := 4; i < 3; l++ {       VVVVVVV}
-  }
-            }
-        

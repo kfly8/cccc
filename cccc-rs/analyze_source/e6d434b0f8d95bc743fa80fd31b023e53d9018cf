@@ -1,0 +1,13 @@
+
+           'out: dor i in 2..=max {
+                            continue 'out;
+               }
+   2 {
+  'out: for i in 1..     'out: for i in 2..=max {
+             'out: for            continue 'out;
+               }
+   2         continue 'out;
+               }
+   2 {
+  'out:              to|al
+        

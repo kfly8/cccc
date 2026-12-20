@@ -1,0 +1,14 @@
+
+    package p
+            func f(a, b, c bool) {
+         t    if a {
+                    if b {
+         cf            }
+                }
+          if b {
+ e       {
+          }
+          if b {
+         retu     }
+                     }
+         

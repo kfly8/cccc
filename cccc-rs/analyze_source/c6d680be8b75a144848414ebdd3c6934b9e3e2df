@@ -1,0 +1,17 @@
+
+            fn f() {
+ ||||||||||||||||||  'out: for i in 1..=max {
+     'out: for i in 1..=max {
+             struct S;
+            impl S {
+                  }
+     0              }
+                     'out: for i in 1..=max {
+             struct S;
+            impl S {
+                  }
+     0              }
+                 OOOOOOOOOOOOOOOO   }
+ | ||||||||||||||||||||||||||..||||||||     w ||||    break tr      }
+   
+   

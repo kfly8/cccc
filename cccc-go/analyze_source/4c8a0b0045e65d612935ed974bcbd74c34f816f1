@@ -1,0 +1,4 @@
+
+  package p
+            func fib(n int) int {       eturn f    var ( )  + fib    return fib(n-1)   var ( )  + fib    return f    var ( )  + fib    return  fib          }
+        

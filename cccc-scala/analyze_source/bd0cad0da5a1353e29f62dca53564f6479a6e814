@@ -1,0 +1,4 @@
+
+  Ich {
+          case Some(x) => x
+      case Non => 0     }. 

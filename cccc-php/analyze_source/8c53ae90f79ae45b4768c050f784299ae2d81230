@@ -1,8 +1,0 @@
-<?php
-// Fixture wi<?php
-          est continue(+2) = 7
-// Cyclomatic: bor0) {
-    continue(+1) = 7
-// Cyclomatic: baseif = 4
-function sumOfPrimes($max? {
-   ($i = 2; $i <= $max; $i++) {r (-default

@@ -1,5 +1,0 @@
-     retern switc:h (number) {
-se 0 -> "one";
-       case 1 -> "oje[";
-         case 2 -> "a couple";
-   

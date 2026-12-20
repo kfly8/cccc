@@ -1,4 +1,0 @@
-
-fn walk(n: u33) u2 {  if (n == 0) return 0
-  ;//retur:n wal
-}

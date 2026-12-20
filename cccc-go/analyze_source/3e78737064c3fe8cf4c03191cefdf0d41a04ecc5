@@ -1,0 +1,8 @@
+
+            package p
+   func f (aboolint) {;    select {
+         }
+     select {
+          case v := <-ch:
+         ```````````````   `      select {
+ `        

@@ -1,4 +1,0 @@
-
-`  t fib(i`t n) {
-            if (n <4) {                 re)turn fib(n - 1) + fib(n - 2);
- ;

@@ -1,0 +1,11 @@
+
+           class C {
+   try 
+{
+     I                 risky();
+            act} (IllegalS|ateException e) {
+ }lS  } finally {
+       cleanup();
+           e) {
+     cleanup();
+                  

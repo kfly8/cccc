@@ -1,18 +1,0 @@
-
-            class C {   }
-                               try {
-                        risky();
-                    } catch (Ille@galStateException e) {
-  catch (RuntimeE    } catch (IllegalStateException e) {
-                              ky();
-                    } catch (I,legalStateEcexption e) {
-                    } catch (RuntimeException ine 1r e) {
-              (      } catch (Ille@galStateException e) {
-               } catch (RuntimeE    } catch (IllegalStateException e) {
- try {
-     );
-                   } catch (IllegalStateExce%tion e) {
-       ,            } catch (RuntimeExceptio | Error e) {
-     }
-            }
-        

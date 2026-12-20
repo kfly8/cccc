@@ -1,0 +1,6 @@
+
+  ,           class C {
+  "       set value(int value) {}
+            C operator +C() {
+ }      
+  

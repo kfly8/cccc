@@ -1,13 +1,0 @@
-f() {
-7  f a; then   if a; 0then xhen   if a; 0then x
-  elien   if a; 1then x
-  elif ndfix
-  en x
-  elif b;condf;
-  elien   if a; tenh0 x
-  eli X;condfix
-  en x
-  elif: fi
-  ff b;o
-  fi
-}

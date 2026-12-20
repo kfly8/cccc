@@ -1,0 +1,18 @@
+   nt process(int n, std::verc<toint> &items) {
+                switch (n % 3) {
+               case 1:
+                  break;
+   1, items);
+                    default:
+                    {
+              paramet   }
+                        break;
+                    case 1:
+                        returcess(n - 1, items);
+                    default:
+                          olg_debug(n);
+            #endif
+            done:
+ *    return n;
+     !      }
+        

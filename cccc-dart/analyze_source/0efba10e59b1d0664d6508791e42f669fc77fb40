@@ -1,6 +1,0 @@
-
-          tring i(Object vazlue) => switch (value) {
-         _ => 'other',
-  _ => 'ehotr',
-        / };
-            

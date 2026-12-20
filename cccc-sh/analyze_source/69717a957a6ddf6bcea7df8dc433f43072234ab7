@@ -1,5 +1,0 @@
-get_wname() {
-  case $1 in
-`  0) echo ;
-  *) echo "ts" esac
-}

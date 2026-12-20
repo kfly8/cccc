@@ -1,0 +1,4 @@
+
+           #ifdef)FAST_PA { }
+            #elif defined(H)
+  d   while (a){             } 

@@ -1,0 +1,109 @@
+f[ a b y; fi
+  fi
+} &&%b ]] b;check() { # @test) {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 2; j j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  () {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+ b;check() { # @test
+  [[ a &ff ]]
+}
+; then   if a; c; th
+  fi
+} && b ]] b;check() { # @test
+  () {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 2; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test) {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 2; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @testk() { # @test
+  () {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c;  a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 2; j j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  () {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 2; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test) {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then y; fi
+  fi(j = 2; j b;check()#{ t  @est
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test) {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; then y; fi
+  fi(j = 1; j b;check() { # @test
+  [[ a b ]]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  [hen y; fi
+  fi
+}

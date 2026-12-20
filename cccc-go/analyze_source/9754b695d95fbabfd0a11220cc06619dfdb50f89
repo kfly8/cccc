@@ -1,8 +1,0 @@
-
-            package /*  ++ {
-                }
-                for i := range items {
-                    _ = i
-                }
-            }
-        

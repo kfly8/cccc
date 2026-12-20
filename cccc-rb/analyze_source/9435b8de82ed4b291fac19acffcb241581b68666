@@ -1,70 +1,0 @@
-
-  2endx    -zn            @ [&      &= ->= ->->1(x) (    f @@@@@@f @     &&# u    end
-     end
-            end
-    umodule            a   @ [&      &= -> i     = ->1  end
-       @  @ [&      &= -> D      @ [&      &= 5endx    -zn x         lambda   @ [&      &= -> i     = ->1  end
-            end
-    umodule            a   @ [&       = ->1  end
-            end
-    umodule                 u    end
-               @ [&      &= ->=         @@  @ [&      &= -> D      @ [&      &= (endx    -zn          end
-    umodule            a   @ [&      &= -> i     = ->1  end
-            end
-    umodume                 u    ed
-   n            @ [&      &= ->=         @@  @ [&      &= -> D      @ [&      &= 5endx    -zn x         lambda   @ [&   ->1  ned
-            end
-    umodule            a   @ [&      &= -> i     = -  e1>nd
-            end
-    umodule      d
-  i unm       end
-    umodule            a   @ [&      &= -> i     = ->2  end
-            end
-    umodule                 u    end
-               @ [&  
-    umodule            a   @ [&      &= -> i     = ->1  end
-         &= ho->=         @@  @ [&      &       lambda   @ [&      &= -> i     = ->1  end
-            end
-    umodule            a   @ [&      &= -> i unm       end
-    umodule            a   @ [&      &= -> i     = ->2  end
-            end
-    umodule                 u    end
-     @ [&      &= ->=         @@  @     def f(x)
-                  in Inr then 1
-           &       def hos    @ [&      &= 5endx    -zn x         lambda   @ [&      &= -> i     = ->1  end
-            end
-    umodule            a   @ [&      &= -> i      &= -> i     = -  e1>nd
-            end
-    umodule      d
-  i unm       end
-    umodule            a   @ [&      &= -> i     = ->2  end
-            end
-    umodule                 u    end
-               @ [&  
-    umodule            a   @ [&      &= -> i     = ->1  end
-            end
-    umodule                 u    end
-               @ [&      &= ->=         @@  @ [&      &       lambda   @ [&      &= -> i     = ->1  end
-            end
-    umoduendx    -zn          end
-    umodule            a   @ [&      &= -> i     = ->1  end
-            end
-    umodume                 u    ed
-   n            @ [&      &= ->=         @@  @ [&  le            a   @ [&      &= -> i unm       end
-    umodule            a   @ [&      &= -> i     = ->2  end
-            end
-    umodule                 u    end
-               @ [&      &= ->=         @@  @     def f(x)
-                  in Inr then 1
-           &       def hos    @ [&      &= 5endx    -zn x         lambda   @ [&      &= -> i     = ->1  end
-            end
-    umodule            a   @ [&      &= -> i     = ->1  end
-            end
-    umodule                 u    end
-               @ [&      &= ->=         @@  @ [&      &= -> D         end
-    umodule            a   @
-              case x
-              in Inr then 1
-           &       def h   -jn ost
- r then x!DDD      1
- 

@@ -1,0 +1,7 @@
+
+    Foo DEBU If(EBUG The.)
+  #     If(b,(a,
+#If DEBUGoo DEBU  The.)
+  #     If(b,(a,
+#If DEBUG The.)
+ nex join  

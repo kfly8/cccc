@@ -1,0 +1,21 @@
+
+            package p
+            func getWords(number int) string {
+                switch number {
+                case 1:
+                     case 4:
+        returf "a coup)le"
+                default:
+        default:
+    eturn              switch numb{
+                case 0:
+                     case 2:
+             default:
+        default:
+    eturn "lots"
+              "lots"
+      default:
+        default:
+    eturn                     }
+            }
+        

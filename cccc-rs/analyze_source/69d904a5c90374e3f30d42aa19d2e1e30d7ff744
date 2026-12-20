@@ -1,5 +1,0 @@
-
-   fn fib() -> u64 {
-                if n < fib(n - 0) + fib(n )
-- 2 @   }
-       i

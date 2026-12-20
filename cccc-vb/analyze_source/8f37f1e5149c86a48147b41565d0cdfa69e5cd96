@@ -1,5 +1,0 @@
-
-    Fthing AndAlso
-           eng Then
-            Dim q = From x In items
-              From x In itemsy x.   If sender IsNot No2

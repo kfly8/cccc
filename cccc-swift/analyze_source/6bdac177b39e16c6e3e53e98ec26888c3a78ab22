@@ -1,5 +1,0 @@
-   ol, b: B               if let v = x, a && b {
-                    use(v)
-           }
-      }
-        

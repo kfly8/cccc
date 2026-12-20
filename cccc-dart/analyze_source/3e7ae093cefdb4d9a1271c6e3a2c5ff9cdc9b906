@@ -1,0 +1,4 @@
+
+                String f(Objectue) => switch (value) {
+                [int first && > 0, int second && < 10] => 'matched'};
+            

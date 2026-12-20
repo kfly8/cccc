@@ -1,0 +1,5 @@
+
+   c<int>;
+    operator (int x) {               }
+ ::operator (int x) }
+{

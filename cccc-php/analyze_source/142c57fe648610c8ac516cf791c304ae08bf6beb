@@ -1,3 +1,0 @@
-<?php
-            function host() {
-   <?pfib($n - 1) + self::fib($n - 2);         }    <<<<<<<<<<<  

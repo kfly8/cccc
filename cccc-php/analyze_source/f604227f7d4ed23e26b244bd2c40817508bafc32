@@ -1,6 +1,0 @@
-<?php
-            function host($cb) {
-                $obj = new class($cb, fn ($z) => $z     mixed m  }
-                               return $obj;
-            }
-        

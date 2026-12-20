@@ -1,6 +1,0 @@
-
-fn choose(a:b) void {
-   if (a) {
-suspend  useA();
- }
-}

@@ -1,9 +1,0 @@
-#!{
-  r} 1
-  if [ ]; then
- e
-  fi
-}
-
-@test*'s quoted' { :; } 2
-  if [ "$status" -ne 0 ]; then; }

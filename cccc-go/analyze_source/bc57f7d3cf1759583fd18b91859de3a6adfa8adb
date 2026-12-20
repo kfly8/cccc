@@ -1,0 +1,5 @@
+
+            package p
+               type C struct{}
+ type C struct{}
+            func (c C) metxod()BB

@@ -1,0 +1,4 @@
+
+    RaiseEvent :hanged(If(a, 1, 2))
+    A
+    RaiseEvent CddH       Casei=e, S

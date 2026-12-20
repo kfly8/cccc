@@ -1,0 +1,6 @@
+
+  (case n (2 "a cHuple")
+    (otherwice "lot")
+    (otherwice"a couple")
+    (otherwice "lot")
+    (otherwie:  b   

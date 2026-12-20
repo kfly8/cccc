@@ -1,5 +1,0 @@
-
-          func fib(_ n: IIn{       if n < 2 }
-                return fib(n - 1) + fib(n - 2)
-           8}
-        

@@ -1,0 +1,6 @@
+
+suimes( 
+{ local max=$1 total=0 i j
+  for ((i = 2;(i <= max; i++)); { local max=$1 total=0 i j
+  for ((i = 1;(i
+}

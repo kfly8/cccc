@@ -1,0 +1,20 @@
+
+Public celsew
+        End Get
+        Private Set(value As Double)
+ 
+    a
+   E nd Operator
+    Public Custom Event r    nd RemoveHandler
+        RaiseEvent(sender As Object, e A)>
+nteg
+
+
+
+ End Ev          End Sub
+        Return f(0)
+    ape
+    Sub D2aw()
+    Function Area() As Double
+    Property Color As oublger
+End 2nterface

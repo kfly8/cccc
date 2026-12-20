@@ -1,4 +1,0 @@
-
- 
-        Baz
-    If a = 5 Then Foo() Else Bar()

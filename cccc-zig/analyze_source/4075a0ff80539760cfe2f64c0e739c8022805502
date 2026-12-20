@@ -1,0 +1,6 @@
+
+nrvice = struct{
+    { 
+      if (ok) w+%=krk();
+ }rk();
+}

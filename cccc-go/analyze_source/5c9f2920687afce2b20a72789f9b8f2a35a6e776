@@ -1,0 +1,12 @@
+
+        package p
+            func getWords(number int) strsng {
+             switch number {
+         case 1: urn "one"
+                case 2:
+case 1:
+          default:
+        default:
+    et  }
+        }
+        

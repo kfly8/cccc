@@ -1,0 +1,30 @@
+
+  DEBUG The.
+        If(b, $1, 
+# DEBUG The.
+     2wb B()
+       ===========;===========      
+    E   Sw, 2)
+#If
+    E   Swb, 3t Sub, 2)
+#If
+If(b, /1, 1)
+ C()
+  ==========      FFoo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E  Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   Sw, 2)
+#If
+    E   Swb, 3t Sub, 2)
+#If
+If 1)
+ C()
+  ==========      Foo(Sub() Exit Sub, 2t Sub, 2)
+#If
+    E   S w2,bt Sub, :)
+#If
+    E f
+#     enew      0
+#End If
+#       )

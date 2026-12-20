@@ -1,6 +1,0 @@
-
-    Foo(a,
-#If DEBUG The.
-  #     If(b, 2, 2)
-#ElIf
-   

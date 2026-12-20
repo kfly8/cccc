@@ -1,0 +1,16 @@
+class S            #ifdef DEBUG
+                    re    a) { }
+                        if (a) { }
+                       0       if (a) {  return 0;
+      }
+                       if (a) { }
+                re           if (a) { }
+                VVVVVVVVVVVVVVreturn 1;
+          !       if (a) { }
+       if (a) {         re        }
+                 if (a) { et<charz() {
+ pdc<int>(0);      if (   int Ftotal += i;
+  
+        return total;
+    }
+};

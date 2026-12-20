@@ -1,0 +1,13 @@
+
+            fn f() {
+          
+                loop {   
+                loop {  }
+          }
+           
+                loop {   
+                loop {  }
+              loop {  }
+          }
+            }
+        

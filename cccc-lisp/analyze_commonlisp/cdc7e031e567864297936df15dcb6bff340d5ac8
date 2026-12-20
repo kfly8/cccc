@@ -1,3 +1,0 @@
-
-            (defmethod handle :before ((obj account) amoupount) (erro "no"))
-        

@@ -1,6 +1,0 @@
-
-fn classify(value: u6) []con {
-    return switch (value) {
-     1,
-        e|se => "many",};
-}

@@ -1,8 +1,0 @@
-
- 
-#If A T  
-#Els   Dim doc = <?xn="1.0"?>
-  '           Dim d2 = <?xml version="1.0"?><%= el %>
-    Dim c = <!-->
-    Dim cd = <![CDATA[ If ]]>
-    Dim e = <<%= names %>>vd</:>

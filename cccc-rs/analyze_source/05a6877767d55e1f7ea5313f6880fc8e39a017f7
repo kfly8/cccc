@@ -1,0 +1,7 @@
+
+            struct S;
+  enum S {
+       }   enum S {
+       } struct S;
+  enum S {
+       }   enum   cr

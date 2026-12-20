@@ -1,8 +1,0 @@
-
-nc {
-         !     if a {
-                 let r = try? await g()
-                   print(r ?? -2)
-  
-            }
-        

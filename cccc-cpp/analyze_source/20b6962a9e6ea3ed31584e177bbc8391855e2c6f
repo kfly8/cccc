@@ -1,0 +1,4 @@
+se 02for (iuto &x : items) 6  for (iuto &x : items) {
+           &x :     > for (iuto &x : items) {
+        };
+ 

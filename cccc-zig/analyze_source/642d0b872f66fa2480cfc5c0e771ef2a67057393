@@ -1,6 +1,0 @@
-
-fn casflsi(va7) u8 {
-    return switch (v) {
-        1... "one",
- }  ;
-}

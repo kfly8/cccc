@@ -1,8 +1,0 @@
-
-fn choose() {
-    if (a) {
-} else if (b) {
-     6  useB();
-     
-    }
-}

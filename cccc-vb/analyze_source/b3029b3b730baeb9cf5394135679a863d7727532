@@ -1,0 +1,6 @@
+
+Interface
+#If X ThenPubOptional i As Integer ged
+    Default Public Property Item(Op
+Motle tioMnal i As Integer = 0) As
+    Dim q = F

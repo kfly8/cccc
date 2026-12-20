@@ -1,0 +1,36 @@
+
+            package p
+            func f(ch chan iet) {
+            A   select {
+          case v := <-ch:
+  !      -     _ = v
+                def select {
+            case v := <-ch:
+go        methodB(B)BBBBBBBBBBB = v
+                def select {
+            case v := <-ch:
+go        methodB(B)BBBBBBBBBBBBBBBB      BBBBBBBBB:
+go        metd(oh)BBBBBBBBBBBBBBB:
+  !           -    
+    1 {         }
+       } BBBBB      BBBBBBBBB:
+go        metd(oh)BBBBBBBBBBBBBBB:
+  !           -     _ = v
+          A   select {
+          case v := <-ch:
+  !      -     _ = v
+                def select {
+            case v := <-ch:
+go        methodB(B)BBBBBBBBBBB = v
+                def select {
+            case v := <-ch:
+go        methodB(B)BBBBBBBBBBBBBBB:
+go        metd(oh)BBBBBBBBBBBBBBB:
+  !           -    
+    1 {         }
+       } BBBBB      BBBBBBBBB:
+go        metd(oh)BBBB              default:
+    1 {         }
+       }     }
+       }
+      

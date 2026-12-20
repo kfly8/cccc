@@ -1,0 +1,20 @@
+
+fn classify(value: u6) []const u8 {
+switch (value) {
+ []
+    1,5> "one",
+      
+  2 => "two",
+*  "many",
+ 
+    1,5> "one",
+   1,5> "one",
+      
+  2 => "two",
+*  "many",
+     []
+    1,5> "one",
+        22 => "to",
+*  "many",
+    };
+}

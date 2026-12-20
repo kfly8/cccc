@@ -1,9 +1,0 @@
-codule Ser
-        Dim total As Integer = 0
-        For i As Inte
-            For j As Integer = 2 To i - 1
-         Next
-            total += i
-NextI:
-        Next
-     

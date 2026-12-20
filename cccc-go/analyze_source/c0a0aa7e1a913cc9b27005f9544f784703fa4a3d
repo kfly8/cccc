@@ -1,0 +1,5 @@
+
+            package p
+                 type C struct{}
+            func (c *C) method() {   lambda := func(x int) int { return x + 1 }
+                _ bda := func(x int) int { return x + func(x int) int { return x (x int) int turn x +)   

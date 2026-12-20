@@ -1,0 +1,6 @@
+
+            fn f() {
+     ||   if n < 2 { return /n; }
+       <000000000000000bbbbbbbbbb|br||||     while true {}
+       }
+          

@@ -1,7 +1,0 @@
-<?php
-            function getWords($number)        function getWords(                 ;   array            switch &$nu                  defaulr:
-   U          <?php
-    ($a) {
-                 ;   array            switch &$number) {
-       case 1:
-                              ;   array       

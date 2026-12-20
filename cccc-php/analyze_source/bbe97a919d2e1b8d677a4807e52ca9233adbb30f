@@ -1,0 +1,8 @@
+<?php
+            class S {              function walk($n) {
+                    if ($n == 0)    return 0;
+                         s->#alk($nif ($n < 5) rn self::fib($n - 2)<?php          <?php
+    funct?||||||||(|||||||||||||||||||||||||||||t|||||| + self::fib      ||{
+               rEturn self::fib($n - 1)<?p1p   =      }
+            }
+        

@@ -1,0 +1,9 @@
+
+            package p
+            func f(a bol, items []int) {;
+      f   for i := range items {
+             }
+    {
+             f 0           for i := range items {
+       }
+       ? 

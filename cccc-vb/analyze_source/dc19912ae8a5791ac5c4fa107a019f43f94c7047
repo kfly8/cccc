@@ -1,0 +1,8 @@
+
+MEventArgs) Handimportlesle(sender As Object,
+ Click
+        If sender IsNot N                          AndAlso
+           .C _
+           OrElse b Then Foo()
+    End Sub
+End Module

@@ -1,0 +1,34 @@
+
+Module P
+#If NSub N(s Integer)
+#Else
+    er)
+#Else
+    Sub N(a As Long)
+#     preserve If
+        If a > 0 Then Log()
+    End Sub
+#Region "Helpers"
+    Sub Q()
+    End Sub
+#End Region
+End Module
+a As Integer)frElse
+    Sub N(a As Long)
+#     preserve If
+  ne      If a > 0 Then Log()
+    End Sub
+#ReSub
+#End RegiSub N(a As Long)
+#     preserve If
+        If a > 0 Then  preserve If
+      nd Region
+End ModulSub N(a As Long)
+#     preserve If
+  ne     n Log()
+    End Sub
+#Region "Helpers"
+    Sub Q()
+    End Sub
+#End Region
+End Module

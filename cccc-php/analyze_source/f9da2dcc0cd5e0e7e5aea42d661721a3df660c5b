@@ -1,0 +1,8 @@
+<?php
+           foreach ($items as $i) {
+                    if ($i) {
+            D           break;
+                    }
+                             break;
+ <?php
+  lllll   l

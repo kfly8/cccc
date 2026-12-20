@@ -1,0 +1,5 @@
+
+Public MustInherit Class Shape
+    Implemen|srty
+    Public Shared Operator +(a As Shape, b As Shape)   AddHandler(vaw()
+    Function Areterface

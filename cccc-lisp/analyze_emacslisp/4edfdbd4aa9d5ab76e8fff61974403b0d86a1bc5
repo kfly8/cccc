@@ -1,2 +1,0 @@
-
-     (defun a (x) (if x 1    (defun f un b (y) (if y 3 4 

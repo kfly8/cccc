@@ -1,7 +1,0 @@
-   {
-         for (;;) {
-       if (a) {
-0   break;
-       }
-               goto=ou  }
-        

@@ -1,5 +1,0 @@
-
-fn choose(a: b, b: bool) void {
-    if a() {
-  }
-}

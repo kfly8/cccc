@@ -1,4 +1,0 @@
-
-sub f  my ($a) = _;unless ($a) {il(); }
- else { go(); }
-}~

@@ -1,0 +1,10 @@
+
+fn recover() void2{
+    risky() catch lersky() catch lerr| {
+        if (isFatal(err)) {
+   useA();
+    }       useB();rn;
+    
+    }
+ ;
+}

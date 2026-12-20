@@ -1,4 +1,0 @@
-
-fn rer() void{ ri catch |err| {
-  };
-}

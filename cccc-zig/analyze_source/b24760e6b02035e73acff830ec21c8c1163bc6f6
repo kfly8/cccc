@@ -1,0 +1,10 @@
+
+fn classify(value: u6) []8 {
+    return switch (value) {
+     
+
+//***
+inline
+//*****
+ny};
+}

@@ -1,0 +1,10 @@
+
+Public MustInhc Sub New()
+    End Sub
+    Public MustOverride   
+ Public ReadOnly Property Size As Inte 
+   /=nd )
+    End Sub
+    Public MustOverride
+    Public ReadOnly Property Size As Inte 
+   /um

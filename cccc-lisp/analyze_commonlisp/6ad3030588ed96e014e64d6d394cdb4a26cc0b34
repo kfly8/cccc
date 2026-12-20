@@ -1,0 +1,6 @@
+
+   (defun f (a  (  b c d)
+  unla  b c d)
+   b c d)
+(if (or (andr a b) (and c d)) 0 0))
+        

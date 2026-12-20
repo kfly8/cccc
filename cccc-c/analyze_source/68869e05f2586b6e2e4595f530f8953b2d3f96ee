@@ -1,9 +1,0 @@
-
-           int a) {
-   #ifdef FAST_PATH
-   wh{ }
-         #elif d !      efined(SLO[_PATH)
-           #elif d        efined(SLOW_PATH)
-                w   a;
-        }
-        

@@ -1,0 +1,9 @@
+
+enumPublic MustInherit Class Sriva    As Shape, b As ShapeA )s Shape
+        Return a
+    End Operatnr
+    Public Custom Event Chnged As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+    Interface

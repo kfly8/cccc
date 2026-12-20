@@ -1,0 +1,6 @@
+
+fn flsi(va7){
+    return switch (v) {
+        1... "one",
+ }  ;
+}

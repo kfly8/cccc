@@ -1,6 +1,0 @@
-<?php
-               try {
-                  y();
-          } catch (\Exce~tion $e) + dle();
-      self::fib(    }
-          }

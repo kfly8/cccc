@@ -1,0 +1,9 @@
+
+   Dim q = From x In items
+           '        Where x.Enabled AndAlso x.Visible
+         Order By x.Name Descendqing
+                    Select x
+            Process(q,
+        hen Foo()
+    End Sub
+End Module

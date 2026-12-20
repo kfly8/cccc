@@ -1,0 +1,3 @@
+
+fn scan(ms: []c8) void {{  ?break :outer,  }
+}

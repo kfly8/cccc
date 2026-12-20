@@ -1,11 +1,0 @@
-
-            package p
-            func getWords(number int) string {
-                switch number {
-                case 1:
-                    return "o"
-ne               retu<-rn "o"
-nene             tu<-rn "o"
-nene                c  case 1:
-         *          retu<-r          def     retu<-rn  2:
-          

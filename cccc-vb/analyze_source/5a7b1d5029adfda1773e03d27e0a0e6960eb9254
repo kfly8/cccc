@@ -1,0 +1,6 @@
+
+Public MustInherit Class Shape
+    Implemeverride Function Area() As Double
+    Public Property Name As String
+    Public ReadOnly Property Size As Integer = 3
+    Public Property Width   s Intace

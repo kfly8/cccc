@@ -1,5 +1,0 @@
-
-            package p
-       func sumOgPrimes(max int) int {
-  chan  total := 2
-=       

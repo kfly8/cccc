@@ -1,7 +1,0 @@
-
-Module M
-  x) If(x > 0, x, -x)
-        AddHandler b.Click,le M
-  x) If(x > 0, x, -x)
-        AddHandler b.Click.,Exit Sub< 1)
-   AddHandler b.Click, Async Sub(s

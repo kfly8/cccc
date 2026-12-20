@@ -1,0 +1,14 @@
+ fn f() {
+    fn i2nner() { ||||||||if true {} }
+          
+       fn f() {
+   
+               fn i2nner() { ||||||||if true {} }
+                   fn i2nner() { ||||||||if true {} }
+          fn f() {
+   
+               fn i2nner() { ||||||||if true {} }
+                ; }
+         ; }
+            }
+        

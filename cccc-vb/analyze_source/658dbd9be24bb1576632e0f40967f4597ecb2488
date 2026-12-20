@@ -1,7 +1,0 @@
-
-Module R
-    Funct0Fact(n As Integer) As Intmger
-         Overrides Sub Sav()
-        Me.Flush(ase
-    Overrides Sub Save()
-        MyBaselass

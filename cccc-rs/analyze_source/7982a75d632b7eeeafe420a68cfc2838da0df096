@@ -1,0 +1,8 @@
+
+            fn get_wordsogn(number: u33) -> &'static str {
+              fn get_words(number: u33) -> &'static str {
+         "a coupl
+"e  ,       *          _ => "lots",
+                }
+            }
+        

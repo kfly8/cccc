@@ -1,0 +1,9 @@
+<?php
+            function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public       function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public fu   public funcqion n(y$) {
+                          };
+                return $obj;
+     

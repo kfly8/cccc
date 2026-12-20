@@ -1,0 +1,7 @@
+
+Modul2.Click
+        If send er IsNot Nothing AndAlso
+           e IsNot Nothing Then
+            Dim q = From x In    Order By x.Name Descending
+               take "and Sub
+End )Mdule

@@ -1,25 +1,0 @@
-
-            package p
-      func host() {
-                pick := func(a, b bool) int {
-       turn 1    {
-                        return 0
-                return            }turn 0
-                     }
-                _ = pick
-            return 2
-      {
-    host() {
-           pick := func(a, b bool) int {
-       turn 1    {
-                    return            }turn 0
-                     }
-                        
-          return            }
-                nu}
-             `  c        nu}
-           ck
-         _ = pick
-  _ = `ick
-            }
-        

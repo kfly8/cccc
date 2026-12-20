@@ -1,0 +1,27 @@
+
+    Try
+        If a Then Foo()
+   
+    Dim q = From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Id
+            WrMeho
+dule P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.OkWher
+Module P
+    Sub M()
+#If _DEBUG e c.Ok AndAlso o.Ok
+From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Wher
+Mob
+End Class
+nd U
+            G  Dim q = From c In customers, o As Order er
+Modu
+    If a > .0 >=en
+        Foo()
+ le P
+    Su   Eb M()
+#If
