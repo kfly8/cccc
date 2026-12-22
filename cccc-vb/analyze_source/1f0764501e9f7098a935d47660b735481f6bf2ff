@@ -1,9 +1,0 @@
-
-Mo dule M
-    Sub OldStyr GoTo HandDoWorler:
-        Resume Next
-    End S  Sub Quiet()
-        On Error Resume Nex
-        On Error GoTo 1
-    Enb
-End Module

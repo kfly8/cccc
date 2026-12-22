@@ -1,0 +1,6 @@
+
+Interface I
+P Nothing
+      End Get
+    Set(nB
+End Enum

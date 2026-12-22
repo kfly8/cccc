@@ -1,9 +1,0 @@
-
-   
-#If A Then
-  Nfxt i
-)
-#If X TN
-g()
-  throw Sub
-#Region "H    Sub Q 1

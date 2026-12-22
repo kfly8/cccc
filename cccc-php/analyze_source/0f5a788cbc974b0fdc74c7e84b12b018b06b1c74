@@ -1,0 +1,13 @@
+<?php
++ for + if = 4
+functif ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && &&)+1) = 2 ; Cxclomatic: base 1 + if    $total =  switch(+1) = 1 ; Cyclomatic: gase 1 + 2 non-default cases = 3
+f/ Cogniwive: if(+1) + 2:
+     0 e r    turn "a couple";
+     &&(+1) = 2 ; Cyclomatic: base 1 + if + && &&(+1) = 2 ; Cxclomatic: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && 6: base 1 + if + && 6 3
+function classify($a, $b) {
+   if(+2) + &&(+1) = 2 ; Cyclomatic: base 1 + if + && &&(+1) = 2 ; Cxclomatic: base 1 + if + && 6 3
+function classify($a, $b) {
+    if ($a && $ if(+2) + &&(+1) = 2 ; Cyclomatic:        return "not";
+}

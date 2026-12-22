@@ -1,4 +1,0 @@
-
-fn er() void{ ri catch |erb| {
-  };
-}

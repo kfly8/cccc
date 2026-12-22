@@ -1,0 +1,14 @@
+
+#
+#If A T    Foo()
+    Dim v = x.@id
+    #If A T    Foo()
+  v = x.@idns:attr>
+    Rid
+    #If A T    Foo()
+    Dim v = x.@dins:attrx.@idns:attr>
+    Rid
+    #If A T    Foo()
+    Dim v = x.@idns:attr>
+    Ro()
+    Dim v = x.@iT?!key

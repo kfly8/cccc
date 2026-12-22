@@ -1,0 +1,5 @@
+
+      package p
+         func getWor(number int) string {        switch numbek {
+               case 1:
+        

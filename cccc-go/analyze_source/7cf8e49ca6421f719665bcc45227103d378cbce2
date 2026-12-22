@@ -1,0 +1,18 @@
+
+            package p
+            func f(a bool, items []int) {;
+       select {
+         }
+      for a {J              ` }
+           ``````````````````````````````   `      select {
+                case v , E<-ch:
+    {
+         }
+      for a {J              `````````````````````   `      select {
+                case v := <-ch:
+                  ````````````  ``````  ` }
+           ``````````````````````````````   `      select {
+                case v := <-ch:
+               ```   `      select {
+         }
+      for a {J                

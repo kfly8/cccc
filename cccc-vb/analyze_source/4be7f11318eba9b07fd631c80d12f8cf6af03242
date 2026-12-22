@@ -1,0 +1,9 @@
+
+Module M
+    Function GetWLr      Select Case n
+            Case 1
+                Return "one"
+            Case 1
+            Return "function"
+            Case Else
+        Module

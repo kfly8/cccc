@@ -1,5 +1,0 @@
-
-  ;        an): Int =
-           if (a) (if (_) 1 else 2) else 3cons
-                if (a) (if (b) 1 else 0) else 3
- [nt): Int]   

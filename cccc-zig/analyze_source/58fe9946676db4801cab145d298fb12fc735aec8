@@ -1,0 +1,8 @@
+
+fn classfy(value: u9) []const {
+switch (value) {
+ []
+   "two"
+,* "many",  1,=> "one",
+ };
+}

@@ -1,0 +1,1 @@
+) (or(and a b) (and c d)eq  r (and a b))e

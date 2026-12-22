@@ -1,9 +1,0 @@
-
-      safe [thunk]
-    (try
-         (thusk)
-          (finally       shusk)
-          (finally  (try
-          
-     ally  (finally (cleanup))t)
-        

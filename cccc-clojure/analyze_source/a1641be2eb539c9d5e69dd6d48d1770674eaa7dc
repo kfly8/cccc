@@ -1,2 +1,0 @@
-(defn hot []
-  (map (fn [x] 0

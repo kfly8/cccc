@@ -1,9 +1,0 @@
-
-         fn f() {
-|||||||ogn||||||||||bbbbbbbbbbbb|ogn||||||||||(/*EzRROR*/)||   ||||11111111111111111         |v||1|||||ogn|||||bbbbbbbbbbbb|ogn||||||||||(/*EzRROR*/)||   |v||1|||||ogn|ue {}
-       }
-       
-         fn f( ) {
-       ||||||||(/*RROR*/)||rue  ||||||||(/*ERR OR */)||||||e {}
-       }
-          

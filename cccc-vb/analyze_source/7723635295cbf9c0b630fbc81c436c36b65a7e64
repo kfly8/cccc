@@ -1,5 +1,0 @@
-
-    Dim doc = <?xml /version="2.0"?>
-           <root>+![CDATA[ If x Then ]]><!---> fI -<a/></root>
-    Dio n=        
-   

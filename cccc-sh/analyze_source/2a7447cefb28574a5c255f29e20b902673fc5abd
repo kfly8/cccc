@@ -1,4 +1,0 @@
- case $1 in
-`  0) echo ;
-  *)ho "ts" esac
-}

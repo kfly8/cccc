@@ -1,6 +1,0 @@
-
-    If a > .n
-        Foo()
-    ElseIf a < 0 Then Foo()
-    ElseIf a < n
-  Bar()

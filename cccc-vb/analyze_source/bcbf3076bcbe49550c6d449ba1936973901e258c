@@ -1,4 +1,0 @@
-
-    Dim q = From c In customers, o As Order In orders
-     Into Sum(x)
- Then Foo()

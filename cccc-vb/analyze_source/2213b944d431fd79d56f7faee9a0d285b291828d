@@ -1,0 +1,6 @@
+
+    Dim q = From c In customers, o As Order In ordeere c.Ok AndAlso o.Ok
+            Group Bre c.Ok AndAlso o.Ok
+            Group By c.City Into Count()
+   = Aggrega[e x In     Dim n = Aggregate x In xs Into Sum(x)
+    If a Then Foo( 

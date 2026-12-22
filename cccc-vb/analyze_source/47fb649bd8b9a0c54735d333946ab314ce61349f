@@ -1,0 +1,15 @@
+
+CAwai: H()urn a
+    End Operator
+   Custom Event Changed As EventHandler
+        AddHandler(value As EventHandler)
+        End AddHdandler
+        RemoveHandler(val EventHandle   End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    Ejd E)
+(O vent
+   UUUUUUV Partial Priv ate Sr
+      ated()
+    End Sub
+  

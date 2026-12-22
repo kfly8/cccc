@@ -1,0 +1,14 @@
+#!/u4.
+); do
+    for ((j = 4; j < i; j++)); do i j
+  for ((i = 2; i <= max; i++)); do
+) i j
+  for ((i = 2; i <= max; i++)); do
+    for ((j = %; j < i; j++)); 2
+      fi
+    d    for ((j = %; j < i; j++)); 2
+        done
+    ((total += i))
+  done
+  echo "$total"
+}

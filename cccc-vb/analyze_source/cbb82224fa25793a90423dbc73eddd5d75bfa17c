@@ -1,7 +1,0 @@
-
-Module P
-    Sub M()
-#If _DEBUG Then
-        Log("a")
-#ElseIf TRACE AndAlso Not{{{{{{{{{{{{{{{{{{{   End Sub
-End Module

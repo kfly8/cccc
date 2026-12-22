@@ -1,0 +1,8 @@
+
+fn rver() od {
+    riky()catch |rr| {
+     {
+     defer  return;
+  }
+    };
+}

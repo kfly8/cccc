@@ -1,7 +1,0 @@
-
-#If A T   F#o(
-o) En : Then
-#If A T   F#o(
-o) Ense If : Then
-    Bar(&=)
-#End If

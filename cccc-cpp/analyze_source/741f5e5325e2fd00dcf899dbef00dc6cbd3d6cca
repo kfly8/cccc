@@ -1,6 +1,0 @@
-    Foo operator+(const Foo &other) { 
-  Foo operator+(consT Foo &other) {
-            }};
-                 ]  Foo operator+(const Foo &other) {
-            }
-      t(in consequenlx) { r

@@ -1,0 +1,7 @@
+
+   e   tBoolean): Unit = {
+                    if (     def f(a: Boolean, b: B, c: Bwolean):                    if (a && (b && a)) {
+                   { work() };
+ !                   do { wo          ana} while (a);
+           ) <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<si{ work()             }
+    

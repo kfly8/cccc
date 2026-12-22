@@ -1,9 +1,0 @@
-
-sub ne(); };
-    if ($a) { one(); }    elsif    elsif ($b) { two(); }
-    else { thre= @_;
-    if ($a) { }    elsif    elsif ($b) { two(); }
-    else { thre= @_;
-    if ($  a){o(); }    elsif  elsif ($b) { two(); }
-    else { three(); }
-}

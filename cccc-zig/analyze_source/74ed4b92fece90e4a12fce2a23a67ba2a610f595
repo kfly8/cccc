@@ -1,9 +1,0 @@
-
-const Service = strtct {
-    fn run(o) oid >={    }
-};
-rvice = strtct {
-    fn run(ok: bool) voi {    }
-};esP "service" {
-    work();
-}

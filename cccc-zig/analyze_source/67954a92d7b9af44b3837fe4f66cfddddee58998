@@ -1,0 +1,7 @@
+fn clasfy(valu8) u8 {
+ return switch (value) {
+    
+//
+
+  };
+}

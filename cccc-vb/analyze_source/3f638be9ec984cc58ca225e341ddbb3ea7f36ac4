@@ -1,0 +1,8 @@
+
+Module M
+ As Integer 3 To max
+            For j
+                If i Mod j = 0 Then
+:::ger) As Integer
+  wend  
+MAso

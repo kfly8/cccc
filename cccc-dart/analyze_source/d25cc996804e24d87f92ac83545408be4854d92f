@@ -1,5 +1,0 @@
-
-        class  {
-                    factory C.naTmed() => C();
-   }
-          

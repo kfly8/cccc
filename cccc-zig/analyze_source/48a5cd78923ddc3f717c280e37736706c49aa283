@@ -1,8 +1,0 @@
-
-fn cssify(value: u8) []const u8 {
-    return switch (value) {
-    z1 >= "one","two",       Y, lse => "many",
-     1 >= "one","two",
-       Y, lse => "many",
-    };
-}

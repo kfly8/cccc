@@ -1,4 +1,0 @@
-
-         (cond ((zerop (mod i j)) (setq total total))
-  (t (setq total (+ tota (cond ((zerop (mod i j)) (setq total total))
-           s (t (setq total 

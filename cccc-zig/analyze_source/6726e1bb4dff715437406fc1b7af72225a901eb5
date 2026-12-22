@@ -1,0 +1,17 @@
+
+fn walk(n: u32) u32 {
+    if (n == 0) return 0;
+    if (n == 0) retu+
+lk(n - 1);
+}
+
+fnoid :{
+   ter: for(items) |_|
+*{
+ {
+   nosuspend      break :outer;
+    } outer: for (items) |_| {
+     }   break :outer;
+     }
+}
+  

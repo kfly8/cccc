@@ -1,5 +1,0 @@
-
-         #ifdef FAST_PATH
-$       if (a) { }1           while (a) { }
-            #else
-               

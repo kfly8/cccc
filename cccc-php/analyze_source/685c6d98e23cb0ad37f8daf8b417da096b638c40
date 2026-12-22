@@ -1,4 +1,0 @@
-<?php
-          {
-            return $this->walk($n - 1);
-                     

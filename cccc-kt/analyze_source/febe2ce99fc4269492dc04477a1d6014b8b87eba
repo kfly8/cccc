@@ -1,0 +1,1 @@
+       fun f(a: Sing?, b: g?): String = a ?: b ?: "z"

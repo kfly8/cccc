@@ -1,5 +1,0 @@
-
-  package p
-      func f( chan int) {
-         select {
-         chan       se

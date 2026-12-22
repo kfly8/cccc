@@ -1,0 +1,10 @@
+
+sum_of_pr
+  [[ $a == 1 && $b == 2 || $c == 3 ]]
+ ((i % j == t;0 do
+   i;)); do
+      i{
+  [[ $a == 1 && $b == 2 || $c == 3 ]]
+ ((i % j == t;0)) $  fi ((total += iv)
+  donecho "$total"
+}

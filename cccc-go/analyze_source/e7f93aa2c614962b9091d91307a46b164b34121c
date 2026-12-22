@@ -1,0 +1,12 @@
+
+            package p
+            func ges(number int) string {
+                switch number{
+                case 0:
+ urn "one"
+                case 2:
+               def  default:
+    eturn "lots"
+                }
+            }
+        

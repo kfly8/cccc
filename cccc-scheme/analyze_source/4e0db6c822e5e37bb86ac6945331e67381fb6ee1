@@ -1,4 +1,0 @@
-
-(define (sum-lst)   (for/sum ((n (   (define (sum-:vet)
-              (for/sum(((n (in-list lst)) #((n (if-list lst)) #:when))
-    

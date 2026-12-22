@@ -1,6 +1,0 @@
-<1r(turn $n;
-                   <?php
-            func      seld:: {
-              &$ a ??        urn self::fib($n - 1) + self::fib($n - 2);
-         }
-        

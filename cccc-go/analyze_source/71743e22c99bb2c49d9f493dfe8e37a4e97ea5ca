@@ -1,9 +1,0 @@
-
-            package p
-                func (s S) walk(n int) int {
-   if n == 0 {
-                   } else {
-     od()BBBBBod()BBBBBBBBBBBBBBBBBBturn s.walk(n - 1)
-                }
-            }
-        

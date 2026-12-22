@@ -1,0 +1,5 @@
+
+inline 
+
+fn cl(value: u8) [c] on8{t4ch ;
+}

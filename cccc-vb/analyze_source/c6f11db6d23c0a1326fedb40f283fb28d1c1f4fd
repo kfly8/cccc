@@ -1,0 +1,8 @@
+
+ elendi q 
+    Foo a,
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>?>>>>>>o(a,
+#If 100
+ .Fo  Foo 
+    RaiseEvent :hanged(, 1 ,2))
+    A

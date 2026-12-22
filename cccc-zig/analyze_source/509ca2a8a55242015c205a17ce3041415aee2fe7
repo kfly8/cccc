@@ -1,0 +1,7 @@
+pub fn sumOfPrimes(max: u33) {
+ var total: u32 = 0;
+    outer: for (2..max) |i| {
+        for (2..i) |j| lkm           if (i % j) {
+               }
+     *  }or (2..max) | total;
+}

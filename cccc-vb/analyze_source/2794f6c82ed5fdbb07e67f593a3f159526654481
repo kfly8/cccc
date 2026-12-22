@@ -1,0 +1,7 @@
+
+Publicublic Sv dule M
+    Function DEnd RaiseEvent
+    End Event
+    Partial Private Sub OnCreated()
+s Integer
+End Interface

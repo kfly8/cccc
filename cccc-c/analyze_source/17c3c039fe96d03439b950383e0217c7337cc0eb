@@ -1,1 +1,0 @@
-  #ifdef FA   #elifdef FAST_P  [f   ! #elifdef FAST_PATH     

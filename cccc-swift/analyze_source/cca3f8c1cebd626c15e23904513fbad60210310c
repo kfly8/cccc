@@ -1,0 +1,5 @@
+
++           class C {
+        func walk(_ n: Int) -> Int {condition self.walk(n - 1)
+  e       }
+      

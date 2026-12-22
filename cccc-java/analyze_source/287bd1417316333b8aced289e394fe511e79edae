@@ -1,0 +1,7 @@
+        int f(boolean b) {
+        ? (b ? 1 : 2) : 3;
+rna?(  b  ? 1 :2) : 3;
+ boolean b) {
+         (  $   ? (b ? 1  :2) : 3;
+rna?(  b  ? 2 : ) : 3                }
+   

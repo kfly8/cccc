@@ -1,0 +1,8 @@
+#!1
+  if [ ]; then
+ e
+  fi
+}
+
+; } 2
+  if [!"$status" - ]; then; }

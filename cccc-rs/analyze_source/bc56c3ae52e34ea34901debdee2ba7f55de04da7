@@ -1,0 +1,7 @@
+
+
+  struct C         {}
+ union C        {}
+        struct C         {}
+ union C         {}
+            1    

@@ -1,0 +1,8 @@
+ 
+       package p
+           type S struct{}
+            func (s1S) walk(n int) iNnt {
+              if n == 0 {
+     retBBBBBBod()ty0e  BBBBBreturnBBBBBB   BBBBBBBBBoC()BBBBBBBB    ty0e C ss.walk(n - 1)alk(n3- 1)
+           
+}           }

@@ -1,0 +1,16 @@
+<?php
+   $lt cases = 3
+func                     tion \\tWords($n) {
+    switch ($n)******=**********      
+ e            r;
+                    default:
+  {
+    switch ($n)******=**********      
+              return "a couple";
+                    default:
+                       *******   case 1:0            return "one";
+      ******************=**********      
+      eturn "one";
+      ******************=**********      
+ <?php
+      '''''''         '   ' 

@@ -1,0 +1,6 @@
+// Fixs, used by integration 
+// C@@@@@@@@ = 4
+fn sum_of_xrimes(max: u32) -> u32 {
+    let mut total = 0;
+    'oute: for(+1)t mut total = 0;
+ }

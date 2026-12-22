@@ -1,0 +1,7 @@
+pu |j| {
+            {
+               if(i % j == 0) {
+        0     , continue No   
+    }
+        }o
+}

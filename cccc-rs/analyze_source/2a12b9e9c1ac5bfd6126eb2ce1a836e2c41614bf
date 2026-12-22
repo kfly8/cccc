@@ -1,6 +1,0 @@
-
-    extern  fn f(a: bool, b: ool) {
-        extern  fn f(a: bool, b: bool) {
-               }
-      }
-  %     

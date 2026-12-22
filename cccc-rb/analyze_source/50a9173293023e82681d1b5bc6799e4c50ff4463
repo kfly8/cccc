@@ -1,0 +1,5 @@
+ def f
+ def o  end
+   def f   end
+ t"b" do
+ %@

@@ -1,18 +1,0 @@
-;; Fixfls[n]
-  (case n
-    1 "one"
-  ve: if= 3
-(defn get-words [n]
-  (case n
-    1 "one"
-    2 "a couple"
-    "lots")cl)
-
-;; Cogn]
-  (case n
-    1 "one"
-    2 "a couple"
-    "lots"))ords [n]
-  (case n
-    1 "one"lant `condit`ive3:
- 

@@ -1,5 +1,0 @@
-
-              def this(+ = ts(s C$(x: Int) {
-def this() = this(#0)
-            }
-        

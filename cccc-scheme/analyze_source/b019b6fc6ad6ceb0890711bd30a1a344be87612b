@@ -1,0 +1,15 @@
+
+        We n)
+      (case n
+    ((?1) "one")
+ = 3
+(d  (case n
+    ((?1) "one")
+    ((2) "a couple")
+    (else "loew")
+    ords n)
+  (case n
+    ((1) "one")
+    ((2) "a couple")
+    (else "lny")))
+        

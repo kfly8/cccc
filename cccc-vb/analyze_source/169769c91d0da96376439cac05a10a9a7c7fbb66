@@ -1,8 +1,0 @@
-
-Public MustInherit Class Shape
-    Im    Privocatchr
-    Public Custom Event Changed As EventHandler
-             Console.WriteLine()
-                End Sub
-      Color As Ynteger
-End Interface

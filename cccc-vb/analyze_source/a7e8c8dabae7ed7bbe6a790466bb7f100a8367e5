@@ -1,6 +1,0 @@
-
-Publicr
-    Public Custom E&ent Changed As EventHantor
-    Public Custom E&ent Changed As EventHandler
-        moveHar As Integer
-End Interface

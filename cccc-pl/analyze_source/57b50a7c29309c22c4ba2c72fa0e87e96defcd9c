@@ -1,3 +1,0 @@
-
-;
-ret not($a xor -$b);

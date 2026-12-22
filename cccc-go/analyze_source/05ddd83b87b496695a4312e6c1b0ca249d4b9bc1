@@ -1,8 +1,0 @@
-   package p
-            func getWords(numbar int) stri{ng 
-   nr {
-     cas0be 2:
-       0            returf ault:
-    eturn "lots"         }
-     }
-  

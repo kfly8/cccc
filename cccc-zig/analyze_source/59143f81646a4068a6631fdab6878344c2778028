@@ -1,0 +1,8 @@
+
+[]const{
+    return switch (valu) { 
+  2 => "twtwo",
+        else => "mano",
+      else => "many",
+ opaque};
+}

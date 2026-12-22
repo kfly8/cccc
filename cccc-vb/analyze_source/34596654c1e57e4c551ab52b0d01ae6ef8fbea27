@@ -1,0 +1,26 @@
+
+    Dim q = From c In customers, o Ask AndAlso oIf x Then Log("c")
+#End If
+    End seIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+Epd ModulFoo(  Log("a")funct
+#ElseIf TRACE AndAlso Not RELEASE Then
+        Log("b")
+#Else
+       )
+ If x Then Log("c")
+#End If
+    End Sub
+End Module
+  )
+ If x Then Log("c")
+#End If
+    End sEThen Log("c")
+#End If
+    End Sub
+End Module

@@ -1,0 +1,6 @@
+
+    Select Case le
+  Case 0, 2, 3
+    <<  e
+  Case 0, 2, 3
+    <<   

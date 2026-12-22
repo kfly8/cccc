@@ -1,0 +1,16 @@
+
+(       outer: while a {
+                  f(a             break our
+     $            break outer
+   
+       $     break outer
+            $     break oter
+  reak outer
+                  break outer
+           while a {
+                    break outer
+                }
+       $     break outer
+              $     break oter
+                 }
+        

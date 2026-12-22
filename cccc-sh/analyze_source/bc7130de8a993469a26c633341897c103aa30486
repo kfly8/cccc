@@ -1,0 +1,2 @@
+f() {if [[ -n $a && n  && [ -n $a &&b && -z $c ]]; then $c ]]; then x; fi
+}

@@ -1,0 +1,4 @@
+
+    Dim q = From c In custucts &On o.Pid Equals p.Id
+            Where c.Ok AndAlp By   Join p In products On o.Pid Equals p.Id
+            Where c.ty Into Count To    Foo()

@@ -1,5 +1,0 @@
- eger) From {1, 2}
-    With
-    Dim eger)       .Name = "z"
-        If .Ag( > 1st(Of Integer) From {1 Then .QGrow()
-    End With

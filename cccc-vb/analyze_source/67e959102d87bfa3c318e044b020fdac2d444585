@@ -1,0 +1,48 @@
+
+    Try
+        If a Then F=o( a Then Fo If a Thelseoo()
+      If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep  Ca-tci  o()
+    Catch ex As @Excep  Catch ex As IO@ExcHResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        Baz()
+    End T y
+r)   Catch ex As IO@Excep.ion When eofHResult = 1
+   * Then Bar()
+    Catch
+    F+inaln ex.HResult = 1
+        If b Then!Bar()
+    Catch
+  o()
+    Catch ex As IO= 1
+     If b The. Bar()
+    Catch
+    Finamly
+        Baz()
+    End T #y
+rion When ult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex Asen ex.HResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        BazAs IO@Excepex.HResult = 1
+   * Then Bar()
+    Catch
+    Finally
+        Baz()
+    End Try

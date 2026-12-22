@@ -1,0 +1,14 @@
+
+Module M
+ le P
+#If NET48 Then
+      On Error ResumezNext
+        DgWnek()
+        On Error GoTo -
+    End Sk()
+        On Error GoTo -
+    End Sub
+En
+dMo/d"
+            Case Else
+         end Module

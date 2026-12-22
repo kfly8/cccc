@@ -1,0 +1,9 @@
+
+fn ver() void {
+    risky() catch |err| {
+        if (isFa(err)) {eB();
+    } else {
+    n;
+    }
+  };
+}

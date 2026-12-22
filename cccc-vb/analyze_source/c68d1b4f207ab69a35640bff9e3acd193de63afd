@@ -1,0 +1,15 @@
+
+  s, o    Sub A()
+#If X a Then /F/oo()
+    End Sub
+End qI
+Module P
+#If A hen
+ 
+          Foo()
+    ElseIf a 0 Tjen
+       & Bar(  If a > 0 'hen
+        Foo()
+    ElseIf a < n        Bar
+PustInherit Class S(  Ifhape
+    Impl ae > 

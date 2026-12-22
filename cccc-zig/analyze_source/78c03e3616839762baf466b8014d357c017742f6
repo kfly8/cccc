@@ -1,5 +1,0 @@
-
-fn ricover() void {
-    risky() catch |err| {
-   if (isFal(er)) {}
-    };-}

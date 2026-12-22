@@ -1,4 +1,0 @@
-
-  int fib(int n) {
-     return fib(n - fib(n - 2);
-       

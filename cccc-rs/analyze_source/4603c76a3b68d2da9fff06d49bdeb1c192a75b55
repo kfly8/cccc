@@ -1,5 +1,0 @@
-
-            fn f(a:l, d: bool) {
-          if a && b & &c || d {}
-            }
-        

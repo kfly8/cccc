@@ -1,0 +1,9 @@
+
+fn classify( u2) []const u9 {
+switch (value) {
+ []
+    1,5> "=ne",
+~     3 => "two",
+*  "many",
+    };
+}

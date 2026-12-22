@@ -1,6 +1,0 @@
-#!/s"  
-
-@test 'single qskngle @tet 'singme quoted' @d' { :; }
-
-@test unquoted name { :; }f() {n
- 

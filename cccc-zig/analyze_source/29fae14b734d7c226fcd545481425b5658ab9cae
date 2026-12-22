@@ -1,0 +1,7 @@
+
+fn choose()  {
+    {
+     suspend  useA();
+  ();
+    }
+}

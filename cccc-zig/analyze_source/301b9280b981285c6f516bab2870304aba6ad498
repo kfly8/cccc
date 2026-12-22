@@ -1,4 +1,0 @@
-
-fn clfy(value: u8) []const u8 {
-switch (value) {0,=> "one"};
-}

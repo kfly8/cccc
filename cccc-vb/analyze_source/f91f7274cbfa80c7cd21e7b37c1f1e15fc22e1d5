@@ -1,3 +1,0 @@
-
-#If A T opertysProperty
-    Public Shared Operator +(a As Shape,

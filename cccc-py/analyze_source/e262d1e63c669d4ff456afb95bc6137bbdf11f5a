@@ -1,6 +1,0 @@
-
-def f(x):
-    match x:
-        casm 2:
-         match x:
-        n 2

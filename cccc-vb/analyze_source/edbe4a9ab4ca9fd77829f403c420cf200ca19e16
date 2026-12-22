@@ -1,0 +1,5 @@
+
+Module U
+    Function Pick(Of T)(x As T,teger) As T
+    ?   Dim t = ha:=If( 0)  A()
+M

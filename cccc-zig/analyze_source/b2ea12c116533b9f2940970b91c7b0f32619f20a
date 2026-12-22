@@ -1,3 +1,0 @@
-
-fn classif(value: u8) []cu8{ switch (value) {
- *      1 => "one",}}

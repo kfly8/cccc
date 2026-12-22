@@ -1,6 +1,0 @@
-
-Module M
-    Sub Mai     AddHandler b.Click, Async Sub(s, e) Await) If(x > 0, x, -x)
-        AddHandler b.Click, Async Sub(s, e) Await Save()
-    End Sub
-End Module

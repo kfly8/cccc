@@ -1,0 +1,4 @@
+   #ifdef FAST_P#else
+  #endif #ifdef FAS { }
+        #else
+ 

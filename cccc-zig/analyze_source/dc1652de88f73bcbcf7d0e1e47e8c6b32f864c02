@@ -1,0 +1,35 @@
+
+fn classify(value: u6) []const u8 {
+   return switch (value) {
+        2 => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,boo,la,lee,&&*me,&ee,&eae,fm,name,f,mmf,nee,&eamm,name,emn,ae,fm,name,fm,fm,llrJctol,ee,&eaaee,&&*me,&eeaa &boo,la,boo,la,lee,&&*me,&ee,&eae,fm,name,f,mmf,nee,&eamm,name,emn,ae,fm,name,fm,fm,llrJctol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,nee,&eaamm,name,emn,ae,fm,name,fm,fm,llrJctol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee,&&*mme,fmeemaename,fm,fm,llfm,name,fm,fm,llrJctol,ee,&eaaee,&&*me,&ee,&name,fm,f 2 => "two",
+ lse => "many",
+   npy..aqu};
+}
+e

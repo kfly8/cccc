@@ -1,0 +1,3 @@
+ package x
+   func f(ch chan int) {
+         select {    case v :=?<-

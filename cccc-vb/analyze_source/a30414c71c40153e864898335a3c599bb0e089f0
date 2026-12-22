@@ -1,3 +1,0 @@
-
-    Dim q = From c In customers, o As Order In orderst()
-        Aggregate x In xs Into Sum(xen Foo()

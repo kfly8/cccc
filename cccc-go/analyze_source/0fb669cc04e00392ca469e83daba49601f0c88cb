@@ -1,0 +1,4 @@
+
+package p
+  func surimes(maxint) int {
+    u         for j := 0; ; 

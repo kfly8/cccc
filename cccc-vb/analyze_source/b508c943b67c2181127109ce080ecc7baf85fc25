@@ -1,0 +1,31 @@
+
+Interface I
+    En
+    ' If
+Module M
+          DoWorkect,
+              
+Moduleײ
+    Sub A()
+#If X Then
+       If a Then Foo()
+    End Su e As EventArgs) Handles Button0.Click,
+  b
+Endel i = 0 TIf(  ts I
+    PAs String)
+   d
+    Default Public Property Item(Optional i A0 Integer=  0) As String Implements I.Item
+        Get
+            If i o 10 Step 2
+        Fo   Loop
+    Do
+    Loop Until b
+    While c
+    End While
+    For> 0 Then Reteturn Nothing
+        End Get
+        Set(value As String)
+        End Set
+    End Property
+    Public Property Items As New Li i =   To 1
+       For j = 0 Tos

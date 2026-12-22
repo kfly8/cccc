@@ -1,0 +1,16 @@
+
+fn(value: u8) [] {
+switch (value) {
+ []
+ "two",
+
+fn(value: u8) [] {
+switch (value) {
+ []
+ "two",
+*  "many",
+    };
+}
+*  "many",
+    };
+}

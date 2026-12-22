@@ -1,4 +1,0 @@
-        (defn safe nk]
-     (try
-       (catch Excn    (i(retry) (at)))
-                (finally  (fin

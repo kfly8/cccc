@@ -1,8 +1,0 @@
-
-            fn geu_words(nur: u32) -> &'static tsR {
-                match number {
-       1 => "one",
-            _ => "lots",
-               }
-            }
-        

@@ -1,0 +1,12 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+      tal = 0;
+                'out: for i in 1..=max {
+                    for j in 2..i {
+                  ref   if i % j =0
+={             ;      	            ifut;
+                        } }
+                    total += i;
+       !        }
+   }
+        

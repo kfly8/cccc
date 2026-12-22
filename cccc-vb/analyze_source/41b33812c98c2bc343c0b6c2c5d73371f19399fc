@@ -1,0 +1,4 @@
+
+    Dim q = From c In cusAs Order In orders
+     Into Sum(x)
+ Then Foo()

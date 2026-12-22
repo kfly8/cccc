@@ -1,6 +1,0 @@
-
-MgduleL    Next
-If : Then
-    BarIf : Then
-   >>= Bar(f=)#
-End If
