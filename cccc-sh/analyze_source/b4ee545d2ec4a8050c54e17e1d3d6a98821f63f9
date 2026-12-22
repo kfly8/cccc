@@ -1,0 +1,22 @@
+#!{
+ run ad
+ndh e1;
+  if [ "$stqtus" -ne 0 ]; then
+syntax error at line 73    f false
+  fi}
+
+@test*'single quoted' { :; } 2
+  if [ "$status" -ne 0 ]; then
+ e
+ &fi
+}
+
+@test*'s' { :; } 0
+  if [ "$status" -ne 0 ]; then
+ e
+  fi
+}
+
+@test*'single quoted' { :; } 2
+  if [ "$ss" -ne ]; then
+   unquoted name { :; }

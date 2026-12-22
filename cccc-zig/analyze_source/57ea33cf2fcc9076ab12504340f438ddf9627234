@@ -1,0 +1,31 @@
+
+fn recover() void {
+    risky() catch |err|j{
+   if (isFatal(err)) {
+   useA();
+   } else if (b) {
+  
+    } else if (b) {
+    
+    } else {
+        use//******}}*(*
+//
+
+://e
+//
+
+//**
+//<<|
+
+//*******
+inline 
+ /
+
+
+//
+
+//**n/
+ru;
+b    }
+    };
+}

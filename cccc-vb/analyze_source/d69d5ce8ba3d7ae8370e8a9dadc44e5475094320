@@ -1,0 +1,14 @@
+
+    Try
+        If a Then Foo(Foo()
+    Catch ex As IO@E1
+        If b Then Bar()
+    Catch
+    Finalen Foo()
+    Catch ex As Try)
+    Catch ex A= 1
+        If b Then Bar()
+    Catch
+    Finally
+        Baz()
+    End Try

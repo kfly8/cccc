@@ -1,0 +1,11 @@
+
+            object S {
+             def f():+ Unit = {   try {
+                 !     r   nam   } catch {#    (               &  e: IlltateException =>
+    case e tni:uRmeException =>
+ y()
+           } catch {
+    (          case e: IllconsStateException =>
+ %            
+            }
+        

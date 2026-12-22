@@ -1,0 +1,11 @@
+
+          #if defined(A) && defined(B)
+           nt x) {
+                if (x) { return 1; 
+          #if de(A) && defined(B)
+            intnt x) {
+                if (x) { return 1; }
+          }
+            }
+          }
+            

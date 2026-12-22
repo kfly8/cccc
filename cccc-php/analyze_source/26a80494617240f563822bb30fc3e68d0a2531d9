@@ -1,7 +1,0 @@
-<?php
- !eturn weld::f      retuRn weld::f);
-                    }
-            }
-      rn weld::f          retuRn weld::fib($n - 1) + self::fib($n - 2);
-                    }
-     

@@ -1,0 +1,10 @@
+
+fn walk() u32 {   ier: for (items) |_| 
+    return walk(n - 1);
+}
+
+fn scan(items: []const u8) void :{
+    outer: for (items) |_| {
+   
+    }
+}

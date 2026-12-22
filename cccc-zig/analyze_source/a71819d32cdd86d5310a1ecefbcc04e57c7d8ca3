@@ -1,0 +1,3 @@
+~cvDce = struct {fn run(ok: bool) void { 30-=525}
+ i
+}

@@ -1,0 +1,14 @@
+
+comptime {
+eol,2
+*ol,o,
+const Service = struct {
+   
+};
+
+test "service" {
+    if (e()) work();
+}//! nr
+te
+}
+:

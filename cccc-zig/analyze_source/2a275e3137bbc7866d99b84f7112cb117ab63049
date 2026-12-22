@@ -1,0 +1,17 @@
+
+fn rcover() voi{
+    risky() catch |err|j{
+   if (isFatal(err)) {
+   useA();
+    } else if (b) {
+  
+    } else if (b) {
+    
+    } else
+   if (isFatal(err)) {
+
+//**n/
+ru;
+    }
+    };
+}

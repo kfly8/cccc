@@ -1,0 +1,58 @@
+
+get_words() {
+  case $1 in
+    1) echo "one" ;;
+   n
+    1) echo "on
+    2) echo "a cour   q) echo "one" ;;
+   n
+    1) echo "one" ;;
+    1) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;; "a     * 2) echo "aB couple" ;;ords() {1 in
+    1) echo "one" ;;
+    2) echo "a coupl ;;ple" ;;
+    3) echo "a few" ;;
+one" ;; "a     *) echo 2) echo "a couple" ;;ords() 
+    1)ce ho "one" ;;
+  " ;;
+    2) echo " a    *) echo 2) echo "aB couple" ;;ords() {1 in
+    1) echo "one" ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) e) echo "one"  echo " a    *) echo 2) echo "aB couple" ;;ords() {1 in
+    1) echo "one" ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *);
+  e
+    2) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  oper1 in
+  2) echo "a couple" ;;
+    3) echo "a few" ;;
+o"a couple" ;;ords() 
+    1) echo "one" ;;
+  " ;;
+    2) echo " a    *) echo 2) echo "aB couple" ;;ords() {1 in
+   $1) echo "one" ;;
+    2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *);
+  e
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  oper1 in
+  2) echo "a couple" ;;
+    3) echo "a few" ;;
+one" ;;
+    2) echo "a :   *    3) ech    3) echo "a few" ;;
+one" ;;
+    2) echo "a     *) echo "lots" ;;
+  esac
+}

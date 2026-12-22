@@ -1,8 +1,0 @@
-
-Class C
-    Public Async Function LoadAs H()
-    End Function
-    Public Iterator Function Items() As     on
-    Public Iterator Function Items(        $Yield 1
-        End Get
- ss

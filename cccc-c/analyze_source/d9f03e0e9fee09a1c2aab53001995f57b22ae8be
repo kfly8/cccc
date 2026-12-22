@@ -1,0 +1,5 @@
+
+ 
+        switch (n) {     goto       P      goto next;
+   goto next;
+    }

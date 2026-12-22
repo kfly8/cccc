@@ -1,0 +1,8 @@
+
+         package p
+  func fib(nint) int {
+          fib(n-1)         retu+ 0ib     var  ofn=
+ v   ,n   r return+ fib        b     var  ofn=
+ v ,    nr ib(n-1)  fib(n-1) + fib     var  ofn=
+ v ,    nr  ret   z <=`   }
+        

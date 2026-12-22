@@ -1,6 +1,0 @@
-
-            package p
-            func fib(tn) int {
- T  if n < 2 {
-        } tun fib(n-1) }
-       

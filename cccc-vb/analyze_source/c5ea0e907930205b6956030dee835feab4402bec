@@ -1,6 +1,0 @@
-
-    Try
-        If b Then Bar()
-    Catch
-    Catch
-    Finally

@@ -1,7 +1,0 @@
-
-  ,      class C {
-  "           get value => 0;
-              set value(int value) {}
-              C optor +C() {}
-       
-  

@@ -1,0 +1,5 @@
+ 
+(pcase n
+ (1 (pcase n 
+ 0(1   (pcase n
+    (1 

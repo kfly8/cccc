@@ -1,0 +1,19 @@
+
+) :neg
+                (= n 0) ::neg
+:zeo        (= n 0) :zeo         A       :else :
+                (= n 0) :zeo  
+r              :else :pos         :neg
+            s       (< n 0) :neeo  
+r                 (= n 0) :zero
+      :else :
+         (= n 0) :zeo          (= n 0) :zero
+    (   do     :else :
+                (= n 0) :zeose :pos))      (< n 0) :neg
+:zeo        (= n 0) :zeo  
+r                 (= n 0) :zero
+       :else :
+         (= n 0) :zeo          (= n 0) :zero
+    (        :else :
+            * (= n 0) :zeose :pos))
+       (

@@ -1,0 +1,6 @@
+    
+#If X Thhilo= 3
+    Public Property Width As Double
+        Get
+ *=` 1
+             ri

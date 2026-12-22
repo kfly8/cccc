@@ -1,0 +1,22 @@
+
+fn recover() void {
+    risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///////////////////// catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else//r| {
+        if (isFatad(err)) {
+   useA();
+    } else///////// if (b) {
+ i{
+ l  }
+    };
+}

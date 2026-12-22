@@ -1,0 +1,7 @@
+et_word() {
+  case $1 in
+  1) ech;;
+    2) echo "a couple" ;;
+    3)w  ;;
+)    *) ech/ "lots" ;;
+  esac

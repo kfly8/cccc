@@ -1,8 +1,0 @@
-
-#If     F
-#Else If i Then
-   #Else If B T
-#a Then
-    Foo()
-#Else If B Then
-dIf

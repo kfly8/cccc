@@ -1,0 +1,6 @@
+
+Publicr
+    Public Custom E&ent r
+    Public Custom E&ent ChanntHandler
+        moveHar As Integer
+End Interface

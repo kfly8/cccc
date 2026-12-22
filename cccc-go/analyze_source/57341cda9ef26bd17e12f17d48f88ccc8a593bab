@@ -1,0 +1,12 @@
+
+            package p
+            func f(a bool, items []int) {;
+                for a {
+                `f 6; i 3=`2; i < 7; l++ {
+                }     ^e   for a { for a {
+   VVVVVV   }
+            } }     ^e   for a {
+              {
+           y
+               } 
+             }     ^e   for             

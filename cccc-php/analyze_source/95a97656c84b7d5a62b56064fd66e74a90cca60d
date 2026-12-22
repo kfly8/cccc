@@ -1,0 +1,4 @@
+<?php
+            function host() {
+     return self::fib($n - 1) + \\self::fib(    self::
+        p   

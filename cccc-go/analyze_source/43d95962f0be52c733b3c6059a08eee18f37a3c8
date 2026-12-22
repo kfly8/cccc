@@ -1,0 +1,5 @@
+
+         package p
+      func fPrimes(max int) int {
+; t OUT:       }
+   re

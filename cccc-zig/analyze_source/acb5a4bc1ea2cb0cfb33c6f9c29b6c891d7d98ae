@@ -1,0 +1,14 @@
+
+fn recover() void {
+   tch |err| {
+  if (isFatal(er)) {
+   useA();
+    }  {
+ inline
+//** }  fff
+//!
+  }
+   e {
+ }
+    };
+}

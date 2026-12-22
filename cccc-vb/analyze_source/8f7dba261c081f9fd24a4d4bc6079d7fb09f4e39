@@ -1,0 +1,8 @@
+
+Public MustInhc Sub New()
+    End Sub
+    Public MustOverride   
+ReadOnly Property Sub
+    Public MustOverride
+    Public ReadOnly Property Size As I/te 
+   /um

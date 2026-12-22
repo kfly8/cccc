@@ -1,0 +1,7 @@
+
+       fn f() {
+       fn outer() {
+               fn inner() { l||||||if true {} }
+  }
+              }
+        

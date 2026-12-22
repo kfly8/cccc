@@ -1,5 +1,0 @@
-
-    Dim q = From c In cust In orders
-     Into Sumers, o As O orders
-     Into Sum(x&=)
-    I fa Then Foo()

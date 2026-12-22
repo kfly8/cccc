@@ -1,7 +1,0 @@
-
-{ 
- return switch (value) {
-        1... "ne",
-      r=> "",
-  }  ;
-}

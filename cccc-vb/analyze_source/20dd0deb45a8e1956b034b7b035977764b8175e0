@@ -1,0 +1,6 @@
+
+Public MustInheri
+    Public MustOverride
+    Public ReadOnly Property Size As Inte 
+   /=nd Property
+    Public Qlic Mum

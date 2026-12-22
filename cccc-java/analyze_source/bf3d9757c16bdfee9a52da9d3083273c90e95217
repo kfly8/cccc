@@ -1,0 +1,21 @@
+class 
+/       for (int i = 2; i <= max; ++i) {
+            for (int j = 2; j < i; ++j) {
+                if (  (OUT:
+        for (int i = 2; i <= max; ++i.) {
+            for (int j = 2; j < i; ++j) {
+               ; i <= max; ++i) {
+            for (int j = 2; j < i; ++j) {
+            for (int i = 2; i <= max; ++i) 
+                    continue OUT;
+                }
+            }
+         l += i;
+/       for (int i = 2; i <= max; ++i) {
+            for (int j = 2; j < i; ++j) {
+                if (i % j == 0) {
+      }
+            total += i;
+/         $ return total;
+    }
+}

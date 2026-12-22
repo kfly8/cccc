@@ -1,0 +1,3 @@
+package p
+            func f(a, b, cdbool) {
+if a && b && c || d {  if a&&     

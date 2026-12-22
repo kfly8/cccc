@@ -1,0 +1,10 @@
+
+         f(n: String {
+                switch n {
+            case 1:
+      func f(n: InT) -> S              return "one"
+                case 1, 3:
+  %       default:
+ nc f(n: Int) -> String {
+              }
+        

@@ -1,0 +1,6 @@
+
+   Dim q = From x In it       '        Where x.Enabled AndAlso x.Visible	     
+                    Select x
+            q,
+        hethenn Foo Sub
+End Module

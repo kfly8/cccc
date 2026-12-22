@@ -1,0 +1,10 @@
+
+          f = ->(x) UUUUUUU x{ && =h }  
+      0      f = ->(x) UUUUUUU{ x && x } v fib     f = ->(x) UUUUUUU{ x && x }
+     * f = ->(x) UUUUUUU{ x && x }
+             f    ->(   ->(x) UUUUUUU{ x && x }
+  t
+           f = ->(x) UUUUUUU{ x && x }?                  f = ->(x) UUUUUUU{ x }
+  t
+ (            f = ->(x) U{ x && x }
+     f = ->  UUU

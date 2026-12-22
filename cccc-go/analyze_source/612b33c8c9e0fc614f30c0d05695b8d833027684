@@ -1,9 +1,0 @@
-
-      package p         func (s S) walk(n int) i2nt {
-                if n == 0 {
-                  cC struct{}
-   BBod()BBBBBBBBBB.walk(n - 1)
-          s.walk(n - 1)
-                }
-         }
-        

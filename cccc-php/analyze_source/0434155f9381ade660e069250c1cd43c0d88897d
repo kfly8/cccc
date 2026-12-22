@@ -1,7 +1,0 @@
-<?php
-  rn 1;
-           +      public function m(never$y) $i;
-+      public function m($y) $i;
-            public function m(never$y) $i;
-               public function m(never$y) $i;
-                   @@@@ 

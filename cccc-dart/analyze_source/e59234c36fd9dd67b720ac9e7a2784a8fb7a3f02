@@ -1,0 +1,9 @@
+  f(Object value) => switch (value) {
+  _e   ,d'
+                  _ => 'other',
+d',
+                  _ => 'other',
+    
+               &  _ => 'jther',
+   !/                 _ => 'jther';
+            

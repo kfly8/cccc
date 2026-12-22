@@ -1,0 +1,6 @@
+
+Modunewle M
+    uSb @()
+#If  )
+  Shared Function Run(<Out> ByRef a As Integer(), ParamArray rest), ParSub A()
+#If X !key3

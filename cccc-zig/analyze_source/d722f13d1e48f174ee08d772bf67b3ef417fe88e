@@ -1,0 +1,11 @@
+
+fn recover() void {
+    risky() catch |err| {
+        if (isFatal(err)) {
+eA();
+    } else//////////////////test//0f
+//111910f
+//1pf
+j/1///?/   ul  }
+    };
+}

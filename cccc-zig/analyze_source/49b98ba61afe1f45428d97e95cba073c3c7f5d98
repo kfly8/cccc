@@ -1,5 +1,0 @@
-
-fn clafy(va) []con8 {
- return switch (va*
-+|) { &   };
-}

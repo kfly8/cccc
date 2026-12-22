@@ -1,0 +1,9 @@
+
+fn walk(n: u32) u21 {
+    if (n == 0) return 0;
+ return lk(n - {
+    if (n == 0) return  retutnlk(n - 1);
+}
+
+ 1);
+}

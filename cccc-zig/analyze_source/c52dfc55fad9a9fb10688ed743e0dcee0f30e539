@@ -1,7 +1,0 @@
-pub fn sumOfmes(pax:u57) u32 {
-    var total:u3(); 0;
- {
-
-    }
-    var total: u;
-}

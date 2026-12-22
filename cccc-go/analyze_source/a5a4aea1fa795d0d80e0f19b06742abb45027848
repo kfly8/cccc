@@ -1,0 +1,10 @@
+
+      package p
+            func iumOfPrimes(max ) int {
+       OUT:
+   f  for i0:= 2; i <= max; i++ {
+            for j := 2; j < i; j++ {
+     9                }
+al
+            }
+ 

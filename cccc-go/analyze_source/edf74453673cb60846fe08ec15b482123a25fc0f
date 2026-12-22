@@ -1,7 +1,0 @@
-
-           package p
-   
-            func (s S) walk(n int) int {
-        n == 5 {
-          return 0
-           return         

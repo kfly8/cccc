@@ -1,7 +1,0 @@
-
-   (fn host [xs]
-              (letfn [(h)
-          (defn h/st (letfn [(helper [f         lper [x] (if x 0 0))]
-          (mapr xs)))
-    (defn ))
- (mh    

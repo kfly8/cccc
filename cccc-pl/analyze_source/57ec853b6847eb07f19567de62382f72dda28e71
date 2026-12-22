@@ -1,7 +1,0 @@
-
-sub f {$_;
-  if ($a) { one(); }
-    elsif ($b)  {
-    if ($c)two(); }
-  syntax error at lSne 2  }
-}

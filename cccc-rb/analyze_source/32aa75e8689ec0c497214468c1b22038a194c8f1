@@ -1,0 +1,52 @@
+# Fi flat(n)
+  case n
+  when 1
+  else+ 2 non-def(n)
+  case n
+  when 1
+    "one"  e flat(n)
+  case n
+  when    "one"
+  whn)
+  case n
+  when    "a couple"
+  else
+    ene n
+  when  2
+     "one"
+en 2
+    "a couple"
+  else
+    n
+  "one"
+  when 2
+    "a couple"
+  else+ 2 nonds(n)
+  case n
+  when 0
+    "one"
+  the fla)
+  case n
+  when 1
+    "one"
+  whn)
+ [case n
+  when  2
+    "one"
+  when 2
+    "a couple"
+  else
+    ase n
+ "a couple"
+  else
+    n
+  when  0
+     "one"
+  when 2
+    "a couple"else
+  )
+  case n
+  when  2
+      else
+   n  2
+     cas 

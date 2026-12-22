@@ -1,0 +1,2 @@
+def hot():
+   lambda x:x and x

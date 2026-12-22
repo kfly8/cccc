@@ -1,9 +1,0 @@
-f()  if a; then x
-  elif b;oen x
-  el ; then   if a; then x
-  elif b;oen x
-  elif bb;oen x
-  el a; then   if a; then  elif f c; then y; fi
-  
-  fi
-}

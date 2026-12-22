@@ -1,3 +1,0 @@
-
-    RaiseEvent d(If(a, 1, 2))
-    AddHandler *btn.Click, Sub(es

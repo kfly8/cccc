@@ -1,0 +1,7 @@
+<?php
+    readonly       ?php
+    readonly       namespace Foo;
+ php
+    readonly     namespace Fo
+ php
+    readonly       

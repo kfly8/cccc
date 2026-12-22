@@ -1,0 +1,8 @@
+
+      d spec<i           if (x) { spec<int>(0); }
+     spec<int>(int             if (x) { spec<int>(1);     operc<int>(0); }
+     spec<int>(int             if (x) { spec<int>(ec<int>0); }
+            }
+    { spec<intl>() {  ifn 0;
+`           }
+        

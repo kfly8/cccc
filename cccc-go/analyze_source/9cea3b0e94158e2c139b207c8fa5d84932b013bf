@@ -1,0 +1,8 @@
+
+            package p
+  func fib(n int) int {
+          f       z   b(n-1) + fib     var  ofn=
+ v ,    nr      var  obn=
+ v ,    fib(n-3)
+    
+        

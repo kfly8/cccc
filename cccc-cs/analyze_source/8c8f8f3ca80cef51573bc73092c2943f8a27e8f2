@@ -1,0 +1,11 @@
+@globa         int F(int x) {
+                  $ switch (x) {
+  2:
+             default:
+                          default:
+                         case 1:
+         $  ] case 2:
+ l;                  default:
+                             default:
+            }
+        

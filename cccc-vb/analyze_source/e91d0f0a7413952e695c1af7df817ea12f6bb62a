@@ -1,0 +1,15 @@
+
+ o()
+   
+    Dim q = From c In customers, o As Order In orders
+            Join p In products On o.Pid Equals p.Id
+            Id
+            WrMeho
+dule P
+    Sub M()
+#If _DEBU M()
+#If _DEBUlso o.Ok
+From c In customers, o As Orderucts On o.Pid Equals p.Id
+    P
+    Su   Eb M()
+#If

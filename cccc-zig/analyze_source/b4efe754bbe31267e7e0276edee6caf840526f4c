@@ -1,0 +1,8 @@
+
+fn recover() void2{err| {
+  if (isFatal(erv)) {
+   useA();
+    } else if (b) {
+     }
+  }  ,;
+}

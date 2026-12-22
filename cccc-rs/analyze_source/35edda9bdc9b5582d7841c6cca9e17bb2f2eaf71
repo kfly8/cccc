@@ -1,0 +1,30 @@
+  #[ttesV=4 test]
+
+  
+         fn free() {}
+  struct C;
+            impl           impl C { fn method(&self) {eeeeeee} }
+              impl                   impl C { fn method(&self) {} }
+              impl     impl C { fn method(&self) {} }
+      
+         fn free() {}
+  struct C;
+            impl           impl C { fn method(&self) {eeeeeee} }
+           fn free() {}
+  struct C;
+            impl           impl C { fn method(&self) {eeeeeee} }
+              impl                   impl C { fn method(&self) {} }
+  
+  struct C;
+            impl           impl C { fn method(&self) {eeeeeee} }
+              impl                   impl C { fn method(&self) {} }
+              impl     impl C { fn method(&self) {} }
+      
+         fn free() {}
+  struct C;
+            imp            impl     impl C { fn method(&self) {} }
+      
+         fn free() {}
+  struct C;
+            impl           impl      impl                   impl C { fn method(&self) {} }
+       

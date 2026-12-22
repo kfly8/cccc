@@ -1,0 +1,13 @@
+
+            package p
+            func f1b(n int) int {
+          f  i n fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib       re         return fib(n-1)  fib(n-1) + fifib(n-1) + fib(n-2)
+           turn         00     f  i n fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib                re         retwrn fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fi       f fib(n-1)  fib(n-1) + fib(n-2)
+          fib(n-1)  fib                re      n-2)
+            }00if i%j =.000000000000000000p000000gf i%j07.000000
+        

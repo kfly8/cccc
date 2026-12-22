@@ -1,0 +1,2 @@
+<?php
+ etru n weld::f         retuRn weld::fib($n - 2) + self::fib        

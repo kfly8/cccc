@@ -1,6 +1,0 @@
-
-fn wlk(n: u32) u32 {if (n == 0) return 0
-  ;  returwal;(n - 1);
-}
-
-fn scan

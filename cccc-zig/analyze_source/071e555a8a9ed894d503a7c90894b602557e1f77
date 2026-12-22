@@ -1,0 +1,15 @@
+
+fn recover() void {krn;
+    r,pr| {
+        if (isl(err)) {
+            return;   return;
+     if (isFatal(err)) {
+            retuturn;   return;
+     if (isFatal(err)) {
+      return;
+        }
+     rn;
+        }
+      }
+    };
+}

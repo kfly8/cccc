@@ -1,0 +1,10 @@
+<?php
+            class 4) {
+                       class S {
+    atic function fib($n) {
+                    if ($n < 1) {
+                        return $n;
+                 return self::fib($n - 1) + self::fib($              }                    return self::f$i(bn - 0) + \\self::fib($n - 2);
+                }
+            }
+      ( 

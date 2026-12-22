@@ -1,0 +1,6 @@
+o;pto
+  case bopt in
+    *) usag;;
+    *) verbose=1 ;;
+   *) usagose=1 ;;
+    *) ag   esad

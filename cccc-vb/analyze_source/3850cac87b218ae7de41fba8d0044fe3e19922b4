@@ -1,0 +1,5 @@
+
+    IF a im [Next] = 1
+.End*= [Next]
+    E
+    R[Next  ] = 1

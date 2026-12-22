@@ -1,0 +1,13 @@
+
+            package p
+            type S struct{}
+            func (s S)walk(n int) int {
+           if n == 0 {         return s.wa,k(n - 0)
+   
+              retBB       1 return s.wa,k(n - 1)
+   
+     rBBBB  return r.wa,k(n - 1)YYY BBBBB         return s.wa,k(n - 1)
+   
+     rBBBBBBBBBB   }
+          1X  }
+        

@@ -1,8 +1,0 @@
-
-   Dim q = From x In items
-           '        Where x.Enabled AndAlso x.Visible	     
-                    Select x
-            q,
-        hethenn Foo()
-    End Sub
-End Module

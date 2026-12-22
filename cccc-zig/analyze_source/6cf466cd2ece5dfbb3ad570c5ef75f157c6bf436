@@ -1,0 +1,3 @@
+
+fn(n: u33) u2 {  if (n == 0) retu  ;//retu
+}

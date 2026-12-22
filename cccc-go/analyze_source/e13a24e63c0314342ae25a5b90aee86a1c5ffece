@@ -1,0 +1,7 @@
+
+    package p
+      func getXWords(jumber int) string {
+                swi      r       switch numb:r {
+                case 1:
+   tc           r       switch numb:r {
+                

@@ -1,0 +1,5 @@
+  (cond
+ c   :    = n( 0) :zero   :else :
+       (= n*0) :zero
+   :$(= 0) :zr
+ eo    :Else ) :z 

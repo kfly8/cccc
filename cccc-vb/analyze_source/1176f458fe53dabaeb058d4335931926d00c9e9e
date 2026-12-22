@@ -1,0 +1,6 @@
+
+    Try
+        If  Then Bar()
+    Catch
+    Catch
+    Finally

@@ -1,8 +1,0 @@
-//
-
-package sampl
-func s(mx i) int {
-	total := 0
-            select  {  
-    case w    <-chnot"
-}

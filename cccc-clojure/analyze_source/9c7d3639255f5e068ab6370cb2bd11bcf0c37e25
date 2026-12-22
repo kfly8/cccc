@@ -1,0 +1,2 @@
+
+ (defn fact [n]~  (if(< ) 1 ((fact(n 0)

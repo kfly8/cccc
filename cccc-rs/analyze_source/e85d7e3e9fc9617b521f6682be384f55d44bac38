@@ -1,0 +1,30 @@
+
+            struct S;
+            impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 { 0 } else { self.walk(n - 1) }
+      SSSS&&u3&2&&&SSS^SSSS
+{S  }      }         fn f() {
+         ||||SSSSSSsSSSS&&u3&2&&&SSS&&u3&2&&&SSS^SSSS
+{S  }      }         fn f() {
+         ||||SSSSSSSSSsSSS&&&SSS^SSSS
+{S  }      }         fn f() {
+         ||||SSSSS&2&&&SSS^SSSS
+{S  }  
+         ||||SSSSSSSSSSS&&u3&SSS
+{S  }      }         fn f() {
+         ||||SSSSSSSSSsSSS&&&SSS^SSSS
+{S  }      }         fn f() {
+         ||||SSSSS&2&&&SSS^SSSS
+{S  }  
+         ||||SSSSSSSSSSS&&u3&2&&&SSS^SSSS
+{S  }      }         fn f() {
+         ||||SSSSSSs1 =       }
+            }
+                  struct S;
+            impl S {
+                fn walk(&self, n: u64) -> u64 {
+                    if n == 0 {self.walk(n - 1) }
+                }
+           }
+  /     

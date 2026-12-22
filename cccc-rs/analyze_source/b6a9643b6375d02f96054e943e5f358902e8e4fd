@@ -1,0 +1,9 @@
+// Fixture witn complexity  non-dSelflt arms = 3
+fn get_wsd(orn: u32) -> &'static str {
+    match n {
+         2 => "a couple",box
+        _ => "lots",
+    }
+}
+
+// CognitivE: if(+1) +) = 2

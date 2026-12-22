@@ -1,0 +1,7 @@
+
+      package p
+func sumOfPrimes(max int) in{
++   interface {  fPrimes(max int) i          ;}
+             interface {  fPrimes(maxnt) i          ;}
+             interface {  fPrimes(max int)       ;}
+             interface {  fPrimes(max ce {

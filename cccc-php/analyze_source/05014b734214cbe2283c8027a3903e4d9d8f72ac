@@ -1,6 +1,0 @@
-<?php
-       $items) {
-                 }
-              9  for ($; = 0; $i < ,,,,,,,,,m,,,,,,,        return self::fib($n - 2) + self::fib($n      }a);
-            }
-     

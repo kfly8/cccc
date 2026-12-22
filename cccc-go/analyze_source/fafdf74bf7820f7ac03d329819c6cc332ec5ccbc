@@ -1,0 +1,3 @@
+     package p
+       type C struct{}
+            func (c *C) nc(x in) int { return x + func(x int) int { return x (x   
