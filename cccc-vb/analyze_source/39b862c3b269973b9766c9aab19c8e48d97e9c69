@@ -1,0 +1,7 @@
+oo()
+       #If NET48 Then
+    SLog&&&&&&&&&&2, 3
+    <<      Foo()
+        #If NET24 Then
+    Sub N(a As     0  
+dIfl E ne     )

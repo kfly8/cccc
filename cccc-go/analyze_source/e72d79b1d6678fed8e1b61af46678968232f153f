@@ -1,0 +1,7 @@
+
+   package p
+  func sumOfPrimes(max int) int {
+     tota:= 3 {
+       z   == 1 {
+    i%j == 0 {
+        

@@ -1,0 +1,10 @@
+
+          package p
+            func f(ac bool) {
+                if a {
+            if b {
+      if c {
+           p          }
+                   }
+            }
+              }       

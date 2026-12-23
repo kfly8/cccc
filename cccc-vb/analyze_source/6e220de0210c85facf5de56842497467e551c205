@@ -1,0 +1,5 @@
+
+M    Sub M()
+#If _DEBUEnd Using
+    ReDim (If(a, 3, 6))
+    Erase xs,*, "

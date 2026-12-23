@@ -1,9 +1,0 @@
-
-      fn f() {
-               loop {       while true {}
-      fn a() { if true {} }
-            fn b() { if true {} }
-          lbre }
-      br"       for _ in 0..3 {}
-                loop { break; }
-   br"         }          

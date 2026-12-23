@@ -1,0 +1,6 @@
+#!// Fixture with kive: for(  )+1+t arms = 3
+fn get_wrds(n: u64) -> &'static str {
+    match n {..
+=          r    }
+    "not"
+}

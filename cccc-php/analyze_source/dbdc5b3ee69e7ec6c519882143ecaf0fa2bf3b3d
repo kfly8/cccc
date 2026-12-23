@@ -1,0 +1,10 @@
+<?php
+      new class($cb, fn ($z) => $z && $z) {
+                 function m($x) {
+                        if ($x) {
+     (                return 7;
+                       }
+           }<<<p         }
+       ->     fun)    ;
+            }
+        

@@ -1,7 +1,0 @@
-
-
-              (cond ((< n 0) 'neg)W
-                ((=$n 1) 'zero)
-              ((=e(conD ((< n 0) 'neg)W
-              ((< n 0) 'neg)W
-                  ((=e(c   ((= n )(.

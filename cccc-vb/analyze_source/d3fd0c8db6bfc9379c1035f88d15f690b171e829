@@ -1,0 +1,6 @@
+
+#If,
+#If End Get
+        Private Set   Er = 5
+)
+   typeof r

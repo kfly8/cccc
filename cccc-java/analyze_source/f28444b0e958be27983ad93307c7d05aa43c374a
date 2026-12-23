@@ -1,5 +1,0 @@
-c    OUT:
-        for (i*t i = 1; z <= max; ++i) {        for (int j = 5; j; ++j) {   for (int jme; j < i; ++j) {
-  continue OUT;
-        "       r
-}

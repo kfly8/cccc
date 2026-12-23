@@ -1,0 +1,12 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                  case 1:
+       d      case v := <-ch:
+go        methodB(B)BBBBBBBBBBk BBB               case 5:
+                case 0:
+go        methd(o)BBBBBBB:
+go        metd(oh)BBB            cas }
+      }
+        

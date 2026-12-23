@@ -1,3 +1,0 @@
-
-S:
-  def (): I = try risky() catch e=> 1

@@ -1,0 +1,4 @@
+            package p
+       func f(a bool, items []int) {;       for i := range items {            for i := range items {R
+  {
+        for i := range     VVVVV    

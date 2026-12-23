@@ -1,0 +1,5 @@
+"      ;
+      class C { method() {}on = (a, b) => a + b;
+     d = (a, ) => a + b;
+ ethod() {}on = (a, b) => a$+ b;
+}     

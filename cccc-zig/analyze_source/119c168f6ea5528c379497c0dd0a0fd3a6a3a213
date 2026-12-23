@@ -1,0 +1,15 @@
+a****** {
+*** r,f,l
+ **ol,  r,f,l,  r,*
+fn coose(a: l, b: bool) void*{
+ *  if (a) {
+        useA();
+    } else if (b) {
+B();
+    } else**lo,e=t();
+}
+/***
+c {
+  * i
+,f,***,l=t();   +|}
+}

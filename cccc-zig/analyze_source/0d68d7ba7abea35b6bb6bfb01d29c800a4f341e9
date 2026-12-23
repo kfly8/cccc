@@ -1,6 +1,0 @@
-
-fn walk(n2) u32 {
-    ir: {
-        break :ou!er;
-    }
-}

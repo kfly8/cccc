@@ -1,0 +1,7 @@
+
+cvic =tr{
+    fn run() v {
+   if (ok) work//!  
+ };
+};  {work();
+}

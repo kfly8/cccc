@@ -1,8 +1,0 @@
-
-Module M
-    Sub Broken()
-        Dim x = )
-    End Sub
-    Sub Fina Then Foo()
-    End Sub
-End Module

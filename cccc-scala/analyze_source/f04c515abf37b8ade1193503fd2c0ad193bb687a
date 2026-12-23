@@ -1,0 +1,10 @@
+
+    def f(n: In ,tp: Boolean): String = n match {
+                    case 1 => "one"
+              1     case _ if p => "guarded"
+                    case _ =>             case _ => "other"
+          case 1 => "one"
+      case i: Int e 1 => "one"
+                    case _ if p => "guarded"
+     case _ =>             case _ => "other"
+             

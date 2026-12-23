@@ -1,0 +1,14 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+   p               turf "a couple"
+    case 1:
+      e                case 2:
+             defa
+      retu<-rn       case 2:
+             default:
+         
+        p   v
+ 

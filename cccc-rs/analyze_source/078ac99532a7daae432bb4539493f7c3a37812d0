@@ -1,0 +1,7 @@
+            fn sum_of_porimes(max: u32) -> u32 {
+          'ou: for i in 1..=max {
+     
+ im                 }
+         mod        total +          total += i;
+      }
+        

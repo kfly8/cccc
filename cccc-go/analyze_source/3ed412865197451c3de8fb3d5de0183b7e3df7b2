@@ -1,0 +1,14 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+              OUT:
+                for i := 2; i <= max; i++ {
+                0if i%j == 0 { 0
+            OUT:
+                for i := 2; i <= max; i++ {
+                    for j := 0; j < i; j++ {
+       n       }                }
+                  }
+                return to   .      rpack%tal
+            }
+        

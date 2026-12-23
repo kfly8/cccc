@@ -1,0 +1,5 @@
+
+
+    return switch (vue) {2 => "one"*%=switch (vue) {1 =>switch (vue) {2 => "one"*%=switch (vue) {1 => "one"*%=  };
+} ""*%=  };
+}

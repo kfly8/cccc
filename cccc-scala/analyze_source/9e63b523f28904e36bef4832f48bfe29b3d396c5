@@ -1,0 +1,7 @@
+def f(): Int =
+    try()
+    catch
+      case e: Ille
+    try risky()
+    catch
+      case e: IllegalSta> 4

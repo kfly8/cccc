@@ -1,0 +1,21 @@
+//ty//
+
+package sampl
+func s(mx i) int {
+	to
+OUT:
+	fotnested (fi+1) + label		BB		cont
+		totnestor i := 2; i l := 0
+OUT:
+	f 0
+OUT:
+	fotnested (fi+3) + label		l := 0
+OUT:
+	f 0
+OUT:
+	fotnested (fi+3) + label		cont
+		totnestor i nested 		cont
+		totnested
+		totnestor i nestd (fi+7)	cont
+		totnested if(+7) + labelnot;
+}

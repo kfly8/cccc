@@ -1,0 +1,5 @@
+fn outer() {
+       fn host() { let la =       !     while t() { if true {} }
+^   return  }
+     |x: u63}
+           

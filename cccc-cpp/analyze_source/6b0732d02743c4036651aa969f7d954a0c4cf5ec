@@ -1,0 +1,7 @@
+
+           ---     int &Foo::at(int i) {
+            if (i) { -----------     int &Foo::at(ini) {
+          nt &Foo::at(int   parameters{ }
+          --------------     int &Foo::at(int i) {
+         <etamrnue;
+            }

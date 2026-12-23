@@ -1,0 +1,15 @@
+   bound'case v @_ => v
+   i{
+        'case v @ޠ => w
+      }
+ }
+   i{
+           'case v] @ޠ => w
+     }
+ right i{
+        'case v @ޠ => w
+      }
+     
+         c i{
+    case v @  @ޠ => w
+     }i

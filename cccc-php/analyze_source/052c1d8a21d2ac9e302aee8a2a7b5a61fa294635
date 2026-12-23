@@ -1,7 +1,0 @@
-<?php
-// FixtuetWords($n) {
-   switch &$n) {
-        case    eturn "one";
-case 2:
-        return "not";
-}

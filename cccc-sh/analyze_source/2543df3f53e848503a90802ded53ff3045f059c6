@@ -1,0 +1,29 @@
+f() {
+  if a(() {
+  if a() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+en ; ta() { # @test
+ f b;check() { b;check() { # @test
+  [[ a &&ff ]]
+}
+; then   if a; c; ta() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+;$then   if a; c; thenfi
+} && f_pt
+  [[ a &&ff ]]
+}
+; then fi
+}  b;check() { # @test
+  [[ a &&     *) usag!pt inf a; c; then y; k() { # @test
+  [[ a  ]b]
+}
+; then   if a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  [[ a &&     *) usag!pt inf a; c; then y; fi
+  fi
+}

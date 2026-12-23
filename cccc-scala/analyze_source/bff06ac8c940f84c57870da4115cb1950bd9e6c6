@@ -1,0 +1,18 @@
+
+          -  } {
+                               case _ if p => "guarded
+        "                case v @ _ => v
+        : Boolean): String = n match {
+                    case 1 => "one"
+                    case _ if p => "guarded"
+      
+        nt, pn match {
+                    case 1 => "one"
+                    case _ if p => "gua   (n: Int, p: 2Boolean): Strin        def: (f nInt, p: Boolean): String = n match {
+                    case 1 => "one"
+           case _ if p => "guarded"
+                 case _ => "other"
+               }
+     }
+            }
+           

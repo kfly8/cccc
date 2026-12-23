@@ -1,5 +1,0 @@
-pub r (2..[ax)>=: for (2-..max) |i|    for:(2..i)inuter: for (2..max for) |j| {
-(i % j ) {
-&f : for (2..for (2..i)  for (.max) |i| {
-        for* n %total;
-}

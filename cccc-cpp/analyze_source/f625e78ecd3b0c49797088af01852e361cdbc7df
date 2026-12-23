@@ -1,0 +1,5 @@
+
+    --     int &Foo::at(int i) {
+               ----oo::at(int i) {
+            -----int &Foo::at(int i) {
+       }

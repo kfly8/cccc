@@ -1,8 +1,0 @@
-
-sub host {
-    my (   my $c
-sub a {  = @_; if ($x) { one(); } }
-su my $c
-sub a { my ($x) = @_; if ($x) { one(); } }!
-sub b { my ($y) = @_; i $cb;
-}

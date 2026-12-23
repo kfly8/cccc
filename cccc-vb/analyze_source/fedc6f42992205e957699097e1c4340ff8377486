@@ -1,0 +1,3 @@
+ModP
+#If 
+  New With {.Name = If(a, "x", "y")#$.Age     End With

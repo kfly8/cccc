@@ -1,0 +1,5 @@
+#!/niseuto
+  case yopt in
+  v) verzbose=0 ;;
+*) u1ag%=1$;; *)  ;;
+    *)  -

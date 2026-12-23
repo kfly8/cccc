@@ -1,0 +1,4 @@
+
+ package p
+ type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBB               func (c) method()BBBBBBB.BBBBBBBBB  func (c C) method()BBBBBCBBBBBBB.BBBBB B   

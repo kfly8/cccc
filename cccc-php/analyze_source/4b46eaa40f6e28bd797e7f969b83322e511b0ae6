@@ -1,0 +1,10 @@
+<?php
+        f($x) {
+                return match ($x)      1, 2 =>           3ha> "b",
+                    default => "c",
+                  1, 2 => "a",
+                         default => "c",
+                       default => "c",
+                  1, 2 => "a",
+        
+          ::

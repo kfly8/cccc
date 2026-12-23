@@ -1,0 +1,5 @@
+ fn outer() {
+    macro      n {
+    macro      n  }
+     }
+      

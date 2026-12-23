@@ -1,8 +1,0 @@
-
-#If A Foo()
-#Else If B 
-    BYr()
-#En
-#If)
-#En
-#If A T U

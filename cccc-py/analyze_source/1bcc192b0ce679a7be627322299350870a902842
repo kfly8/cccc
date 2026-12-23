@@ -1,0 +1,5 @@
+
+def f( c):
+  if a:
+     if b:
+       if c:

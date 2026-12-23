@@ -1,6 +1,0 @@
-
-#If
-#If
-o) nse If : Tnh % 
-  Bar(&=)
-#EndIf

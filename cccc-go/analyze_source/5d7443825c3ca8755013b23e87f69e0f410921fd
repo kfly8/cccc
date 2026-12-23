@@ -1,0 +1,5 @@
+
+     package p
+            func importf(ch ch) {
+        select {
+          case v <-c  se       

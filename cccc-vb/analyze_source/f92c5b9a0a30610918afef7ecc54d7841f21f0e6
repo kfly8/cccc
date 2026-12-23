@@ -1,7 +1,0 @@
-
-Class C
-    Sub   En,
-#If DEBUG The.)
-  #     If(\
-  ()
-        On Error GoTo Handler

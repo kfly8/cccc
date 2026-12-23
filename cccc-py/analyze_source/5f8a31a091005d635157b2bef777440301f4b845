@@ -1,0 +1,4 @@
+ if a:
+    while a:
+    else:
+G

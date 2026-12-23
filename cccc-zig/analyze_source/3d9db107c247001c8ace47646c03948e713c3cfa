@@ -1,0 +1,11 @@
+
+comptime {2;
+ 2;{}
+Ao;-m;
+}
+
+comptime {2;
+comptime 2;{}
+Ao;-m;
+}
+ 

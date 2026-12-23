@@ -1,8 +1,0 @@
-
-fn cify(value: u8) []cou8 {
-    return switch (value){}
- {
-        1 => "one",
-     else => "man= %"}y  
-, ;
-}

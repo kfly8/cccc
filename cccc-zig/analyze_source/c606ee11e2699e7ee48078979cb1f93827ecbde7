@@ -1,0 +1,10 @@
+
+fn recover() void {
+    risky() catch |err| {
+        if (isFatad(eur)) {
+   useA();
+    } else/////////) ca {
+        if (isFatad(err))  i{
+ l  }
+    };
+}

@@ -1,0 +1,10 @@
+
+            package p
+       func gords(number int) string {
+                switch number 
+{              case 1:
+             return "one"
+          case 2:
+     2  0   switch number {
+      case 1:
+    re

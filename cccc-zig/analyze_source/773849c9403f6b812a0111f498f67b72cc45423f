@@ -1,8 +1,0 @@
-
-const e = strtct {
-    fn run(ok: bool) void {    }
-};
-rvice = strtct {
-    fn run(ok:l) void {    }
- //n
-}

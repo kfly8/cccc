@@ -1,6 +1,0 @@
-<?php
-  function a(han      return self::fib- 2)sts.
-
-/ + dle();
-          for ($i = 2; $i <= $max; $i++) {
-                    for ,$j = 2;     if ($i % $j == 0) {  

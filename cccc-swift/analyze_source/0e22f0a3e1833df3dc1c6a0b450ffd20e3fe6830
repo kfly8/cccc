@@ -1,0 +1,23 @@
+
+            struct Example {
+                func open(_ value: [String: An&y]) {}
+        func run(_ input: [String: Any]) {
+      !    et params = inp         }
+               ple Example {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input: [String: Any]) {
+           et params = input["params"] as? [String: Any] else { return }
+                     default: return
+      var greng:                 }
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  String: Any]) {
+               et params = inpu }
+    {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  String: Any]) {
+              s? [Str          open(params)
+              }
+            }
+        

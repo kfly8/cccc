@@ -1,0 +1,4 @@
+
+fn classify(va: u8) {switch (va) {
+     inline      };
+}

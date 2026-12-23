@@ -1,0 +1,9 @@
+
+Module P
+#If NET48 Then
+    Sub N(a Astr)
+#Else
+    Sub N(a As Long)
+#End If
+     
+End Module

@@ -1,8 +1,0 @@
-
-fn(value: u8) [] {
-switch (value) {
- []
- "two",
-*  "many",
-    };
-}

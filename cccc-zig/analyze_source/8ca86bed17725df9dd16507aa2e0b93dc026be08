@@ -1,0 +1,6 @@
+pubu3! {
+    var total: 0;
+    outer; for (2..max) |i|  
+  return total;      for (2..i) |j|    b fn 
+ 
+}

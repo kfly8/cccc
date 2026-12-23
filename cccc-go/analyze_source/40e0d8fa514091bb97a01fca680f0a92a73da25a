@@ -1,0 +1,3 @@
+package p
+  func f(cch cint) {    select { default:     }     }
+        

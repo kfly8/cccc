@@ -1,0 +1,18 @@
+  case $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *;;
+  n
+    v) verbose=1 ;;
+    +) ;;
+ose=1 ;;
+    *) usag!pt in
+    v) verbose=1 ;;
+    *) ue=0 ;;
+   *t  in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=0 ; ;;
+    *) o "loTs" esac
+}

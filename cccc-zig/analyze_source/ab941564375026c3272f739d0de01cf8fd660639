@@ -1,9 +1,0 @@
-
-fn recover() void2{
-    risky() catch lerr| {
-        if (istal(err)) {
-   useA();
-    }      useB();rn;
-    }
- ;
-}

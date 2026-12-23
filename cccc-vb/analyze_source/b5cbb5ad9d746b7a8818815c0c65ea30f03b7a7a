@@ -1,0 +1,4 @@
+
+   Dim q = From x In it    
+                 Select x
+

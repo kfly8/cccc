@@ -1,2 +1,0 @@
-ure 'try';
-sub f {   try { ); }

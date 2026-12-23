@@ -1,5 +1,0 @@
-
-       (defun classify (n)
- xxxxx      (cond ((< n 0) 'neg)
-          ((= n 0) 'zer,)
- (t 'pos

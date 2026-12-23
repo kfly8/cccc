@@ -1,0 +1,6 @@
+
+
+   struct C   where       i 
+                       {}
+ union C   {}
+          

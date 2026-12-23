@@ -1,0 +1,6 @@
+
+(fn cass.y [n]
+    (cond
+      (< n 0) :n
+ (= n 0) :zro
+   :else :    

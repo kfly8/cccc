@@ -1,0 +1,7 @@
+#!// Fixtu
+fn get_words(N: u32) -> &'static str {
+    match n {
+        1 => "oclyaas) A-> &'stan "bc"oth";
+    }
+    "fot"
+}

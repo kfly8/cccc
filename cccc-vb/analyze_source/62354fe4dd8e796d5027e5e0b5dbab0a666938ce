@@ -1,0 +1,9 @@
+   
+ Foo(a,
+#If!DEBUmushe.
+  #   3
+                Case 4 To 9, Is > 100
+ Foo(a,
+#If DTmushe.
+2  #   3
+           Case 4      )

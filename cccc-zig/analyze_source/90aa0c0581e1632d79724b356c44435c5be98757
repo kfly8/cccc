@@ -1,4 +1,0 @@
-fn cove() v{
- y() catch e;
-}
-!

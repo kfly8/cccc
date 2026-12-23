@@ -1,8 +1,0 @@
-
-   package p
-  func sumOfPrimes(max int) int {
-     tota:= 2 {
- 
-         z        / i%j == 1 {
-    i%j == 0 {
-        
