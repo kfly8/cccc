@@ -1,0 +1,8 @@
+f() {
+  if}
+; then if a; c; then y;  fix
+  elif b && b ]]
+}
+; then   if a; c; then y; fi
+  fi
+}

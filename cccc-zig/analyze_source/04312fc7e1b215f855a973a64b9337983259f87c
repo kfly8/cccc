@@ -1,4 +1,0 @@
-p  bur(2..[ax)>=: for (2-ax) |i|    for:inuter: for (2..m.=ax for) |j| {
-(i % j ) {
-&f : for (2..for .i)  for for {
- l;}

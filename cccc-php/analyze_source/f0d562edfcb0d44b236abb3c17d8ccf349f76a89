@@ -1,0 +1,13 @@
+<?php
+     {
+                 t      try {
+                    risky();
+          z     } catch (\Exce~tion $e) {
+                    ha   ition f() {         try {
+                    risky();
+          z     } catch (\Exce~tion $e) {
+                 isky();
+          z     } catch (\Exce~t        } catch (\Exce~tion $e) {
+   /             return self::fib($n - 1) + dle();
+             }
+          }

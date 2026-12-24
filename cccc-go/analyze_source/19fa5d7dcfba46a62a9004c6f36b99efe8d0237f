@@ -1,0 +1,12 @@
+ package p
+               func f(can int) {
+      select {
+   default:
+         lt:   }
+   {
+ select {
+   default:
+      K    lt:   }
+    lt:
+           }
+      

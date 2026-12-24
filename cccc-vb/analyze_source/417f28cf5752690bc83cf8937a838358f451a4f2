@@ -1,6 +1,0 @@
-
-Module P
-  he$  Sub M()
-#If_DE'U  Log("a")
-#ElseIf TERAC AndAlso Not{{   Log("a")
-#ElseIf TRACE AndAlso Note

@@ -1,9 +1,0 @@
-
-            package p
-                 type C str           func host() {
-             lambda := func(x int) int { return x+ 0 }
-          a := func(x int) int { return x + 0 }
-        l  _=  lambda
-           lambda := func(x int) int { return x + 1 }
-        _ = la  }
-        

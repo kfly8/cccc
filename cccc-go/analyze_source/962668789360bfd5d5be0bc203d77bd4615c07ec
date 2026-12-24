@@ -1,7 +1,0 @@
-
-            package p
-    type S stru     func (s S) walk(n int) int {
-     if n == 1  {
-      struct{}       _ }
-}
-        

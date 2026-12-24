@@ -1,0 +1,8 @@
+
+Interface Iul
+    Sub$M()
+#If _
+    Sub$M()
+#If _DEBUG hs EventHandler
+    Property Item1i As Integeren
+[ )

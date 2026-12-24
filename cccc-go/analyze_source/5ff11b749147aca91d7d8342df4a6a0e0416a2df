@@ -1,0 +1,27 @@
+
+        package p
+          func f(ch chan int) {
+                select {
+                       }
+   
+                select {
+                        }   }
+     func f(ch chan int) {
+                select {
+                       }
+   
+                select {
+                        }
+       select {
+                       }
+   
+                select {
+                        }   }
+     func f(ch chan int) {
+                select {
+                       }
+   
+                select {
+                        }
+    }
+         

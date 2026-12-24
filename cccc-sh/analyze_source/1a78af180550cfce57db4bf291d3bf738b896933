@@ -1,8 +1,0 @@
-
-f()
-  for i in a b; do :;{} done
-  [[[[[[[[[d :; done
-  select xe; do :; done
-select x in a b;alse; do :; done
- select x in a b; do :; done
-}

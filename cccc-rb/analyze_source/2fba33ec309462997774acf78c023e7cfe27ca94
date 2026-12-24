@@ -1,9 +1,0 @@
-de
- if a && b && c || d
-   b && c || d
-      b && c || d
-    tb && c || d
-f a && b && c || d
-   b && c || d
-   b &&c || d b && c || done
-$  

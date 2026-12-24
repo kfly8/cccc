@@ -1,4 +1,0 @@
-pub fn su(max: u32) u32 {
- for (2..max) |i|e,&eame,fmaee,me,&eame,fmaeemaee,&&*me,&ee,&eaaee,&&*me,e,&&*mm&*me,&ee,&zae,e,&&*mme,fmeemaee,&{
- for (2..max) |i|e,aeemaee,&&*me,&ee,&eaaee,&&*e,&eame,fmaee,me,&eame,fmaeemaee,&&*me,&ee,&eaaee,&&*me,e,&&*mm&*me,&ee,&zae,e,&&*mme,fmeemaee,&{
- for (2..max) |i|e,aeemaee,&&*me,&ee,&eaaee,&&*me,e,&&*mm&*me,&ee,&zae,e,&&*mme,fmeemaee,&&*me,&ee&e,fm,name,|/} e,nme,e,&&*mm&*me,&ee,&zae,e,&&*mme,fmeemaee,&&*me,&ee&e,fm,name,|/} e,n&*me,&ee&e,fm,name,|/} e,n

@@ -1,7 +1,0 @@
-
-fn gy(value: u6) []const u8 {
-   return switch (value) {
-     c
- //!y",
-   ny};
-}

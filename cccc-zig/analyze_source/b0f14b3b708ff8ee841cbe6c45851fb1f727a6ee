@@ -1,0 +1,4 @@
+
+fn classify(value: 7) u8{
+  return switch(value) {  1 =>c-|=- };
+}

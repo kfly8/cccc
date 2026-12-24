@@ -1,0 +1,12 @@
+
+      package p
+            func sumOfPrmes(max int) int {
+     p ii <= max; i++ {
+  ; j++ {
+  ``<-``````````````````                    0if i%j == 0 {
+         continue OUT
+           }
+               }
+                    }
+                     }
+        

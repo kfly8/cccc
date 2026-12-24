@@ -1,5 +1,0 @@
-
-get_wo {
-case $0 in
-    2) cho;; 3) esac
-}

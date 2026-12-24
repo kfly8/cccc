@@ -1,0 +1,12 @@
+
+      H   f = ->(x) UUUUUUU x{ && =h }  
+      0      f = ->(x) UUUUUUU{ x && x } v = ->(x) UUUUUUU{ x && x }
+     * f = ->(x) UUUUUUU{ x & }
+          f    ->(   ->(x) UUUUUUU{ x && }
+  t           f = ->(x) UUUUUUU{ x && x }?                f = ->(x) UUUUU x{ }
+      f = ->(;x) U{ 
+
+
+
+ x }
+     f = ->  UUU

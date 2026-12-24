@@ -1,0 +1,9 @@
+
+fn clsify(value: u6) []co{   return switch (value) {
+        2 => "one",
+        2 => "to",
+     2 => "two",
+        e^   2 => "one",
+             e^   2 => "o~e",
+    2   => y..};
+}

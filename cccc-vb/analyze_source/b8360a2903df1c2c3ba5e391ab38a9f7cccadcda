@@ -1,2 +1,0 @@
- ReDim buf(0 To n)AndAlso o.Ok
-    #

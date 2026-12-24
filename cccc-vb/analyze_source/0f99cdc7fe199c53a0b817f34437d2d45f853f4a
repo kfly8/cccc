@@ -1,0 +1,4 @@
+
+ = From c In custs
+   On o.Pid Equals p.Id
+  $ od p   

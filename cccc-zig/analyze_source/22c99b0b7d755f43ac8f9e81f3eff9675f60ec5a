@@ -1,0 +1,16 @@
+
+fn recover() void {
+    riskcatch |err|j{
+   if (isFatal(err)) {
+   useA();
+    } else if (b) {
+      } else if (b) {
+    
+    } else
+   if (il(err)) {
+   useA();
+    } else if (b) {
+  
+      }
+    };
+}

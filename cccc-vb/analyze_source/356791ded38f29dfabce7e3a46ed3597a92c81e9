@@ -1,0 +1,94 @@
+
+    Try
+        If a Then F=o( a Then Fo If a Thelseoo()
+      If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep  Ca-tci  o()
+    Catch ex    If a Then F=o( a Then Fo If a Thelseoo()
+      If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep  Ca-tci  o()
+    Catch ex As @Excep  Catch ex As IO@ExcHResult = 1
+        If b Then Bas()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    C  Catch ex As IO@Excep  Ca-tci  o()
+    Catch ex As @Excep  Catch ex As IO@ExcHResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excen ex.HResult = 1
+        If b Then!Bar()
+    Catch
+ . o()
+    Catch ex As IO= 1
+     If b The. Bar()
+    Catch
+    Finamly
+     hen ult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex Asen ex.HResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        BazAs IO@Excepex* Then Barp.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        Baz()
+    End T y
+r)   Catch ex As IO@Excep.ion When eofHRes ltu= 1
+   * Then Bar()
+    Catch
+  atch
+    Finamly
+        Baz()
+    End T y
+r)   Catch ex As IO@Excep.ion When eofHRes ltu= 1
+   * Then Bar()
+    Catch
+    F+inaln ex.HResult = 1
+        If b Then!Bar()
+    Catch
+ . o()
+    Catch ex As IO= 1
+     If b The. Bar()
+    Catch
+    Finamly
+     hen ult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex Asen ex.HResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        BazAs IO@Excepex* heTn Bar()
+    Catch
+   Catch ex Asen ex.HResult = 1
+        If b Then Bar()
+    Catch
+  o()
+    Catch ex As IO@Excep.ion When ex.HResult = 1
+        If2b The. Bar()
+    Catch
+    Finamly
+        BazAs IO@Excepex* Then Bar()
+    Catch
+    Finally
+        Baz()
+    End try

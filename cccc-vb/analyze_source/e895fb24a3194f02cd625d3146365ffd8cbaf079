@@ -1,9 +1,0 @@
-
-Mo^=dule M
-  `  Fu N:(a As Long)
-#Else
-    Sub N(a As Short)
-#End If
-        Fnd , )
-#End If
-        FEnd Module

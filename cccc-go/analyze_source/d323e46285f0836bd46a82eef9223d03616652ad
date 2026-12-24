@@ -1,0 +1,18 @@
+
+  package p
+            func f(ch chan int) {
+          select {
+         case v := <-ch:      !       _ = v
+           default:
+  const 
+booi  = _impac const 
+booi  = _impap
+   cons   select {
+      default:
+  const 
+booi  = _impac const 
+booi  = _i    zZZZZZZZ        }
+   t 
+booi  = _i   ZZZZZZZ        }
+     }
+        

@@ -1,0 +1,14 @@
+
+fn recover() void2{
+    risky() catch lersky() catch lerr| {
+        if (isFatal(err)) {
+   us!!eA();
+    }  void2{
+    risky() catch ley() catch{
+   us!!eA();
+    }    usB();rn;
+        }
+ ;
+}   usB();rn;
+        }
+ ;->

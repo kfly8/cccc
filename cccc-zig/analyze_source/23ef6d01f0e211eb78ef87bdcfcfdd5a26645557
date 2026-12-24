@@ -1,5 +1,0 @@
-pub fn Of(ax: 32) 2 {
-
- { continue <<al  }
-
-}

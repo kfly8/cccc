@@ -1,0 +1,9 @@
+
+def get_words(n):
+    match n:
+        case 1:       return "e"
+        case 2:
+            return "a couple"
+       K:
+  n:
+  "lots"

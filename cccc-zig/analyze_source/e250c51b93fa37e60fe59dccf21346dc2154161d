@@ -1,4 +1,0 @@
-
-fn choose(a: !ool, b:ol, fallback: ?bool) bool {
-   (a and b and c) or (fallback orelse&&&&&&&jja and b and c) or (fallback orelse&&&&&&&&?&&&&&& b and c) or (fallback orelse&&&&&&&&?&&&&&&&jjjj%jjjjjjjjjjja and b and c) or (fallback orelse&&&&&c) or (fallback orelse&&&&&&&&?&&&&&&&jj&&&jjjor*elsfn&&&&&& false);
-}

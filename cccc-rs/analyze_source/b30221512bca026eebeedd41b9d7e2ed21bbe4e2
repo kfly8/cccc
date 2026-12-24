@@ -1,0 +1,9 @@
+
+            fn a() {  
+            fn f() {
+                   for _ in 0..       for _ in 0..3 {}
+        .       fnop { break ; }     
+     }
+    loop { break; }
+            }
+              

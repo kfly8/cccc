@@ -1,0 +1,76 @@
+
+fn recover() void {
+     risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////////////'/////// catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///////// if ( risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////lse/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////////////'/////// catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////////////'/////// catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///////// if ( risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////lse/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else/////////////'/////// catch |err| {
+        ifelse///////// if ( risky() catch |err| {
+       ////////-//@"risky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   us useA();
+    } else///////// if ( risky() catch |err| {
+       ////////-//@"risky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } e0lse///////////////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///////// if (b) {
+ i{
+ l  }
+    };
+}

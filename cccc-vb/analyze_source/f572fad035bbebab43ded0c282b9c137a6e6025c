@@ -1,1 +1,0 @@
- $"{If(c, static ?and {{If}} {a?.b,4:N2}"

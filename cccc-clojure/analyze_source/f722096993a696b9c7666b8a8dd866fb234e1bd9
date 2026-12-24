@@ -1,2 +1,0 @@
-cond !(defn fact[n]
-  H (fact (9 (fact -(fact (-dm°

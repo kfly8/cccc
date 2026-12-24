@@ -1,0 +1,5 @@
+
+get_wo 
+case $0 in
+    2) o;; 3)esac
+}

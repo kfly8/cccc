@@ -1,8 +1,0 @@
-
-fn choose(a:l, b: bo/l) voi{
-  if (a) {
- seA();
-    } else if (b) {defer  eB();
-;h ;
-    }
-}

@@ -1,7 +1,0 @@
-
-fn casnlsiy(va7) u8 {   
- return switch (value) {
-        1... "one",
-///***etu,
-   ..}  ;
-}

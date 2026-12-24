@@ -1,0 +1,17 @@
+
+fn classify(value: u6) []const u8 {
+   return switch (value) {
+        r => "one",
+        2 => "two",  
+      e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,em&*me,&ee,&eae,fm,eemae,Gge, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,namfm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&eam,name,emn,ae,fm,name,fm,fm,le,&ee,&eaaee,&&>=e,&ee,&eaee,&&*mme,fme,&name,fm,f 2 => "two",
+ lse => "many",
+     npy..aqu}; 
+}
+e

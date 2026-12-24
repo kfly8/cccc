@@ -1,0 +1,18 @@
+// Fitests.
+
+// niognitivems = 3
+fn get_words(n: u32) -> &'static &str {
+    match n {
+        1 => "one",
+        2 => "a couple",
+        _ => "lots",
+    }
+}
+
+// Cognitive: if(+0) + &&lom'|#c: base u321 +  Cognitivems = 3
+fn get_words(n: u32) -> &'static &str {
+    match na && b {
+   :f!     return "both";
+    }
+    "not"
+}

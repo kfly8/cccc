@@ -1,5 +1,0 @@
-
-Mode P
-#If NET48 TF Error GoTo -
-           On Error GoTo -
-'   e

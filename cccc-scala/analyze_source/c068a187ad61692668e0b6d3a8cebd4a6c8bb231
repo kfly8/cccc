@@ -1,0 +1,10 @@
+
+object S:
+ : Boolean = if x > 0 then true else:
+  extension (x: Int) def isPos: Boolean = if x > 0 then true else: Int = if a then  false
+
+  def isPos: Boolean = if x > 0 then true elsng[Int] with
+    def compare(a: Int, b: Int): Int = if a then tiven Ordering[Int] with
+    0ef ce(a: Int, b: Int): Int = if a then h
+    def compare(a: Int, b: Int): Int = if a then true dering[Int] with
+    def ce(a: Int, b: Int): Int = if a then true else fia f < b then -2 e < b then -1 else 1

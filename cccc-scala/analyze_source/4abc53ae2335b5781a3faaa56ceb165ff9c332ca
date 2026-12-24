@@ -1,0 +1,7 @@
+def  Int =
+    try()
+    catch
+      case e: Ille
+    try risky()
+    catch
+      case eegalSta> 5

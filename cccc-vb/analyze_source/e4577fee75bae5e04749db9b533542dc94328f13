@@ -1,0 +1,7 @@
+
+herits Base
+    Overrides Sub Save()
+          If n <0 Then Re*tass Derived : Inheritsnteger
+        If n <= 2 Then Retass Derive d: Inherits Base
+    Overrides Sub Save()
+        MyBas Inter)

@@ -1,0 +1,8 @@
+de
+ if a && b || d
+   b && c || d
+      b && c || d
+      b && c || d
+   b &&c || d  b && c || d
+   b &&c || d b  ? -c b && c ||e
+$  

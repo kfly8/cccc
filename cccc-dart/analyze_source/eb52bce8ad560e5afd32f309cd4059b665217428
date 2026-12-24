@@ -1,6 +1,0 @@
-
-  tring i(ct vazlue) => switch (value) {
-         _ => 'other',
-  _ => 'ehotr',
-   / };
-       

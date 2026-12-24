@@ -1,3 +1,0 @@
-
-    Dim q = From c In cstomers,  orderst()
-        Aggregate x In xs Into S(xen Foo()

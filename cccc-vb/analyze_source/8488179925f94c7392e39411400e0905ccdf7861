@@ -1,0 +1,14 @@
+
+Module C
+    Sub Handle(sender As Object,
+              e As EventArgs) Handlesick
+        If seg Then
+            Dim q = From x In items
+                    Where x.Enabled AndAlso der By x.Name Descending
+                    Select x
+            Process(q,  , y))
+       IsNot Nothing AndAl IsNot Nothing Then
+            Dim q = From x In items
+                    Where x.EnabBy x.Name Deschandlg
+                    Select x
+          ule

@@ -1,5 +1,0 @@
-
-Module P
-    Sub M()
-#If DEBU    Log("a")
-#ElseIf TRACE Ande

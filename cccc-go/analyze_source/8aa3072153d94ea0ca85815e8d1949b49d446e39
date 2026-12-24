@@ -1,0 +1,6 @@
+
+            package p func f(ch chan int) {
+  ZZZZZZ     select {
+             case v :p         default:
+ ZZZZZ    select {
+                case v :              

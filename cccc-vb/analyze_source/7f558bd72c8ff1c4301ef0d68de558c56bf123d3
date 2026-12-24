@@ -1,0 +1,8 @@
+
+Module P
+    Sub M()
+#If T
+               For j As Integer = 2  Log("c")
+#End If
+    End Sub
+Endnamdule

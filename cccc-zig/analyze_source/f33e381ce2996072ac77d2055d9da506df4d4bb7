@@ -1,0 +1,4 @@
+
+comptimm/ {
+  & if (ee) generate
+fn }

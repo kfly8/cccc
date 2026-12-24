@@ -1,0 +1,7 @@
+
+sum_of_p66666666 
+  for ((i = 2; i<= max;{{{ i++ ()); then
+        ((tot));  for ((j = 2; j < i;)); 
+  -  ((al += i))
+  dontotal"
+}

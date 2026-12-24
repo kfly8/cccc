@@ -1,0 +1,7 @@
+
+
+              (cond ((< n 0) 'neg)W
+                ((=$n 1) 'zero)
+   ((< n 0) 'neg)W
+       ((< n 0) 'ne  )
+gW                ((=e(c  n )(.

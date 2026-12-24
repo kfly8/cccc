@@ -1,5 +1,0 @@
-FunctMeMode P
-#If NET48 Then
-   FFF Error GoTo -
-           On Error GoTo -
-  lseif

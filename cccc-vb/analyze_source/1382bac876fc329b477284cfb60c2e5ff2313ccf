@@ -1,0 +1,6 @@
+
+Modulule
+#If NofET48 TheEnd nd
+#If ; Property
+    Public Shared Operator +
+(

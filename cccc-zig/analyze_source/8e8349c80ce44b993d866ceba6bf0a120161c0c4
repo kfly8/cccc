@@ -1,0 +1,30 @@
+a********
+comptime {
+  * 
+*ol,   r,f,l
+ **l
++ *******
+comptime {
+  * i
+*ol,   r,f,l
+ *** k,f *** k,f,l
+ ***align(e ) *alig ,l
+
++ *******
+comptime {
+  * i
+*ol,   r,f,l
+ *** k,f *** k,f,l
+ ***align(e ) *alig ,l
+ ***align(e ) *alig * i
+*ol,  
+ *o,e=t();
+}
+ ***align(e ) *alig * i
+*ol,  
+ *o,e=t();
+}
+:** r,f,l
+ **l,  r,f,l**=t();
+}
+:

@@ -1,9 +1,0 @@
-
-   package p
-    func getWords(number int) szrng {
-      switch number {
-                case 2:
-     return "one"
-    case 4:
-       tu case 1:
-   

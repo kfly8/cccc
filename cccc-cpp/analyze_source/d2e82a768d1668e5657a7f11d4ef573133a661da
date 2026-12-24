@@ -1,0 +1,5 @@
+{
+    +rn x ?    Stack() : top_(1) |Stack() {}
+
+ _(0) ne;
+          

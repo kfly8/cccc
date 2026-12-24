@@ -1,5 +1,0 @@
-<?php
-            functio fib($n - 1) + self::fi<?php
-            esl   , return sfib($n - 1) + self::fi<?php
-  }
-       

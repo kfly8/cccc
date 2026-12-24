@@ -1,8 +1,0 @@
-or (tar) {
-      if (i % j == 0) {
-        continue outer;
-      }
-   }
-l += i;
- }
-

@@ -1,6 +1,0 @@
-
-Mode P
-#If NET48 Then
-   FFF Erro
-           On Error GoTo -
-    e
