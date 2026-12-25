@@ -1,6 +1,0 @@
-
-fn clay(value: u8) {
- switch (value) {
-       1 => "oe",    "many",
-k  };
-}

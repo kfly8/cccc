@@ -1,0 +1,9 @@
+
+            fn f() {
+         |v||||000e0000000000000000007bbbbbbbbbbbbbbbbbbbbbbbb
+            fn f() {
+     0   |v||||||Self|ogn|||111111111 |v|||||||ogn||||||||||_|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbogn|||||||||e|||||||||||||111n111||000000000000000000e000
+ U c"\
+
+ \x0007bbbbbb|||||
+||||||||||00000000000000000e0000000000000000007bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|||||000000000000||||||||_||ed00005bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb||||||(/*ERROR*/)||||||||||||||

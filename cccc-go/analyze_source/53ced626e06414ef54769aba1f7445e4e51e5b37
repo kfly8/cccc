@@ -1,7 +1,0 @@
-
-  package p
-    func tWords(number int) string {
-      switch number {      case 0:
-          {
- gor       }
-        

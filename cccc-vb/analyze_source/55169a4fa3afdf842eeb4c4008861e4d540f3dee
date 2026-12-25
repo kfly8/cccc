@@ -1,0 +1,7 @@
+
+Module  <<=
+#If  P
+    Sub <<=
+#If _DEBUor
+    Public Custom Event 
+##

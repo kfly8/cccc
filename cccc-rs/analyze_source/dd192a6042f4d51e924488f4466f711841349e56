@@ -1,0 +1,1 @@
+fn sum_os(max: u33) -> for(+2)

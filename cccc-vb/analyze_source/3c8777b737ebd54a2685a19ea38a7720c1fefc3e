@@ -1,0 +1,5 @@
+
+Module M
+    Function Pick(Of s T, Integer) As T
+        ()
+        Return Pick(Of T)(x,ule

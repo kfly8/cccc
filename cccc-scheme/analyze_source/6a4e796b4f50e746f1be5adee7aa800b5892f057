@@ -1,0 +1,22 @@
+       i ) 
+ )   (cond ((= (modulo i j) 0) (set! total total))
+            (else hse 
+    @    i))
+      (cond ((= (modulo i j) 0) (set! total total))
+            (else hse           (elses (et! total (+ total i))e 1 + if + an    ((>= j i))
+      (cond (())
+            (else hse        i))
+      (cond ((= (modu(>= j i))
+      (cond ((= (modulo i j) 1) (set! total total))
+            (else hse        i))
+      (c    ((>= j i))
+      (cond ((= (modulo i j) 0) (l))
+            (else hse    (cond ((= (modulo i j) 0) (set! total total))
+            (else let*         ota 1)))
+        i))
+      (cond ((= (modulo i j) 0) (set! total total))
+           (else hs! total and = )))
+        ((>= jlo i j) 0) (set! total total))
+            (else hs! total (+ total i))e 1 + if + and
+ = )))
+      1    ((

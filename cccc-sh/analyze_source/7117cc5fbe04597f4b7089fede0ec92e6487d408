@@ -1,0 +1,6 @@
+f() {
+ while a; do
+  while b; do 
+  done
+  done
+}

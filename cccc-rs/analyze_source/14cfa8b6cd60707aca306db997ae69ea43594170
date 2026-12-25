@@ -1,0 +1,28 @@
+
+    extern{
+     
+   fn f() {
+   
+    extern{
+     
+         fn f() {    extern{
+     
+   fn f() {
+   
+    extern{
+     
+         fn f() {
+         ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+               ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+          
+         ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+       ,         ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+          

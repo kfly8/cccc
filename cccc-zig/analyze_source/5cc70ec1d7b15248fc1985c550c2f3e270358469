@@ -1,0 +1,12 @@
+
+comptime {2;
+comptime {1;
+}
+
+comptime {2
+ ;
+ }{}
+
+ 2;
+}
+ OO

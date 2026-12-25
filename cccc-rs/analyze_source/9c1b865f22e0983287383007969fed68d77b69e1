@@ -1,7 +1,0 @@
-
-            fn geu_words(number: u33) -> &'static str {
-  
-      fn a() { if!true {} }
-         fn a() { if!true {} }
-            fn b() { if true {} }
-                    match num=>   }

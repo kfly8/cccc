@@ -1,1 +1,0 @@
-l(map {  ? 1 : 0 } @xl) if $a;(map { $_ ? 1 : 0} @xl) if $a;

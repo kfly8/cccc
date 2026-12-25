@@ -1,0 +1,7 @@
+
+
+        const add =a + b;
+            class C { method() {} get x() { return 2; } }
+           (a, b) => a + b;
+     class C { method() {} get x(){} };
+        

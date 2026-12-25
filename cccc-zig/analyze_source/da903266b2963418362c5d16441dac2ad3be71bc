@@ -1,0 +1,7 @@
+
+fn(value:8) []const u8 {
+    return switch (value) {
+z,"two",       Y, lse => "ma1ny","one","two",
+       Y, lse => "many",
+    };
+}

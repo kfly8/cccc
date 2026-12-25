@@ -1,0 +1,13 @@
+
+Modu11e P
+    Sub M()
+#If _DEBUG Then
+        Log  P
+    Sub M()
+#If _DEBUG Then;
+     $  Log("a")
+#E000000000000000000000000else00eturn000000000000081rn00000000000008198552921648689608+11111111111le ub M()
+#If _DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlso ng
+98552#I

@@ -1,2 +1,0 @@
-def fib(nInt =
-      if (n < 0) n el fib(n - fib(2 n) ;

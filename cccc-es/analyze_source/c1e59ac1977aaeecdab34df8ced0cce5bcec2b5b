@@ -1,0 +1,14 @@
+)< n     ret
+ n       n
+ r       n      throw n
+   ret
+ n    ret
+ n  throw n
+   ret
+ n   n
+  n
+ r       n      throw n
+   ret
+$ n   n
+ r       n      throw n
+ r    u>  

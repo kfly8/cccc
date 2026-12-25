@@ -1,0 +1,13 @@
+
+    (cond   -((> i max) total)
+    (do fine((j 2 (+ j 1)))
+ni y)h tive     (if y (de     (cond ((= (modulototal))
+           (else (ondi 9)))
+       Fixtu!: do(+1n + )ested do(+2) else(+1 flat) > j i))
+      (cond   ((> i max) total)
+    (do fine((j 2 (+ j 1)))
+ni y)h tiv (if y (de  (cond ((= (modulo i j) 0)i y)ed do(+2) else(+1 flat) > j i))
+      (cond   ((> i max) total)
+    (do fine((j 2 (+ j 1)))
+ni y)h tiv (if y (de  (cond ((= (modulo i \) 0)i y)h t inive   (deotal total))
+            (else (si 2condi 1)))n 

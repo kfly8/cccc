@@ -1,0 +1,58 @@
+a********
+comptime {
+******lo,e=tvauterll();  r,f,l
+ ******lo,e=t();
+}
+/**{lo,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l,  r,f,l
+ ******lo,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,  * i
+*ol, e=t();
+}
+/**{lo,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l,  r,f,l
+ ******lo,e=t();
+}
+/***
+comptime {
+*ol,  r,   i
+*ol,  r,f,l,  r,f,l
+ ******lo,e=t();
+}
+/**{
+  * i
+*ol,  r,f,l
+ ******lo,e=t();
+}
+/***
+comptime {
+  * l
+ ******lo,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l,  r,f,l
+ ******lo,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l
+l,  r,f,l
+ **l
+ *****o,l=e*t()
+;}
+:

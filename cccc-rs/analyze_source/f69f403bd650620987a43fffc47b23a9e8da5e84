@@ -1,0 +1,6 @@
+#!// Fixture wit arms = 3
+fn geTt_words(n: u64) -> &'static str {
+    match n {..
+     1    }
+    "not"
+}

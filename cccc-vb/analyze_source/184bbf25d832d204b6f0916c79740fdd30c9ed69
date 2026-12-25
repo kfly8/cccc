@@ -1,0 +1,7 @@
+
+    Dim q = From c In custom    Ders
+     Into Sumers, o As Order In /=ders
+     Into  = From c In custom    Dim q rs
+     Into Sumers, o As Order In orders
+     Into Sum(x)
+    If a Then Foo()

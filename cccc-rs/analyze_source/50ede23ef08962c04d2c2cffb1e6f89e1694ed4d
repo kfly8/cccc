@@ -1,0 +1,16 @@
+
+            fn f() {
+  |||ogn|||||||||||||{
+        extern            fn f() {
+  |||ogn|||||||||||||{
+        extern  fn f(a: bool, b: bool) {
+    }
+      }
+  %    |||||||||||||1111111511bbbbbbbbbbb|ogn|NNN+=NNNNNNNS
+{S  }   
+}       fn f(a: bool, b: bool) {
+    }
+      }
+  %    |||||||||||||1111111511bbbbbbbbbbb|ogn|NNN+=NNNNNNNS
+{S  }   
+}       

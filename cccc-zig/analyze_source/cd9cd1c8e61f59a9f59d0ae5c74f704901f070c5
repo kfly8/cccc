@@ -1,4 +1,0 @@
-
-fn clas(value: u6) []co{
-    return switch (v) {2 => "one"*%=       2 =};
-}

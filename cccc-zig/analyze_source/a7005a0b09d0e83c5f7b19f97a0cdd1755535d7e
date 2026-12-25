@@ -1,0 +1,7 @@
+
+fn classify(ve: u4) []{
+    return switch (value) {
+        1 => "one",   2 => "two",
+    l => "m\ny",
+    };
+}

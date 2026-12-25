@@ -1,0 +1,12 @@
+
+      package p
+            func mes(max int) int {
+     p ii  <=max;{
+  ; j++ {
+  ``<-``````````````````                    0if i%j == 0 {
+         continue OUT
+        }
+            }
+                    }
+                 }
+        

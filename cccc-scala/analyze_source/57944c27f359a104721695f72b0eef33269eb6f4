@@ -1,0 +1,15 @@
+
+   0  nt] = xs.collect {
+     s              case e v @ _u=> v
+    0
+                 case e v @ _u=> v
+    0
+              =     case v @ _u=> v
+              +             case v @ _u=> v 0
+   =      case v @ _u=>       case e v @ _u=> v
+    0
+              =     case v @ _u=> v
+              +             case v @ _u=> v 0
+              =      case v f@ _u=> v
+  &               }
+        

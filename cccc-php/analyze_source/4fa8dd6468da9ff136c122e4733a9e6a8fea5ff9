@@ -1,0 +1,13 @@
+<?php
+        f($x) {
+                return match (       default => "c",
+      
+                    3 => "b",           default => "c",
+             1, 2 => "a",
+              1, 2 => "a",
+                   3ha> "b",
+          default => "c",       default => "c",
+                };
+      }
+        tems as  LE}
+        

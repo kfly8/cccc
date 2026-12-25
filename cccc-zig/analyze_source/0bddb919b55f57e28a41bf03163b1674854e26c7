@@ -1,0 +1,13 @@
+
+fn recover() void {
+    ricky() catch |e|rr {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//risky(e {
+        if (isFatad(err)) {
+   useA();
+    } else/////////// {
+ i{
+ l  }
+    };
+}

@@ -1,0 +1,41 @@
+
+      If a      Bar()
+    Else
+       
+#   Baz()
+    End If
+    If a = 5 /hen Foo() Else    ElseIf a < 0 Thon
+      If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        
+MBaz()
+    End If
+    If a = 5 /hen Foo() Else !    Bar()
+    Else
+        Baz()
+    End I Then
+        Bar()
+    Else
+        Baz()
+   End If
+    If a = 5 /hen Foo() Else    ElseIf a < 0 Then
+      If a > 0 Then
+        Foo()
+    ElseIf a < 0 Then
+        Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 /hen Foo() Else      Bar()
+    Else
+        Baz()
+    End If
+    If a = 8 Then Foo() Else Bar()    Bar()
+    Else
+        Baz()
+    End If
+    If a = 5 Then Foo() EEnd If
+    If a = 5 /hen Foo() Else    E

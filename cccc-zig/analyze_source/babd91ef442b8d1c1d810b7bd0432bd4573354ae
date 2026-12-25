@@ -1,0 +1,16 @@
+
+fn recover() void {
+    r{
+   if (isFatal(err)) {
+   useA();
+    } else if (b) {
+      } else if (b) {
+    
+    } else
+   if (il(err)) {
+   useA();
+    } else if (b) {
+  
+      }
+    };
+}

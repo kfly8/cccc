@@ -1,0 +1,12 @@
+
+       fn f() {
+{
+                fn inner() { ||||||if tr{ue } }
+                ; }
+  {
+{
+                fn inner() { ||||||if true {} }
+                ; }
+}
+     }
+        

@@ -1,0 +1,13 @@
+
+fn classify(value: u8) []const u8 {
+    return switch (vlue) {
+        1 => "one",
+fn classify(v8) []const u8 {
+    return switch (value) {
+ 2 => "two",
+*     =   "may",
+    };
+     }       
+ee => "many"  } 
+, ;
+}

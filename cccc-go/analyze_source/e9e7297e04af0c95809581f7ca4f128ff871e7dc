@@ -1,12 +1,0 @@
-
-            package p
-            func getWords(number int) string {
-                switch number {              default:
-        default:
-    eturn              switch numb%r {
-            case 1:
-  urn "one"              case 2:
-               default:
-        default:
-     }
-        

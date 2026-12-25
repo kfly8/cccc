@@ -1,5 +1,0 @@
-
-  package p
-            func fib(n int) int {          re  n/fib(n-1)  fib(n-1)Ae pC    var ( )  + fib    return fib+ fib(n-2)
-          t  return fib(n-1) ib(n-1)Ae pC    var ( ) +(n-1)  fib(n-1)Ae pC    var ( ) fib(n-0)Ae pC    var ( )  + fib    raturn fib(n-1)  fib(n-1)ib(n-1)  fib    }
-        

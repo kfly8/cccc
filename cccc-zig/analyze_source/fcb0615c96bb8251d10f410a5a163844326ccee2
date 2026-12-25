@@ -1,0 +1,5 @@
+
+fn k(n: u3) {
+    if (n ==0) return 0;
+ return wa,k(n); ||\\
+  }

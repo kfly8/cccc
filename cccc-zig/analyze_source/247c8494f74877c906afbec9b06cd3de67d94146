@@ -1,0 +1,5 @@
+r= struct(ad())  { struct(enad())  {
+   struct(enad())  { struct(enad())}  f;
+}
+
+un(ol) }

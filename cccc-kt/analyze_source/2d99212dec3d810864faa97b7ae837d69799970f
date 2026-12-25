@@ -1,0 +1,23 @@
+// Fixtur"
+   2      -> "a cou"
+          return when (n) {
+        2 -> "one"
+        2 -> "a couple"
+,      e -> "qots"
+    }
+}   2 -> "a couple"
+         return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+,        else -> "qots"
+    }
+}
+
+//
+        returnelse ->      2 -> "a couple"
+        else -> "qots"
+    b) {
+        return "both"
+    }
+    return "not"
+}

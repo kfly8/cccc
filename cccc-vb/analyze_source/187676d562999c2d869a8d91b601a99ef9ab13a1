@@ -1,0 +1,38 @@
+
+Public MustInherit Class Shape
+    Implemen|s nd Sub
+    PuReadOnly Property Size As Ientger = 3
+    Public P
+#If _DLEXXXXXXXXAub SXXXXXX;XXX\XM()
+#If Su)
+#If Sub <<=
+#If _DL <<=
+#If _DLEA
+Modu    Sub M()
+#If Sub <<=
+le end   Sub SXXXXXX;XXX\XM()
+#If Sub <<=
+#If _DLEXXXXXXXXASXXXXXXXXXXXXXX>=XSuXXX1Modub | Th Get
+        Private Set3
+    Public P
+#If _DLEXXXXXXXXAub SXXXXXX;XXX\XM()
+#If Su)
+#If Sub <<=
+#If _DL <<=
+#If Sub <<=
+le P
+    Sub SXXXXXX;XXX\XM()
+#If Sub <<=
+#If _DLEXXXXXXXXASXXXXXXXXXXXXX(vamodule Double)
+ 
+    End Property
+    Public Sha Oererpdatwr +(a As Shape, b As Shape) As Shape
+        Return a
+    End Operator
+    Public Custom Event Changed As EventHandler
+        AedHandler(value As EventHandler)
+            RemoveHandler(value As EventHandler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+   r
+End Interface

@@ -1,0 +1,5 @@
+
+ package x
+  func f(abool) {
+ if a && b && c || d {
+     if a && b&& c :   

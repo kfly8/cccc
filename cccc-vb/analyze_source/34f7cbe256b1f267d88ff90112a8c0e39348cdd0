@@ -1,4 +1,0 @@
-
- = From c In customer A orders
-   On o.Pid Equals p.Id
-  $ od p   

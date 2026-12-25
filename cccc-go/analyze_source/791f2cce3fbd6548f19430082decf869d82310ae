@@ -1,0 +1,6 @@
+ package p
+  func sumOfPrimes(maxint) int {
+ 3 {
+1 {
+    i%j == 0 {
+        

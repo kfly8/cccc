@@ -1,0 +1,11 @@
+
+      case vt i{'case v @ _ => v!   }
+     @ _ i{
+           'case v @ _ => w
+     }
+     @ _ => 
+      {  .      case v @ _ => v
+ 
+        => 6
+     }
+     @ _ => v   i 

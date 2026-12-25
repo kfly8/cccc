@@ -1,3 +1,0 @@
-
-S:
-  def (): I = try s() catch e=> 1

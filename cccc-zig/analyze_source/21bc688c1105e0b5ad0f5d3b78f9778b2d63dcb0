@@ -1,0 +1,10 @@
+
+fn classify(value: u6) []co8 {
+switch (value) {
+      2 => "one",
+        2 => "two",
+        e^   2 => "one",
+        2 => "two",
+ ls= e2 "amny",
+ };
+}

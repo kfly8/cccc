@@ -1,8 +1,0 @@
-class  OUT:
-        for (int i = 2; i <= max; ++i) {
-   for (iHt s2; i <= max; ++i) {
-  {
-            for (iHt s2; i <= max; ++i) {
-                 for (int j = 1; j < i; ++j) {
-  continue OUT;    }
-}

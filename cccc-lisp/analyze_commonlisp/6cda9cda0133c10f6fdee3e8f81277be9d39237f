@@ -1,0 +1,26 @@
+~
+  n 
+ (ca es,,` car #? C #? C  car #? C #? C 
+  )
+  ,`,, ,,` car #? C #? C d)
+  )0 se    #? d) #? #? (decf    se    
+'`       mapacr #? d)
+   (ca ,,` ,,` car #? C #? C d)
+  ) se    
+'`       mapcar # r #? C #? C d)
+  )
+  ,`,,    
+'   #? C d)
+  ) se    
+#?   #      se    
+'`  dec     #? C #? C 
+  )
+  ,`,, ,,` car #? C #? C d)
+  )0 se    #? d) #? #? (decf    se    
+'`       mapacr #? d)
+   car #? C #? C 
+  )
+  ,`,, ,,` car #? C #? C d)
+  )0 se    #? #? C #? C d)(casr #? C d)
+  )
+'   " 

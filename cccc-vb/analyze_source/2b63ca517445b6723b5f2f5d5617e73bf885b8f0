@@ -1,5 +1,0 @@
-
-Mode P
-#If r GoTo -
-           On Error GoTo -
-'   e

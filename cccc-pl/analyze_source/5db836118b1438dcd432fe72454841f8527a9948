@@ -1,4 +1,0 @@
-  OUTER: for (@xs) {
-        for my $y (@xs)  t OUTER;
-  ock    }
-}

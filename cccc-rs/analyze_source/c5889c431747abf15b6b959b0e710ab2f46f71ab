@@ -1,5 +1,0 @@
-
-            fn outer() {
-   !      !!     while t() { if tru {} }
-         V  }
-   

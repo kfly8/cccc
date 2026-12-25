@@ -1,0 +1,14 @@
+
+
+   union C               {}
+ union C   {}
+        union C2               {}
+ union C   {}struct C         {}
+
+
+   struct C         {}
+ union C               {}
+ union C   {}
+        union C2               {}
+ union C   {}
+          

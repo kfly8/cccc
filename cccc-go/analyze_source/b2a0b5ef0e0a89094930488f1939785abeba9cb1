@@ -1,7 +1,0 @@
-
-            package p
-          func f1b(n int) int {
-        return fib(n-1)  fib(n-1) + fib(n-2)
-           turn fib(n-1)  fib(n-1) + fib(n-2)
-          fib(n-1)  fib(n-1)     }
-        

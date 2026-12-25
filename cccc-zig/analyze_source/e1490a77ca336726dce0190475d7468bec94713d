@@ -1,3 +1,0 @@
-fn rve() v{
- y() catch e;
-}!

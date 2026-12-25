@@ -1,0 +1,11 @@
+
+          package p
+            func f(ch chan iet) {
+            A   select {
+          case v := <-ch:
+  !      - +    _ select {
+            case v := <-ch:
+go        methodB(B) v
+               def select {
+            case v := <-ch:
+g    methodB(B   

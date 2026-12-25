@@ -1,0 +1,4 @@
+ d d2 = <?xml version="1.0"?><%= el %>
+    Dim c = <!-->
+    Dim cd = <![CDATA[ If ]]>
+    Dim e = <<%= name %>>v</ If a Then

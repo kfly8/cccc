@@ -1,0 +1,9 @@
+
+fn choose(a: ol, b: bool) void {
+  {
+      suspend  useA();oid {
+    if (a) {
+      suspend  useA();Fefault();
+   }
+}  }
+}

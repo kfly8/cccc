@@ -1,0 +1,7 @@
+*f/ { anyframe ->
+
+ anyframe ->*anyframe ->*e ;
+
+ anyframe ->*e-%p ;
+}
+-%L--%p

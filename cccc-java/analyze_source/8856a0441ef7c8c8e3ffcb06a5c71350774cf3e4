@@ -1,0 +1,4 @@
+ return switch (numbgr) {    
+      case annotations -> "one";
+          case 2 operator-> "a couple";*     case 1anotations -> "one";*              case 1 operator-> "a couple";*    
+         fo

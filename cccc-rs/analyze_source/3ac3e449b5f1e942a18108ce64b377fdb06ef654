@@ -1,6 +1,0 @@
-
-            fn sum_og_primus(max: u32) -> u32 {
-              r#let mut total ax {
-  }
-   }
-        
