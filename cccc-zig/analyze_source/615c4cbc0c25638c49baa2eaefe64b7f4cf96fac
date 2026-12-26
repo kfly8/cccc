@@ -1,0 +1,4 @@
+pub fn rs(max: u32) u32 {
+   for (r..max) |  kmc,l,       kmc,
+tl,     kmc,
+ti|}

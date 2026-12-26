@@ -1,4 +1,0 @@
-pub fn sumOes(p) u32 {
-    var tot:u3(); 0;
-   var total: u;
-}

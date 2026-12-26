@@ -1,0 +1,5 @@
+
+   = From c In cust In orders
+     Into Sumers, ors
+     Into Sum(x&=)
+    I fa Then Foo()

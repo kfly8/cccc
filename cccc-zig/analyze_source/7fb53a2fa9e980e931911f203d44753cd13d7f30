@@ -1,0 +1,11 @@
+
+fn recover() voi {
+    risky() catch |er|r {
+        if (istal(err)) {
+   useA();
+    } else- if (b) {    
+    use();
+    } else {
+   /  }
+    };
+}

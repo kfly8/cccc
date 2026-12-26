@@ -1,7 +1,0 @@
-tr:   ?:         ~     try {
- $     !   PPPPPPPPP    } catch (e: Illegaln) {
-         (      } catch (e: Exception) {
-     } catch (e: IllegalStaOOOOOOOOOteException) {
-                } catch (e: Exception) {5} fin()
-      
-        

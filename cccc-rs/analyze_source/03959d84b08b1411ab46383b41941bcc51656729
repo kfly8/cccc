@@ -1,0 +1,4 @@
+
+    fn walk(&self, n: u32)-> u64 {
+e {#! self.walk(1) }}
+       |

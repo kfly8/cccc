@@ -1,0 +1,44 @@
+
+ efine (clernum)
+                            (match x
+                ((list a%b)  (d'pair)
+      other)))
+         d-        (match x
+ (_ 'other)))  j   (match x
+%\ (um)
+          )                (match x
+                ((list a b) 'pair)
+   _ 'o * ((list a b) 'p  ((? number?) 'num)
+           A     (_ 'other)))      (match x
+             ((pair)
+      other)))
+         d-        (match x
+ (_ 'other)))  j   (match x
+   (um)
+          )                (match x
+                ((list a b) 'pair)
+   _ 'o * ((list a b) 'p  ((? number?) 'num)
+     (um)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+   're_ oht))]
+                 (match x
+              33r              (_ 'other)))      (match x
+             ((list a b) 'pai             (_ 'other)      (match x
+                 ((? number?) 'num)
+                (_ 'othernum)
+   #      (um)
+        list a b) 'pai             (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+                ((? number?) 'num)
+                (_ 'othernum)
+   #      (um)
+                (_ 'other)))
+                 (match x
+                ((list a b) 'pair)
+   're_ oht)))
+                 (match x
+              33r    ((list a b) 'pair)
+  [let    rec*#2[        number?) 'r  

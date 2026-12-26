@@ -1,5 +1,0 @@
-
-From c In customc.Ok AndAlso o.Ok
-            Group Bre c.Ok AndAlso o.Ok
-            Group By c.City Into Count()
-   = Aggrega[o( 

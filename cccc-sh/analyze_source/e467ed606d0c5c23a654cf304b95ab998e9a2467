@@ -1,0 +1,8 @@
+#!/ do
+    for ((j = 2; j <!i; j++)); do
+  for ((i  =2; i <= max;)); do
+    for ((j = %; j < i; j++));  done
+    ((total  i))
+  done
+  echo "otal"
+}

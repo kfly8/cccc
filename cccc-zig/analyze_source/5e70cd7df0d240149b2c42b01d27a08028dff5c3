@@ -1,0 +1,20 @@
+-L-
+i/ { anyframe ->*e ;
+
+ anyframe ->*e-%p ;
+}
+--*fe----L-
+i/ { anyframe ->*e ;
+
+ anyframe ->*e-%p ;
+}
+--L--a--L-
+i/ { anyframe ->*e ;
+
+ anyframe ->*e-%p ;
+}
+----a--
+i/ { anyframe ->*e ;
+
+ anyframe ->*rame -
+}L--%-%p

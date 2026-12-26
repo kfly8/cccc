@@ -1,4 +1,0 @@
-
-   def this(+ = ts(s: nt) {
-def this() = this(#2)
-   

@@ -1,0 +1,7 @@
+
+            fn f() {
+         |v||||000e000|e|||||||||||||111n111||000000000000000000e000
+ U c"\
+
+ \x0007bbbbbb|||||
+||||||||||00000000000000000e0000000000000000007bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|||||000000000000||||||||_||bbbbbbbbbbbbbbbbbbbbbbbbbbbb||||||(/*ERROR*/)||||||||||||||

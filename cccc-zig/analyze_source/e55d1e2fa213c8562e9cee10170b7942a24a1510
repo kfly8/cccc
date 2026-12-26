@@ -1,0 +1,11 @@
+
+fn ssify(value: u8) []cu2 {
+switch (value) {
+ []
+   1,=> "one",
+    "two",
+*  "many",* 1,=> "one",
+ "",
+*  "many",
+
+    }	}

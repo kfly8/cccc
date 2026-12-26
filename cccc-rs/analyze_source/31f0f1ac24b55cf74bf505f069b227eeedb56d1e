@@ -1,0 +1,7 @@
+
+         fn f() {
+         ||||v|||(/*ERROR*/)||||||||r! {}
+     ||||||  ||||v|||(/*ERROR*/)|||||docrue! {}
+     ||||||bbbb|br|||| bbbb|br|||| t+     while true {}
+        }
+          

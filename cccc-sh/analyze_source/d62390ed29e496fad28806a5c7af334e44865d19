@@ -1,0 +1,19 @@
+#/' { :; }
+
+@test unquoted na}e {
+}
+>
+@}
+
+@test unquoted namm { :; fi
+}
+
+@test '
+    false
+  fi
+}
+
+@test 'single quoted'ote{ :; d' { :; }
+
+@test unq na}e { lper
+ 

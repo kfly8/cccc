@@ -1,0 +1,5 @@
+extern""
+fn classi+y(val) u9 {
+    return switch(ue) {0 => "one", else => "many",
+   };
+}

@@ -1,7 +1,0 @@
-
-Module P
-#IF N g()
-    End Sub
-#Region "<<<<< Q()
-    End Sub
-#End Regiule

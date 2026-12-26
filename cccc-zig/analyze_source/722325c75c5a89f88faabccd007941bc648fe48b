@@ -1,0 +1,6 @@
+
+fn ch(a: booll) void { ~  if (a) {   useA();
+    } else if (b) { } else {
+    }
+}
+<=

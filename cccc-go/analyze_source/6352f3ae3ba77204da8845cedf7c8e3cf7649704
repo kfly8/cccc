@@ -1,0 +1,10 @@
+
+      package p
+         func ff(ch chan int) {
+    select {
+                   }
+   
+              select {
+  }
+     }
+      

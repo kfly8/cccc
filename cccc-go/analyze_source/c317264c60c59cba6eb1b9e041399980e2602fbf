@@ -1,0 +1,9 @@
+package p
+        func grds(number int) string {
+                switch number {   
+          case 1:
+cccc case 2:
+          default:
+        default:
+}
+        

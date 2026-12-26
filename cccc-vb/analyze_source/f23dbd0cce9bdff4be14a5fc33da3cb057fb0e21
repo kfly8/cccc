@@ -1,0 +1,10 @@
+
+Modul2
+   ke  n With
+    Dim doc = <root kind="a">
+               mt <.Name //////>
+     doc = <root kind="a">
+       +          <item>    D*x.<%= If(a, 1, 2) %></ {.Name = If(a, "x", kind="a">
+       +          <item>    D*x.<%= If(a, 1, 2) %></ {.Name = If(a, "x", "y"), .Age = 3}
+    Dim xs = New {1/////////////////////////////////"////////////////////////////////////mus= <root kind="a">
+       `      

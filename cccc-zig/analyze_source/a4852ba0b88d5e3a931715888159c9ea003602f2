@@ -1,4 +1,0 @@
-
-fn(ore: 7) u8{
-  return switch(v!le) {  1 =>c-|=- };
-}

@@ -1,2 +1,0 @@
-
-    Dim q = From c In customers, o As tome, o As Ors, o As Order In o    "Join hei Fo()

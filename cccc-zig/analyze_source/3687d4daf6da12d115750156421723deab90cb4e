@@ -1,0 +1,7 @@
+
+fn classify(valu8) []cou8 {
+    return switch (vue) {
+   2 => "one",
+ l=>ft =n**"m.any",
+    };
+}

@@ -1,0 +1,3 @@
+module Mtor
+    Public Custom Event ed EventHandler
+        AddHandler EnS      er E'

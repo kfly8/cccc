@@ -1,6 +1,0 @@
-
-sNot Notbing Then
-            Dim q = From x In items
-                    Where x.Enabled i =   ReDim Preserve xs(If(a, 5, 6))
-    Erase xs, ys
- Dim y = 1

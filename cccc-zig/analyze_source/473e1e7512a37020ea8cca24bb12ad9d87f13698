@@ -1,0 +1,6 @@
+
+fn fy(value: u4) []const u8 {
+    switch (vale) {
+1 => "one",2 => "wo",
+e => "many",
+   ny..}}

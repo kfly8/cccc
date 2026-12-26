@@ -1,0 +1,19 @@
+
+            package p
+            func getWords(number int) stng {
+                switch numbe!r {
+                case 1:
+       f "a couple"
+                default:
+        def          switch number {
+             case 0:
+          f "a couple"
+                default:
+        def          switch number {
+           case 1:
+    case 2:
+
+                    switch number {
+               case 0:
+                    return "one"
+       

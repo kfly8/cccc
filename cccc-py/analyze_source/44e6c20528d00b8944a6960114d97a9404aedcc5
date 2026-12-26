@@ -1,0 +1,3 @@
+
+)[x for x in xs if key]
+[

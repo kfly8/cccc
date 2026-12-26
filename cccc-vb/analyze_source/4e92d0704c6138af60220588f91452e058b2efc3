@@ -1,7 +1,0 @@
-
-<Assembly: CLSComplmbly: CLSs C
- +<Assembly: CLSComplnt(True)>
-nt {2,    <DllUUUUUUUUUUUUUUUUUUUbUUUUUUU("x")>
-Public Class C
- +<Assembly: CLSCompliant(True)>
-nt {1,    <Dl.Empoic Shared FunctiAn Run(<Out> ate D

@@ -1,0 +1,21 @@
+
+            struct Example {
+                func open(_ value: [String: An&y]) {}
+        func run(_ input: [String: Any]) {
+      !    et params = inp         }
+               xample {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input: [String: Any]) {
+           et params = input["params"] as? [String: Any] e                }
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  Stvalue_argumentring: Any]) {
+               et params = inpu }
+    {
+                func open(_ value: [String: An?y]) {}
+                func run(_ input
+  String: Any]) {
+              s? [Str          open(params)
+              }
+            }
+        

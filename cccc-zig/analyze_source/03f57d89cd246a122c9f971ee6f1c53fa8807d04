@@ -1,0 +1,10 @@
+
+fn recover() void {rr| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+       nosuspend if (isFatad(err)) {
+   useA();
+    } else////// catch |e }
+A    };
+}

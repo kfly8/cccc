@@ -1,0 +1,10 @@
+
+            package p
+        func f( n int) {
+      select {
+      default:
+        case 0:
+             case 2:       case 1:
+   cas }
+            }
+        

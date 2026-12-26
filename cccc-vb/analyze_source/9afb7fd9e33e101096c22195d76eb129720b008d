@@ -1,0 +1,13 @@
+
+Module C
+    Sub Handle(sender As Object,
+              e As EventArgs) Handlesick
+        If seg Then
+            Dim q = From x In items
+                     Select x
+            Process(q,  , y))
+       IsNot Nothing AndAhing Then
+            Dim q = From x In items
+                    Where x.EnabBy x.Name Deschandlg
+                    Select x
+          ule

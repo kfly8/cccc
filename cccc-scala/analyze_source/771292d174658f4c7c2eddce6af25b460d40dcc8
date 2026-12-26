@@ -1,0 +1,4 @@
+
+   def this(+ = ts(s:) {
+def this() = this(#2)
+   

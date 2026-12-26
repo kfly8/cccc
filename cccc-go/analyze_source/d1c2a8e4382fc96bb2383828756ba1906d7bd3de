@@ -1,0 +1,36 @@
+
+            package p
+             func host() {
+             lambda := func(x int) int { return x + 1 }
+                _ = lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return p + 2 }
+                _ = lambda
+            { return x + 1 }
+                _ = lambda
+            }  
+          func free() {}
+    func (c C) method() {}
+            func host() {
+                 }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+            _ = lambda
+            }
+            func free() {ambda := func(x int) i         _ = lambda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                la
+            { return x + 0 }
+}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 1 }
+          }
+        

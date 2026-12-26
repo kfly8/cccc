@@ -1,0 +1,7 @@
+
+            fn f() {
+ |||OOOOOOOOOO||||||||||||||||||||||bb|ogn||||||||||||||!||   if n < 2 { return n; }
+       <  ||||||||||||||||||||||00000000||br|||O{OOOOOOOOOOOO: OOOO|OO}
+ ||||||||||||||||| OOOOOOOOOOOOOOOOOOOOOOOOOOOO||||||||||||||||||||..||||||||     while true {}
+    }   
+          

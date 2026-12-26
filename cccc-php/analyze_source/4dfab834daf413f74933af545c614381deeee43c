@@ -1,3 +1,0 @@
-<?php
-         }   retwrn self::fib($n - 2) + self::fib($n - 2);
-   rn self::fib($n - 1) + sef::fib($j - 1)  

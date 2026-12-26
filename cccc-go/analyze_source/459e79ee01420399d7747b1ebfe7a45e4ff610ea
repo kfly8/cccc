@@ -1,0 +1,56 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+       i; j++ {
+            -    5if i%j == 0 {
+              0    UT:
+                for i := 2; i <= max; i++ {
+                    for j := 0; j < i; j++ {
+                 5if i%j == 0 {
+              i; j++ {
+      OUT:
+                for i := 2; i <= max; i++ {
+                      for i := 2; i <= max; i++ {
+                    for j := 0; j < i; j++ {
+                 5if i%j == 0 {
+             z 0             con      00000000000; j < i; j++ {
+      OUT:
+                for i := 2; i <= max; i++ {
+                    for j := 0; j < i; j++ {
+                 5if i%j == 0 {
+             z 0           0000000000; j < i; j++ {
+         continue OUT
+           }
+         conti   0             continue OUT
+           }
+         continue OUT
+           }
+                    }
+                 {
+                  e OUT
+           }
+         cn       continue OUT
+           }
+         conti   0             continue OUT
+           }
+         coe OUT
+           }
+          tinue OUT
+           }
+   inue OUT
+           }
+         cn       continue OUT
+           }
+         conti   0             continue OUT
+           }
+         continue OUT
+           }
+                    }
+                 {
+                       tinue OUT
+           }
+       Fxtureonue OUT
+           }
+                    }
+                }
+        

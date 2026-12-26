@@ -1,0 +1,4 @@
+
+  fn f(a:o){-           if a { if-b { if c {} } }
+     }
+        

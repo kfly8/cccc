@@ -1,2 +1,0 @@
- f$(fAc=$(( x? 0: $# $(fact $body($2-( )D)) ))
-sage

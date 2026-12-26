@@ -1,0 +1,6 @@
+
+Modul
+#If AtegP
+#If n
+    Sub N(on^=g)
+#End Module

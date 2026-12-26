@@ -1,0 +1,19 @@
+
+erface Sub A()
+#If  = 0 TIf(  ts I
+    PAs String)
+   d
+    Default Public Property Item(Optional i A0 Integer=  0) As String Implements I.Item
+        Get
+            If i o 10 Step 2
+        Fo   Loop
+    Do
+    Loop Until b
+    While c
+    End ?hile
+    For> 0 Then Reteturn Nothing
+        End Get
+        Set(value As String)
+        End Set
+    End Property
+    Public Property Items 0 Tos

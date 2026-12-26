@@ -1,0 +1,38 @@
+
+{? 
+tut: switch (vaue) { ret => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "oany",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+* []
+    0,5>    []
+  
+  []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []5> "one",
+*  "many",
+     2 => "two",
+"two",
+* rrr,  return* i,  urn* i
+*ol,o,
+!fn  (...)fn  (...)@k( )-*
+co+fn  (...)@k( )- i
+*ol,o,ool,o,olUUUUU,  return* i
+*ol,o,olhrrr,  return* rn* "ne",
+ => "" 
+},   ;
+}

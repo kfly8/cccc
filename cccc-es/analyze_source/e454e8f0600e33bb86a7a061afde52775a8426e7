@@ -1,0 +1,3 @@
+"      ;
+            class C { method() {}on = (a, b) => a + b;set      d() {}on = (a, b) => a + b;
+}   

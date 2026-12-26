@@ -1,0 +1,10 @@
+
+            package p
+        func ge(number int) string {
+                switch number {
+                case 1:
+              default:
+        default:
+    eturn            }
+            }
+        

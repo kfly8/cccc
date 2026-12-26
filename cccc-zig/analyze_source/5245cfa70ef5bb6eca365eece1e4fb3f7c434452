@@ -1,3 +1,0 @@
-
-fn classify(va: u4) {switch (va) {
-     inline}}

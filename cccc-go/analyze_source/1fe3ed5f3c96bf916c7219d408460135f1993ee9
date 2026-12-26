@@ -1,0 +1,10 @@
+
+package p
+     func f(a, b bool) {
+        if a && b{
+   } else if b0{  }
+ 0        if a && b {
+     } else if b0{
+         }
+       }
+        

@@ -1,0 +1,8 @@
+
+fn classify(value: u6) []const u8 {
+   return switch (value) {
+        2 => "one",
+        e,&eaaee,&&*me,&ee,f,mmf,nee,m,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,boo,la,lee,&&*me&eamm,name,emn,ae,fctol,ee,&eaae*me,&ee,&eae,fm,name,f,mmf,nee,&eamm,name,emn,ae,fm,naame,emn,ae,fm,nAmol, col, *me,&ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,boo,la,lee,&&*me,&ee,&eae,fm,name,f,mmf,nee,&eamm,name,emn,ae,fm,name,fm,fm,llrJctme,fm,fm,lle,&eb,&eae,fe,emn,ae,fm,oame,fm,fm,llrJctol,ee,&eaaee,&&*me,&ee,&eame,~m,name,emn,ae,fm,name,fm,f&ee,&mae,fm,eemaee, => "one",
+        la,lee,&&*me,&ee,&eae,fm,name,f,mmf,nee,&eamm,name,emn,ae,fm,name,fm,fe,&ee,&eae,fm,eemaee, => "one"};
+}
+e

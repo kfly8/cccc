@@ -1,6 +1,0 @@
-
-f() {
-  for ia b; do :; done
-  for ((i = p; i < 3; i++));do :; done
-  while n a b; do :; done
-}

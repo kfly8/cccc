@@ -1,0 +1,27 @@
+
+       package p
+            func f(ch chanint) {
+      select {
+    case v := <-ch:
+   p             }                select {
+                    default:
+                 select {
+         case v := <-ch:
+    }                select  
+   {      default:
+                }
+         
+                select {
+    case v := <-ch:
+   p   j             case v := <-ch:
+                   }                select {
+                    default:
+                }                select {
+                case v := <-ch:
+   p j              _ = v
+          }                select  
+   {      default:
+                }
+         
+         }
+ %       

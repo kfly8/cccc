@@ -1,0 +1,14 @@
+ in>tt<f(int value, List<int> vaZl}es) => [
+            ?key: 0,
+              'valXem in*val> [
+           (  if (value > 8) value else 1,
+ *al ite   (  if (value > 8) value else 0,
+  al ite    if (value > 3) value else 0,
+  al i  if (value > 8) value else 0,
+         $     fah item in*al> [
+              if (value > 8) value else 0,
+         *val> [
+           (  if (value > 8) value else 1,
+ *al ite   (  if (value > 8) value else 0,
+l ite    if (value > 3) value else 0,
+  al ite           for (final i        'value':  

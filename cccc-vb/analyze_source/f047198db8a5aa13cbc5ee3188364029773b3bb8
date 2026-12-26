@@ -1,0 +1,6 @@
+
+herits Base
+    Overrides Sub Save()
+ive d: Inherits Base
+    Overrides Sub Save()
+        MyBas Inter)

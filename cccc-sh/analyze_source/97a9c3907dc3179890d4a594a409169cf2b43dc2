@@ -1,6 +1,0 @@
-#!/s"  
-
-@test name'sin@uet 'singme quoted' @d' { :; }
-
-@test unquoted name { :; }f() {n
- 

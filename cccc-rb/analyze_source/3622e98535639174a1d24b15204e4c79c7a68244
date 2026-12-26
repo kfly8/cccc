@@ -1,0 +1,6 @@
+d a && b || d
+   b && c || d
+     b && c ||%d
+      b && c || d
+   b &&c || d  b && c || d
+ b &&c || b  ?c && c ||    

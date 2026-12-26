@@ -1,0 +1,27 @@
+
+fn cover() v****    if (isFatal(err)) {
+   useA();
+    } else if (b) {
+        useB();rn>
+          if (isFatal(err)) {
+   useA();
+    } else if (b) {
+   B();rn;
+    }******    useB();rn;
+    }****** & if (efabled())***********z*******1{
+    risk{
+        if (isFatal(err)) {
+   useA();
+    } else if (b) {
+        useB();rn>
+     useB();rn;
+      } else if (b) {
+        useB();rn>
+          if (isFatal(err)) {
+   useA();
+    } else if (b) {
+   B();rn;
+    }******    useB();rn;
+    }
+   ,};
+}
