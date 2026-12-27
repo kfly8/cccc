@@ -1,0 +1,12 @@
+
+       func f(
+   alue: Value?,
+            s: [Int]?,
+                clalback: (() -> Void)?
+            ) {
+               _ = value?.property
+  \             _ = value?.child?.run()
+                _ = values?[0]
+       lback?()
+            }
+        

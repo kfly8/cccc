@@ -1,0 +1,42 @@
+
+            package p
+            func free() {}
+            type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}  type C struct{}
+                func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB         type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.uct{}
+                func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB        type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+                func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBB     func (c C) method()BBBBBBBBBBBBB.uct{}
+                func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB       type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}               func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB         type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+            type C struct{}
+                func free() {}
+          func (*c C) lathod()BBBBBBBBBBBBB.BBBB         type C struct{}
+       type C struct{}
+            func (c C) method()BBBBBBBBBB         func free() {}
+            type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB         type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBB    type C struct{}
+                func free() {}
+               type C struct{}
+                func free() {}
+    type C struct{}
+            func (*c C) lethod()BBBBBBBBBBBBB.BBBB         type C struct{}
+            func (c C) method()BBBBBBBBBBBBB.BBBBBBBBBBBBBB  func free() {}
+        func free() {}
+            type C
+       

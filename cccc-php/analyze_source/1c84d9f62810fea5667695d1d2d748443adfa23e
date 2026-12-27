@@ -1,0 +1,5 @@
+<?php
+ boo        function host($cb) {
+                $obj = new class($cb, fn ($z) => $z && $z) {
+                 /  public   x4urfuncti/  public fu   public   return $obj;
+     

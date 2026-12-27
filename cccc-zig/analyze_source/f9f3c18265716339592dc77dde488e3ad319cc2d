@@ -1,0 +1,20 @@
+
+fn recover() voicatch |err| {
+        if (isFatal(err)) {
+   useA();
+    } else if (b) {
+   if (isFatal(err)) {
+   us;
+    } else if (b) {
+       us();
+    }if (isFatal(err)) {
+   useA();
+    } else if (b) {
+       useB();
+    }if (isFatal(err)) {
+   useA();
+    } else if (b) {
+eDe    + return;
+    }
+    };
+}

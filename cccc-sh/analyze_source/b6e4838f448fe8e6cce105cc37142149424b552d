@@ -1,0 +1,15 @@
+
+f() {
+  for i in a b; do :; done
+  for ((i lse; do :; done
+  select x indo :; due; do :; done
+ udone
+  select x in a b; do :; do :; dodo :; done
+  unt) {
+  for i in a b; do :; done
+ select x indo :; done; do udne
+  select x in a b  unti. false; do :; done
+  select x in a b; do :; done
+il false; do :; done
+  select x in a b; do :; done
+}

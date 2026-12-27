@@ -1,0 +1,8 @@
+
+    package p
+  func f(n int) int {
+   {
+      vib(n-1)  fib(n-1) + fib(n-2) }
+   ib(n-2)
+  }
+   

@@ -1,0 +1,30 @@
+
+            (pre      /            (cond
+         ,      :else ))
+ !       (cond
+            (cond
+            (cond
+                  (pre      / 
+         (cond
+         ,      :else ))
+ !       (cond
+            (co          ^^^^^^^^^^ (cond
+         )) !
+       (cond
+            (cond
+                  (pre      /    /            (cond
+         (pre     /            (cond
+         ,      :else ))
+ !       (cond
+            (con       (cond
+         )) !
+       (cond
+            (cond
+           /            ((cond
+              (pre   cl        (pre      /            (cond
+        ,      :el (cond
+            (con            (cond
+         )) !    (cond
+    !        (cond
+            (con     (cond    :else ))
+ !   

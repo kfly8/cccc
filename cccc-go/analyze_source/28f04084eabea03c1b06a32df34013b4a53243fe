@@ -1,0 +1,6 @@
+    package p
+   func v(ch) {
+     2  select    {         case v := -ch:
+  select{
+    case g
+      

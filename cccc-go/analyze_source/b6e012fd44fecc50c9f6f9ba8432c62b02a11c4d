@@ -1,9 +1,0 @@
-
-    package p
-            func f(ch chan int) {
-1         select {
-           case v := <-ch:
-   p     W     default:
-        2    
-                case v := <-ch:
-   p         }   }

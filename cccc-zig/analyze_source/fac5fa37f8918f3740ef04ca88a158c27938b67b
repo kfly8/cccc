@@ -1,0 +1,47 @@
+a********
+comptime {
+*ol,  r,f,l
+ ******ho,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l,  ***
+comptime {
+*ol,  r*ho,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f
+  * i
+*ol,  r,f,l
+ ********
+comptime {
+*ol,  r,e=t();
+}
+/***
+comptime {
+  * i
+*ol,  r,f,l,  r,f,l
+ ******lo,e=t();
+}
+/*lo,e=t();
+}
+/***
+comptime {
+ *l,  r,f,l,  r,f,l
+,l
+ ***6**ho,e=t();
+}
+/***
+comptime {
+  * i
+*ol, e=t();
+}
+/*e r,f,l
+ *******.*r,f,l
+ &*l
+ ******,e=t();
+}
+:

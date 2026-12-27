@@ -1,0 +1,9 @@
+
+         package p
+     func f(a) {
+         a &&     a &b && c ||c && c ||c ||c && c ||c || d {
+                } ||b && c ||c && c ||c || d {
+            a &b &c ||c && c ||c || d {
+               } ||d        } || d {}
+            }
+      

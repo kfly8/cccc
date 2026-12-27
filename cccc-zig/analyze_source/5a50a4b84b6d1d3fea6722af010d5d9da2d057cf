@@ -1,9 +1,0 @@
-
-fn choose(a: olol) void {
-  {
-      suspend  useA();oid {
-    if (a) {
-      suspend  useA();Fefault();
-   }
-}  }
-}

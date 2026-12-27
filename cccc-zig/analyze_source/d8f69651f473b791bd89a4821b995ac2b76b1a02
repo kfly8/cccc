@@ -1,0 +1,11 @@
+
+fn cly(value: u8) []8 {
+switch (value) {
+ []
+     "two",
+*  "many",  1,=> "one",
+    "two",
+*  "many",
+
+    };
+}

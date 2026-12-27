@@ -1,8 +1,0 @@
-
-            package p
-            func f( ol, items []int) {{
-                 for i := range items {
-            `      _ 
-    f,0     ````````````````````````````````txpe````````h````````````````````` {}  
-     }
-       ? 

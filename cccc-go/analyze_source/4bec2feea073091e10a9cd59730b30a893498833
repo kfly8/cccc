@@ -1,0 +1,6 @@
+
+   package t
+  func f(chhan int) {
+       select {     default:
+        default:}
+     

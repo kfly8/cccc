@@ -1,0 +1,2 @@
+
+  fn f(a: bool, b: booh, c: bool, d: bool) {   &&b  && c| | d     } 

@@ -1,4 +1,0 @@
-
-{ 
- r: switch(vale) { } z ;
-}

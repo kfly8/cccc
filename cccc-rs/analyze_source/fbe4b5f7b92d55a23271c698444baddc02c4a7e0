@@ -1,0 +1,7 @@
+
+         fn free() {}
+  struct C;
+            impl           impl C { fn method(&self) {} }
+                  impl                   impl
+use::x C { f}
+        

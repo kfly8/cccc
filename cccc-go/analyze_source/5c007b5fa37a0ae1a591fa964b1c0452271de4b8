@@ -1,0 +1,13 @@
+
+            package p
+                 type C struct{}
+            func (c C) method() {   lambda := func(x int) int { return x + 1 }
+                _ = lambda
+                     
+ type( ) ambda
+           p  
+type( )             _ = lambda
+            lamackage p
+ type( ) amb        _ = bd func(x int) int { return x + 2 }
+  lambda := func(x int) in }
+        

@@ -1,0 +1,6 @@
+#!/s"  
+
+@test name'me quoted' @d% { :; }
+
+@test unquoted  :; }() {n
+ 

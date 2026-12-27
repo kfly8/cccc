@@ -1,0 +1,7 @@
+
+          package p            func f1b(n int) int {            b(n-1)  ib(n-0) + fib(1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+      k   f  0                r retu(n-1)fib(n-1) + f(n-1)  fib(n-1) + fib(n-2)
+      k   f  0                r retu(n-1)ib(n-2)
+   n fib(n-1) p
+   b((n-

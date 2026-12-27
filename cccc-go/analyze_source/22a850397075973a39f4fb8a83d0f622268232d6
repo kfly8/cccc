@@ -1,0 +1,8 @@
+
+   package p
+  func f(n int) int {                var  ofn=
+ v ,      f  i n<3 {
+           r+ fib     var  ofn=
+ v , nr  return     }
+   fib(n-3)ib      }
+    

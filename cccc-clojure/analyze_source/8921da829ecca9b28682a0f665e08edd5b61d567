@@ -1,5 +1,0 @@
-
-(fn ca[]
-  (cond
-  ( !) :(=) :zro
-   :else :   

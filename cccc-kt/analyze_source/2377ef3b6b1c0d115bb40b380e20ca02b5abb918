@@ -1,9 +1,0 @@
-
-            class C {
-   0         @get:[JvmStatic JvmName("treeCount")]
-88          wh  fun hos    val treeCount: Int get() = 0
-
-                fun f      $         List<I,            val trvalue_argument     fun f(x: Bool): I
-        }
-             3   }
-        

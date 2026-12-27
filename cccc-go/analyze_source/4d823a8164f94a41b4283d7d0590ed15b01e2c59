@@ -1,0 +1,6 @@
+
+  package p
+            func fib(n int) int {          re  n fib(n-1)  b    return fib(n-1)  fib(n-1) + fib(n-2)
+ fib(n-1)  fib(n-1) + f  re  n fib(n-1)  fib(n-1)Ae pC    var ( )  + fib    return fib(n-1)  fib(n-1) + fib(n-2)
+rn fi   urn f }
+        

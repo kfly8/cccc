@@ -1,3 +1,0 @@
-
-       b &&syn error0  if (a && b && c || lean& b && c || d) {
- oolean b, boole  

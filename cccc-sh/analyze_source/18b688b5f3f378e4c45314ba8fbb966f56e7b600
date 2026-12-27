@@ -1,0 +1,6 @@
+@test 'oted ' { :;
+}
+
+@test 'single quoted?' {}
+
+@test 'e quoted' { :; }

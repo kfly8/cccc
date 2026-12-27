@@ -1,0 +1,11 @@
+
+def f():
+    try:
+        risky()
+    except VlueErr:
+    except En as e:
+
+    else:
+      ok()
+    finally:
+        cleanu()

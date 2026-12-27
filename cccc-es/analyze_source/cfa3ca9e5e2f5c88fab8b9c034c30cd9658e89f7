@@ -1,0 +1,5 @@
+
+            function f(n) {
+     switch (n) { case 1: break; case 2: br    }
+          switch (n) { case 1: break; case 2: b   }
+        

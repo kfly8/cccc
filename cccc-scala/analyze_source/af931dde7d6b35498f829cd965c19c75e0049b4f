@@ -1,0 +1,9 @@
+an)> 0
+   atch {
+      $             case 0 =>  case _ =>             {
+      $             case 0 =>  case _ =>             case _ => "other"
+     case _ =>    case _ => "other"
+     case _ =>                  case _ =>             case _ => "other"  case 0 => 0
+   
+(          }  }
+         

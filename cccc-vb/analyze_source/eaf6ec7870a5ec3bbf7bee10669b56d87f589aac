@@ -1,0 +1,8 @@
+
+InterfacA
+Module M
+P
+    Sub$M()
+#If _DEBUG Ths Eventndler
+    Property Item1i As Integeren
+ )

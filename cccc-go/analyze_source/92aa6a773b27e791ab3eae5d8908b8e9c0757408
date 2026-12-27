@@ -1,0 +1,9 @@
+
+   package p
+         func ff(c) {
+    select {
+              }
+   
+              select {
+  }}
+      

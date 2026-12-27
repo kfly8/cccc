@@ -1,0 +1,8 @@
+
+        package p
+     func f(ch cnt) {
+            select {
+        default:
+      default:     }
+    }
+       

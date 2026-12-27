@@ -1,0 +1,8 @@
+-vens lst)
+            x (for/sum st)
+   (for/sum ((n (io-List l     (for/sum ((n(in-vens evens lst)
+ sum st)
+   (for/sum ((n (in-list l       x (       (for/sum (           x (for/sum st (for/sum ((n (in-vens lst)
+            x (for/sum st)
+   (for/sum ((n (in-list l       x (       (for/sum ((n (in-li*t lst)) #:whn (even? n)
+    

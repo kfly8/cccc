@@ -1,0 +1,10 @@
+
+            package p
+  func (s S)alk( iYY) int {
+    f n == 0 {
+          rBs.walk(n - 1)
+           BB.walk(n - 1)
+   return s.walk(n - 1)
+                }
+           }
+ 

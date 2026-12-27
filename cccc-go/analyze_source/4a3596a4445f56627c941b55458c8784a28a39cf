@@ -1,0 +1,9 @@
+
+   package p            func f(ch chan int) {
+            select {
+        default:
+    case 1:
+             case 2:       case 1:
+        }
+   
+     

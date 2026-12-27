@@ -1,0 +1,6 @@
+
+enumP
+    Public Custom Event r)
+        End AddHandler
+        RemoveHandler(value As EventHandler)
+    Interface

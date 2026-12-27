@@ -1,0 +1,13 @@
+
+fn re() void {
+    risky() catch |er|r{   if (isFatal(err)) {
+   uisky() catch |er|r {
+        if (is) {
+    } else if (b) {ret;
+    }
+    };
+seA();
+    } else if (b) {return;
+    }
+    };
+}

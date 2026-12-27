@@ -1,4 +1,0 @@
-ule P
-#If Ok()
-       On Error GoTo -
-1 \\\e

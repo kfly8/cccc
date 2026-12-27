@@ -1,0 +1,12 @@
+
+                      fn ee() {}
+  fn ee() {}
+         ///!fe() {}$            struct C
+                      fn ee() {}
+  fn ee() {}
+         ///!fe() {}$            struct C;
+        ///!fe() {}$            s;
+        ///!fe() {}$            struct C;
+      ///!fe() {}
+            struct C{}
+        

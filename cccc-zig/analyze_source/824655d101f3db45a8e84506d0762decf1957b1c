@@ -1,8 +1,0 @@
-
-fn clsify(vae: u6) []const u8 {
-    return switch (value) {
-     2 => "o",
-      2 => "two",
-           2 => "o~e",
-    2   => y.n};
-}

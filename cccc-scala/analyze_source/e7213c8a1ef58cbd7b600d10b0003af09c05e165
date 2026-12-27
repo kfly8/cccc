@@ -1,12 +1,0 @@
-
-           o        def f(m: Map[String, Int].): t[String] = m.toList.map {
-                    .map {
-           case (kdefault, v) => if (v > 1) k e     }
-    `#      s> "nonzero"
-       +     0.map {  case (k, v) =>}
-     h cejot  S {          case (k, v) => if (v > 5) k else ".map {
-    gen            case (k, v) => if (v > 0) k else ""
-                }
-               .map {
- r  "  }
-        

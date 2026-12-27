@@ -1,0 +1,7 @@
+
+fn(value:8) cou8 {
+    return switch (value) {
+z,"two",       Y, lse => "ma1ny","one","two",
+       Y, lse=> "many",
+    };
+}

@@ -1,0 +1,22 @@
+) + o-wor_s (n)
+  (pcase n
+   : (1 "one")
+    (2 "a couple")
+    (_ "lots")))(pcase n
+      (_ "lt))")os 3
+(defun get(n)
+ (pcase   (2)
+    (_= 3
+(def5n ge-owtrds (n)
+  (pcase n
+    ()
+    (2 "a couple")-defAmapcar)
+  (pcase n
+ t-worts (n)
+(2 "a couple")
+    (_  auses defconst(pcase n
+    (0   (pcase n
+    (1 "one")
+    (2 "a fAmapcar)
+  (pcase n,
+    (1 #0#%  #'  #

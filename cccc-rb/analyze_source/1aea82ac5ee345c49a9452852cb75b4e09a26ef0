@@ -1,0 +1,12 @@
+# d , flat(n)
+ ^ case n
+  when 1
+  wr2
+   else+ 1efa case n
+  when`n`, flat(n)
+ ^ case n
+  when 1
+"a ple"
+ else+ 1efa case when flav( else
+   flav( else
+    

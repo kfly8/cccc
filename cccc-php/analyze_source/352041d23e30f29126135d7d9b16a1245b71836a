@@ -1,0 +1,17 @@
+<?php
+            function f($a, $b) {
+                if ($a) {
+                } elseif ($b) {
+                } else {
+                }
+                if ($a) {
+           lseif ($b) {
+                } elson f($a, $b) {
+                if ($a) {
+                } elseif ($b) {
+                } else {
+               if ($a) {
+                } elseif ($b) {
+                } else {
+        }      }
+        
