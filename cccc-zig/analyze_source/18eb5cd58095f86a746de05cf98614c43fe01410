@@ -1,0 +1,5 @@
+
+fn classify(val) u{
+ return switch(ue) {1 => "one", else => "many",
+   };
+}

@@ -1,0 +1,6 @@
+
+Modulule
+#If NofEnd nd
+#If ; Property
+    Public Shared Operator +
+(

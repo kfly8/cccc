@@ -1,0 +1,7 @@
+][x[define-record-type
+t)
+  (define-record-type
+fio)
+(define-record-type
+nt)   (define-record-type
+   

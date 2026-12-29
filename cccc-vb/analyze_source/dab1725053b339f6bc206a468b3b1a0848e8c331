@@ -1,0 +1,4 @@
+
+    Dim doc = <t><ant -->
+    Dim cd = <![CDATA[ If *]]>>v</>
+Then Foo(')

@@ -1,9 +1,0 @@
-
-            package p
-         func host() {
-        bda := func(x int) int { retuurn x+ 0 }
-          a := func(x int) int { ret 0 }
-        l  ambda
-           lamb:= func(x int) int { return x + 1 }
-        _ }
-        

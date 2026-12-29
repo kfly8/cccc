@@ -1,6 +1,0 @@
-<?php
-            function f($x)   return match                    2, 2 => "",
-                    2 => "b",
-  0    $            deulfat => "c",
- O              };
-          

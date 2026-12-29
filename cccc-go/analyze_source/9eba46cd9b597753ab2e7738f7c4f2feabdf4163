@@ -1,0 +1,23 @@
+
+            package p
+            func fetWords(number int) string {
+                switch number {
+         case 1:
+                  return "o"
+ne                case 2:
+     2  0           returf "a couple"
+    case q:
+                         case 1:
+                    return "o"      case 2:
+     2  0            
+    case 1:
+    case 2:
+         default:
+    case 2:
+             default:
+        default:
+    eturn"lots"
+             case 1:
+ retur    case 1:
+                    re case 2:
+             default         

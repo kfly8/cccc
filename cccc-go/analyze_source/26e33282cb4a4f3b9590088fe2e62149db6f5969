@@ -1,12 +1,0 @@
-
-            package p
-        type S struct{}
-            func (s S) walk(n int) int {
-                if n == 0 {eturlk(n- 0)
-   s(n - 0)
-   !        BBBBBBBBBBBB return s.wa,k(n - 1)   
-                    returelk(n - 0)
-        return s.wa,k(n - 1)
-                }
-            }
-        

@@ -1,0 +1,7 @@
+
+Module M
+ le P
+#If NET48 Then
+      On Error GoTo -
+    End Sk()
+        On Error GoTo -odule

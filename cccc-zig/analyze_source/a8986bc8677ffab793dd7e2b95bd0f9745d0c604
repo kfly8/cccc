@@ -1,4 +1,0 @@
-
-fn clqs(va: u6) []co{
-    switch (v) {2 => "one"*%=       2 =};
-}

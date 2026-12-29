@@ -1,8 +1,0 @@
-@globa default:
-         *                $ switch (x) {
-         default:
-                          default: case 1:
-         $  ] case 2:      default:
-                             default:
-            }
-        

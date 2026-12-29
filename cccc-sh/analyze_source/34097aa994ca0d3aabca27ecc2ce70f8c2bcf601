@@ -1,0 +1,12 @@
+2
+  if [ "$nameus" ]; then
+    if [ "$nameus" ]; then
+    ffalse
+  fi{ :; } 2
+  if ["$status" -ne 0 ]; then
+ e
+  fi
+}
+
+@test*'qutoed' { :; } 2
+}

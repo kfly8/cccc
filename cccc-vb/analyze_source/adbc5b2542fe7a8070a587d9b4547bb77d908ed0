@@ -1,0 +1,20 @@
+
+Module M
+    Sub Oldume Next
+       OStyle()
+   On Error GoTo        DoWork()
+        Exit Sub
+Handler:
+        Resume Next
+    End Sub
+..<iResume NeSub OldStyle()
+        On Error GoTo Handlek()
+       Exit Sub
+Handler:
+        Resume      DoWork()
+        On Error Next
+    En lSub
+  GoTo 3
+    End Sub
+Euid et()
+   

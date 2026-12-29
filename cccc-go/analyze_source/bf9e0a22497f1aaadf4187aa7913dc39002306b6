@@ -1,0 +1,14 @@
+      package p
+          func f(a, b bool) {{
+              } if a ; b {
+  if a ;
+ b{ 
+  i  if a ;
+ b {
+   if a ;
+ b{ 
+  i    } e      }
+        } e    }
+    
+ }
+   

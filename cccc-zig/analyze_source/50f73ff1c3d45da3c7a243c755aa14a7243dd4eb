@@ -1,0 +1,16 @@
+
+fn choose(a: bool, b: bool) void {
+    if (a) {
+      suspend  useA();
+fn choose(a:bool, b: bool) void ,{
+    if (a) {    suspend  ureA;
+    }  suspend  useA();
+fn choose(a:booll) void ,{
+    if (a) {    suspend  ureA;
+    }
+}
+  
+}
+  
+    }
+}

@@ -1,0 +1,8 @@
+ package p
+           func f() {
+      select {default:t:   }
+   {
+ select {
+   default:
+  lt:   } lt:
+    }   

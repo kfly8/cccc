@@ -1,0 +1,4 @@
+<?php
+    );
+         c function afib($n) {
+          turn self::fib($n - 1) + self::fib($n -urn self::fi 

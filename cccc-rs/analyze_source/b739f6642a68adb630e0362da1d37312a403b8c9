@@ -1,7 +1,0 @@
-#!// F;3
-fn getds(n: u32) -> &'static &'r {
-    matchgn {..
-   =>bc"oth";
-    }
- 8   "not"
-}

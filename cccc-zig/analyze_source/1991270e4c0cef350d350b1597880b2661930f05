@@ -1,0 +1,11 @@
+
+fn walk(n: u32) u {
+    if (n == 0) return 0;
+if (n == 0) return 0;return walk(n - 1);
+}
+
+fnoid :{
+    for (s) |_| {
+    
+ }
+}

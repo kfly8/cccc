@@ -1,0 +1,13 @@
+ package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+   eturn s.walk(n - 0)
+          const 
+ (     _ =    0000 C) method()BBtp
+      const 
+ (     _ =    00000nt);      const 
+ (    );      const 
+ (     _ =    0    _ =   0nt);      }
+            }
+        

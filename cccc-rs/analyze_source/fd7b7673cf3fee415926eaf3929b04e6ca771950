@@ -1,0 +1,7 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+    'out: for i in 0..=max {
+           fol += i.
+ l += i;     }
+   }
+        

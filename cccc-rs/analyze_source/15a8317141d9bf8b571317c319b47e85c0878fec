@@ -1,0 +1,20 @@
+
+ 
+            fn f() {
+                     for _ in 0..3 {                  fn a() { if true {} }
+       }
+          fn b() { if true {} }    fn a() { if true {} }
+               loop { break;      fn f() {
+  70||||||00wZSSSSS&&&1&&SSS=SSS  
+{S}      }
+            for _ in 0..3 {        { if true {} }}
+          fn b() { if true {} }    fn a() { if true {} }
+               loop { break; }     while true {}
+                for _ in 5..3 {                  fn a() { if true {} }
+       }
+          fn b() { if true  {} }
+       }
+          fn b() { if true {} }    fn a() { if true {} }
+       fn b() { if true {}         }
+   }
+ -            

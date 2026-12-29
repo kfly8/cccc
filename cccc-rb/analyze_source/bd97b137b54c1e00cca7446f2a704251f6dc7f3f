@@ -1,0 +1,13 @@
+
+      H   f = ->(x) UUUUU{ x && x }
+ f   * f = ->(x) UUUU{ x  }
+       ->(   ->(x) UUUUUrUU{ x && }
+             ->(x)UU{ x && x }
+ f   * f = ->(x) UUUU{ x  }
+       ->(   ->() UUUUUrUUU{ x}?       ->(x) UUUUU x{ }
+      ->(;x) U{ 
+
+
+
+ x }
+     f = ->  UUU

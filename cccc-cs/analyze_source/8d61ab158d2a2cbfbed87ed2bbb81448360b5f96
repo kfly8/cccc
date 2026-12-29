@@ -1,0 +1,14 @@
+         o vd i F() {
+                         #if DEBUG
+  ( $             L  og();
+    );
+         #else
+               t Local() => 0;
+  f = x => x;
+  $       Nop();
+     #      #eT>(int n) => n < 22?        #else
+                             int!Local() => 1;
+               c<int, int> f = x => x   #endif
+        }
+            }
+        

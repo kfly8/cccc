@@ -1,0 +1,6 @@
+
+Module M
+ As Ieger 3 To max:       For j
+        do = 0 Then
+:::  wend  
+MAso

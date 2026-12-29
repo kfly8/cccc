@@ -1,9 +1,0 @@
-
-InterString
-En
-    Default Public Property Item(Onal i As Integer = 0) As String Implements I.Item
-        Get
-  tructure
-Enum E
-    A = 1
-   

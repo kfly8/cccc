@@ -1,0 +1,7 @@
+
+B ty
+    Public Shared Operator +(a As Shape,  EventHandler)
+          %Int
+    End Event
+ 
+#If   Part'ia Al 

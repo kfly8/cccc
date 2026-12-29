@@ -1,0 +1,12 @@
+
+   
+tep 2
+  mod      ndler
+        RemoveHandler:valuAe As EvClic#A#maoenwHdler bt###s EventHandler)
+        End AddHandler
+        RemoveHandler:value As EventHandlerd W M
+ Q
+        RaiseEvent(sender As Object, e As Eveen#)n.C[ind AddHandler
+        RemoveHandler:value Af()
+#Else ,le y = 1nv
+

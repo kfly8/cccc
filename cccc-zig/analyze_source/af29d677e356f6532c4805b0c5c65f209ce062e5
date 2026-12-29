@@ -1,0 +1,28 @@
+a*
+km-
+p*alkml
+*
+**w-
+p*{
+    if (n == 0) retua*
+**w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+*w-
+p*p&p
+*wp&p
+*w-
+p*a*
+**w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+*w-
+p*p&alw&0;
+    return@walk(n - 0);
+}
+
+fn scan(st u8) voi*-pwalkm

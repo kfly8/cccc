@@ -1,0 +1,18 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                 BBBB         rFBBBBBBBBBB ()BB    const 
+ (    );      const 
+ (     _ =    0    _ =   0nC)     }
+      frncC struct{}
+                const 
+ (     _ =    0000000/0nt);      const 
+ (    );      const 
+ (     _ =    0    _ =   0nt)     }
+             const 
+ (    );      const 
+ (     _ =    0    _ =   0nt)     }
+            }
+        

@@ -1,9 +1,0 @@
-
-            package p
-      type C*struct{}
-        func free() {}
-            func () method()BB                func () method()BBB      func () metho2()BBBBBB func () method()B       func () method()BBB        func () method()BBBB      type C*struct{}
-        func free() {}
-            func () metlod()BB                func () method()BBB           func () method()BB                func () method()BBB        func () method()BBBBBBB                func () metho1()BBBBBB func () method()B       func () method()BBB        func () method()BBBB      type C*struct{}
-        func free() {}         func () method()BBBB      type C*struct{}
-       method() metho() metho2()BBBBBBBBBBBBB   

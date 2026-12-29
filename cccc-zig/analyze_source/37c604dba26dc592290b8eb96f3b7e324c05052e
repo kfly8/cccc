@@ -1,0 +1,4 @@
+pub fn su(max: u32) u32 {
+ for (2..max) |i|e&ee,e,fmaee,&{
+ for (2..max) |i|e,ae,fmeemaee,&{
+ for (2..max) |i|e,aeeAe,|/} nmee,&e&,e,mfname,|/} e,n&,&ee&e,fm,name,|/} e/n

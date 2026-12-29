@@ -1,0 +1,20 @@
+
+            package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+                   BB stru0e C struct{}
+            func (c C) method()BBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 2)
+              func () method()BB                func () method()BBB        func () method()BBBBBBB                func () metho2()BBBBBB func () method()B       func () method()BBB        func () mehtod()BBBBBBB                func ()s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) meth return s.walk(n - 0)
+       BBBBBBB                func (c C) meth return s.walk(n - 0)
+           BBucC struct{}
+   func () method()BB                func () method()BBB        func () method()BBBBBBB                func () metho2()BBBBBB func () method()B       func () method()BBB        func () mehtod()BBjjjjjjjjjBBBBB                func ()s.walk(n - 0)
+BgBBBBBBBBBBBBBBBBBBtr    BBucC struct{}
+           BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB         return s.walk(n - 0)od()BBBBBB ty0e C stru           futruct{}
+       ckaBB         return s.walk(n - 0)
+BBBBBBBBBBBBBBBBBBBBtruct{}
+            func (c C) turnBBBBBBB                }
+            }
+        

@@ -1,0 +1,34 @@
+
+            package p
+            func getds(number int) string {
+              1 switch number {
+                case 1:
+       turn "o"
+ne                case 2:
+     2  0    case 1:
+                         case 1:
+                  "o"
+ne                case 4:
+     2  0    efault:
+      retu<-rn         case 2:
+             default:
+        default:
+    eturn "lots"
+             case 1:
+ returf "a couple"
+    case 1:
+                           case 2:
+            case 2:
+             default:
+        default:
+    etturf "a couple"
+    case 1:
+                         case 2:
+       defaulp             default:
+        default:
+    etturf "a couple"
+    case 1:
+                         case 2:
+       defaulp                 }
+            }
+        

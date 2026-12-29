@@ -1,0 +1,17 @@
+
+fn classify(value: u2) []const u8 {
+   return switch (value) {
+        r => "one",
+        2 => "two",  
+      e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eam=> "on+|e",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,fm,namfm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&ea,le2 => "two",
+ lse => "many",
+y..aqu}; 
+}
+e

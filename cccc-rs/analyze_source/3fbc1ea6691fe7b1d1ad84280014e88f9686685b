@@ -1,0 +1,8 @@
+
+
+   struct C         {}
+     struct C                 {}   struct C{}  struct C{}
+       struct C         {}
+       struct C              {}
+       struct C                 {}   struct C{}     {}   struct C{}  struct C{}
+     

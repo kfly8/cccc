@@ -1,0 +1,21 @@
+
+    extern{
+     
+         fn f() {
+   
+    unsafe{
+     
+      extern{
+     
+         fn f() {
+   
+    unsafe{
+    ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+ 1      ||||v|||(/*zRROR*/)||| {}
+      }
+        }
+   }
+        }
+          

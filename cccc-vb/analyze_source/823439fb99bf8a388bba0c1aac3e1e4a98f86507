@@ -1,9 +1,0 @@
-
-MoP
-#If NET96 Then
-    Sub N(a Astr)
-#Else
-    Sub N(a As Log)
-#End If
-  
-End Module

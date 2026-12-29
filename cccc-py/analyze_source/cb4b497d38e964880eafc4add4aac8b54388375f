@@ -1,6 +1,0 @@
-
-def(f(:
- match x:
-  case 0:1
-    case 2:
- guard

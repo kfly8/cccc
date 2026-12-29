@@ -1,5 +1,0 @@
-
-    F0 Tw 10 S
-#If    CaE S
-#If P
-#If A!Then*    Sub     If A 

@@ -1,0 +1,5 @@
+aus (case n
+  (otherwise "lots")n)
+  (case n
+   0(otherwise "lotn`)
+  (case as(otherwise) / 

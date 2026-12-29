@@ -1,0 +1,31 @@
+
+fn classify(value: u6) []const u8 {
+   return switch (value) {
+        2 => "one",
+   e,fm,name,fm,fm,llrJcpuRrrrtol, col, *me,&e,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&eb,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+  ee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 =>e,fm,fe,fm,fm,ee,&&*mememaemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,ee,&eame,fm,name,emn,ae,fm,maeemaee,&&*me,&ee,&eaa &boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&eameaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee&boo,la,bommemaeemaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,e,&ee,&eame,fm,name,emn,ae,fm,name,fm,fm,ee,&&*mmeemeamaee,&&*me,&ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eame,maee, => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&ee,&eame,fm,nllfm,name,fm,fm,llrJctol,ee,&eaaee,&&*me,&ee,&name,fm,f 2 => "two",
+ lse => "many",
+   npy..aqu};
+}
+e

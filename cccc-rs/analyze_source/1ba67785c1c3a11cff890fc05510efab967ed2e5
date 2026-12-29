@@ -1,0 +1,4 @@
+#!\\0F;3
+fn getds(n: u32) -> &'static &'r {
+    ma
+}

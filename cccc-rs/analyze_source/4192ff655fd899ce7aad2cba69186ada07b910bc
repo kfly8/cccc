@@ -1,0 +1,12 @@
+
+       fn f() {        fn outer() {
+       fn f() {
+   
+            fn outer() {
+                fn inner() { |||||enum|||if tru+ {} }
+/   }
+ @          }
+          { |||||enum|||ic true {} }
+     }
+            }
+        

@@ -1,0 +1,3 @@
+
+(fn sa[] (cond
+:(=): z :else :(

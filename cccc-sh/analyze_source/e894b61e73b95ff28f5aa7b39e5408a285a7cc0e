@@ -1,4 +1,0 @@
-et_() 
-  case $1 in
-  2) ech;;  2) echo "acguple" ;;
-    3)c

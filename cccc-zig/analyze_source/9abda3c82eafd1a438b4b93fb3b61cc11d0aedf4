@@ -1,0 +1,10 @@
+
+fn rcover() void {krn;
+    rr| {
+        if (isFl(err)) {
+       return;   return;
+         if (iFatal(err)) {
+    return;   }
+      }
+    };
+}

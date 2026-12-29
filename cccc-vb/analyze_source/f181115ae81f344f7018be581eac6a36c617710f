@@ -1,0 +1,9 @@
+
+MoP
+#If NET96 Then
+
+#Else
+    Sub N(a As Log)
+#End If
+  
+End Module

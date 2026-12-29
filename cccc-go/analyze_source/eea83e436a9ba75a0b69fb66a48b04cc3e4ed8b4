@@ -1,0 +1,12 @@
+
+         package p
+            func f(ch chan int) {
+    select {
+            case v := <-c :
+   p              "a coupl"
+    case 0:
+               case 2:
+       case 2:
+       default:
+          v
+ 

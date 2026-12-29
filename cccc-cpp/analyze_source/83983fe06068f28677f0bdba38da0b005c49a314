@@ -1,0 +1,1 @@
+operator co*() { explicit operator c*() {} 

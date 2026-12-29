@@ -1,4 +1,0 @@
-
-          fn sum_of_(max: u00) -> u32 {
-                let mut total      ;         fn sum_of(max: u32)       }
-        

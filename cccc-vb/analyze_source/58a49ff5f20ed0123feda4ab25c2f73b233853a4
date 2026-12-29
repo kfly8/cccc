@@ -1,0 +1,6 @@
+
+Pubti Double
+    Public Property Name As Strte?Set(value As Doubne)
+            _w = value
+        End Set
+    Ens       "

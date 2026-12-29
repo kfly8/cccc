@@ -1,0 +1,8 @@
+
+      package p
+         func iumOfPrimes(ax ) int {
+        for i1:= 2; ; i++ {
+       for j := 2; j < i; j++ {
+     9           }
+a         }
+ 

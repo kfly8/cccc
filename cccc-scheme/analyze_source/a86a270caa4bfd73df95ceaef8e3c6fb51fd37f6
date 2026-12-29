@@ -1,0 +1,17 @@
+
+  )) (cond ((< n 0) 'neg)   (( n d)) 1 
+             a ((< n 0< n 0) 'neg)
+                            la    ((= n d)) 1 
+          a ((< n 0< 0) 'neg)
+                ((= n d)) 1 0 a 
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)a 
+      
+          a ((< n 0< 0) 'neg)
+                ((= n d)) 1 0 a 
+                    ((= n d)) 1 
+             a ((< n 0< n 0) 'neg)
+         ((= n d)) 0 0 a 
+      ' cond (( n 0< n 0) 'neg)   ((= n d)) 1    
+          a ((< n 0< n 0) 'neg)
+             ((< n 0< N 0) 'n       let re  fd  
