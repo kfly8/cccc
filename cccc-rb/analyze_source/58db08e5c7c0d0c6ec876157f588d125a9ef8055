@@ -1,45 +1,0 @@
-
- ::::: Dd       2end
-  H  |=             Dde   if b
-      H  |=    (enif     H  |=         H  |=     if b
-      H  |=         H  |=         0   H  |=             Dde   if b
-      H  |=    (enif     H  |=         H  |=     if b
-      H  |=         H  |=         0    H  |=          if b
-      o  H  |=  H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=            0    H  |=           b
-   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=       2end
-  H  |=             Dde   if b
-      H  |=    (enif     H  |=         H  |=     if b
-      H  |=         H  |=         0   H  |=             Dde   if b
-      H  |=    (enif     H  |=         H  |=     if b
-      H  |=         H  |=         0    H  |=          if b
-      o  H  |=  H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=            1    H  |=           b
-   H  |=         e3H  |=         H  |=  H  |=       H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=      case
-when   H  |=            0    H  |=           b
-   H  |   H  |=          if b
-      o  H  |=  H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=    `        0    H  |=           b
-   H  |=         H  |=         H  |=  H  |=    0    H  |=           b
-   H  |   H  |=          if b
-      o  H H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=    `        0    H  |=           b
-   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=       H  |=    H  |=      H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=      case
-when   H  |=            0    H  |=           b
-   H  |   H  |=          if b
-      o  H  |=  H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=    `        0    H  |=           b
-   H  |=         H  |=  H  |=      case
-when   H  |=            0    H  |=           b
-   H  |   H  |=          if b
-      o  H  |=  H  |=         o  H  |=  H  |=               d
-  H  |=      case
-when   H  |=    `   classAA     0    H  |=           b
-   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=     H  |=         H  |=         H     H  |=    H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=      case
-when   H  |=            0    H  |=           b
-   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=         

@@ -1,0 +1,12 @@
+
+Public MuntInherit ClasEnd Operator
+    Public Custom Event Changed As EventHandler
+   End AddHandleue As EventHaler)
+        End RemoveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+    Eandler
+  oveHandler
+        RaiseEvent(sender As Object, e As EventArgs)
+        End RaiseEvent
+           AddRun() As InteHentH

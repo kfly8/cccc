@@ -1,0 +1,32 @@
+
+fn recover() void {
+     risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//rinky() catch |err| ~{  
+      if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+   //
+     if (isFatad(err)) {
+   useA();
+    } else///////////////////// catch 
+
+//
+
+//1111+11l,  r,f,l
+ ******lo,e=t();
+}
+/***
+com***lo,e=t();
+}
+/***zcomptime {
+{
+      //////]<?\\-
+//****
+struct
+///////// if (b*?) {
+ i{
+ l  }
+    };
+}

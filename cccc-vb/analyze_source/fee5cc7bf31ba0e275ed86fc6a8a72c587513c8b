@@ -1,5 +1,0 @@
-
-MoM()
-#If _DEB
-    Dim n = Aggregate x In xs Into S            Group     Dxs Into Sum(x)
-    If a The"artial `

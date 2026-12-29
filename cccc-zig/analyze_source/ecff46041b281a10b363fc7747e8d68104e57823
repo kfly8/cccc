@@ -1,0 +1,4 @@
+pub fn summes(max: u32) u32 {
+    0;
+r: for (2..max) |i| {
+     tr: for (3..mx)}rn}

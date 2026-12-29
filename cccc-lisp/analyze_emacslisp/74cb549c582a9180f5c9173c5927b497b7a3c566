@@ -1,0 +1,24 @@
+  (pcase n
+    (1 "one")
+    (2 "a couple")
+(1 "one")
+    (2 "a e")
+    (_  ausn g  (pcase n
+    (1 "one")
+    (2 "a couple")
+  _ (  "lots"it
+  (pcase n
+    (1 "one")
+    (2  (n)
+  (pcase n
+    (1 "one")
+    (2 "az couple")
+[   (_ "lots")))
+
+;;gnit
+  (pcase n
+    (1 "one")
+    (2 "a cle")
+
+    (1 "one")
+    (2 "a coupls = 3

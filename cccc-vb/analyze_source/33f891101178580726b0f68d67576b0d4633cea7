@@ -1,0 +1,4 @@
+
+   = From c In cust In orders
+     Into Sumers, ors
+     Into Then Foo()

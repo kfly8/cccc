@@ -1,7 +1,0 @@
-
-enumPublic Munr
-    Public Custom Event Chnged As EventHandler
-        AddHandler(EventHandler)
-        End AddHandler
-        RemoveHandler(value As EventHandler)
-    Interface

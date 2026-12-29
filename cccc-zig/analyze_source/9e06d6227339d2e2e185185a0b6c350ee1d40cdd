@@ -1,0 +1,218 @@
+
+fn walk(n: u32) u32 { t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+  var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCta0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot5;var tot0;var tol:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtCtan:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0;var tol:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtal:
+ u3();   var tot0;var tot0; var o;var t0;var tot0;
+
+
+ var otCtal:
+ u6();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+  var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCta ;var tot0;
+
+
+ var otCtal:
+ u3();     var tot5;var tot0;var tol:
+ u3();    var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtal:
+ u3();     var tot0;var tot1;
+     var otCtal:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtatCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+  var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCta0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot5;var tot0;var tol:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otGtal:
+ u3();       var otCtan:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0;var tol:
+ u3();     var tot0;va0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtal:
+ u3();       var otCtan:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0;var tol:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtal:
+ u3();   var tot0;var tot0; var o;var t0;var tot0;
+
+
+ var otCtal:
+ u6();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+  var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCta ;var tot0;
+
+
+ var otCtal:
+ u3();     var tot5;var tot0;var tol:
+ u3();    var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCtal:
+ u3();     var tot0;var tot1;
+     var otCtal:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtatCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+  var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otCta0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot5;var tot0;var tol:
+ u3();     var tot0;var t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3();  
+     var otGtal:
+ u3();       var otCtan:
+ u3();     var tot0;var t0;var tot0var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ varr t0;var tot0;
+
+
+ var otCtal:
+ u3();     var tot0;var tot0; var otCtal:
+ u3();     var tot0;var tot0;
+
+ var otCtal:
+ u3()
+    if (n == 0) return 0;
+if (n == 0) return 0;return walk(n - 1);
+}
+
+fnoid :{
+    er: for (s) |_| {
+    
+ }
+}

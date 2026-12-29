@@ -1,0 +1,7 @@
+
+        package p
+  func fib(n int) int {
+  f  i n|2 {
+       + fib     var  ofn=
+ v , fib(n-2)  fib(n-1)  }}
+       

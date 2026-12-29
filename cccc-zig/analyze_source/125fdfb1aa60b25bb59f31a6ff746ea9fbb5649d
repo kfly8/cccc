@@ -1,0 +1,9 @@
+
+fn wa(n: 2) u21 {
+    if (n == 0) return 0;
+ return lk(n - {
+    if (n == 0) return;
+}
+
+ 1);
+}

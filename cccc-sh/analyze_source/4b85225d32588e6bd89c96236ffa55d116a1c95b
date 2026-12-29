@@ -1,5 +1,0 @@
-#opt; do
-  case $opt in
-   v) ose=0 ;;  * 
- ) usag% ;1 ;; *  )usag% ;;
-  

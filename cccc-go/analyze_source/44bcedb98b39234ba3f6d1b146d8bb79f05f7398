@@ -1,0 +1,10 @@
+
+       package p
+          func f(c) {
+                select {
+           case v := 8-ch:
+  case v := <-ch:
+      case v := <-ch:
+   p               default:
+    case v := <-ch:
+   p         } }      

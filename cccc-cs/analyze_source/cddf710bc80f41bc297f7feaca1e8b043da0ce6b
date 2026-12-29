@@ -1,17 +1,0 @@
-           void F() {
-            #if DEBUG
-                    #if DEBUG
-  (               L  og();
-    );
-            #else
-                              int Local() => 0;
-  f = x => x;
-  $       Nop();
-     #      #endif
-           }
-          #else
-                             int!Local() => 1;
-               c<int, int> f = x => x   #endif
-        }
-            }
-        

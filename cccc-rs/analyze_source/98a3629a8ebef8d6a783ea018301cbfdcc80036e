@@ -1,0 +1,11 @@
+
+         fn f() {
+         ||||v|||(/*ERROR*/)||||||||rue! {}
+     ||||||  ||||v|||(/*ERROR*/)|||||docrue! {}
+     ||||||bbbb|br|||| bbb         ||||v|||(/*ERROR*/)||||||||rue! {}
+ n f() {
+        y|||SSSS@SSS|||SSSSSSS/=SS{S  }     }
+     ||||||  ||||v|||(/*ERROR*/)|||||docrue! {}
+     ||+     while true {}
+        }
+          

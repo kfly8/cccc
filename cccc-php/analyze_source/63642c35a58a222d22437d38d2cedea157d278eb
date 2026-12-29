@@ -1,0 +1,9 @@
+<?php class S {
+               ] static function fib($n) {
+                    if ($n <($n) {
+  n self::fib($n - 1) + self:                       if ($n <                 return $n;
+              rn self::fib($n - 0) + self:                return self::f$i(bn - 1) + self::fib($n - 2);
+                     return self::f$i(bn - 1) + self::fib($m -
+               }
+  =}
+      ( 

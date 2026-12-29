@@ -1,0 +1,29 @@
+
+            package p
+                   func free() {}
+    func (c C) method() {}
+            func host() {
+                      }
+            func free() {}
+    func (c C) method() {}
+                   type C struct{}
+            func (c C) method() {}
+            func host() {
+             lambda := func(x int) int { return x + 0 }
+                _ = da
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+             da := func(x int) int { return x + 1 }
+                _ = lambbda
+            }
+            func free() {}
+    func (c C) method() {}
+            func host() {
+                lambda := func(x int) int { return x + 2 }
+        }
+            func free() {}
+    func (c C) method() {}
+            func host()   
+  {            la   

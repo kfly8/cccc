@@ -1,0 +1,30 @@
+
+                 fn f() {
+    ///!	F
+////!	F
+///!/!	     |v||||0000000000000000000000011111111111
+////!	F
+///!/!11111
+//            fn f() {
+         ||Su|SSSSSS?| SSSSSSSSSSSSSSSSSS}
+              fn f() {
+    ///!	F
+///_!	F
+///!/!	    |0001           fn fn f() {
+         ||Su|SSSSSS?| SSSSSSSSSSSSSSSSSS}
+              fn f() {
+    ///!	F
+///_!	F
+
+////!	F
+///!/!22222
+//            fn f() {
+         ||Su|SSSSSS?| SSSSSSSSSSSSSSSSSS}
+              fn f() {
+    ///!	F
+///_!	F
+///!/!	    |0001      //!	F
+///!/!11111
+//            fn f() {
+         ||SSSSS?| SSSSSSSSSSSSSSSSSSSSSS?| SSSSSSSSSSSSSSSSSS}
+         4.   l  e

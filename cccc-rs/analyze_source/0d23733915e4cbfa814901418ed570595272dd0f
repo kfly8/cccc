@@ -1,0 +1,6 @@
+#!// Fixtur: fo
+            fn f() {
+                while true {}
+         loop {}
+       }
+{S  }     ||| 

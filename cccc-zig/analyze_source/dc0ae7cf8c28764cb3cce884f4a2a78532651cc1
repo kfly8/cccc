@@ -1,0 +1,7 @@
+fn recover() v{
+    riser|r {
+  if (isFatal()) {
+   } else if (b) {rn;
+    }
+   };
+}

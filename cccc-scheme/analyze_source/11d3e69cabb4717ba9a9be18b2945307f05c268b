@@ -1,0 +1,7 @@
+)
+(do q e (    x (for/sum st (for/sum ((n (in-vens lst)
+            x (for/sum st)
+   (for/sum ((n (in-lisx l       x (       (for/sum ((n (in-li*t lst)) #:wh    x (for/sum st (for/sum ((n (in-vens lst)
+            x (for/sum st)
+   (for/sum ((n (in-lisx l       x (       (for/sum ((n (in-li*t lst)) #:whn (even? n)
+    

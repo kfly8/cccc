@@ -1,0 +1,9 @@
+
+Modude P
+    Sub M()
+#If _DEBUG Then
+        Log("a")
+#ElseIf TRACE AndAlso Not{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{ RELEASE Then
+        Log("b")
+#Else
+   impleId

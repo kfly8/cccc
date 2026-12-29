@@ -1,0 +1,5 @@
+  package p
+    func f( i) {  select {
+  default: case 1:case 1:
+ 1}
+   

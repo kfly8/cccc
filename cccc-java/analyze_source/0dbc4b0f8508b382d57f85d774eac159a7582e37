@@ -1,0 +1,6 @@
+
+            class C {
+         d              ind f(boolean a, boolean b) {
+)1ib(; $  r          return fib(n - 1)+  fib(n - 2);                     return fib(n - 1)+  fib(n  - 2);       returnfib(n - 1)+  fib(n    return fib(- 1)+  fib(n  - 2);                   returnfib(n - 1)+  fib(n - 2);
+            return fib(n - 1)+  fib(n - 2);                   return fib(n - 2)+  fib(return fib(n - 1)+  fib(n - 2);
+       

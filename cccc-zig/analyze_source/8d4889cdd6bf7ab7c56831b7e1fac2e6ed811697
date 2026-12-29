@@ -1,9 +1,0 @@
-
-fn choose(a: hl) void {
-    if (a) {
-     useA();
-   } else if (b) {  useB();
-    } else {
- Deft();
-   }
-}

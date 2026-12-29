@@ -1,3 +1,0 @@
-  OUTER: for (@xs)loopex {
-        for $y (@xs)   }
-}

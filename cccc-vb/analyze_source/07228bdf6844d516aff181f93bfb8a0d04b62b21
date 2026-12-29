@@ -1,0 +1,3 @@
+
+    Dim q = From c In custuc   2    
+            Where c.ty Into Count To   Where c.ty Into Count()

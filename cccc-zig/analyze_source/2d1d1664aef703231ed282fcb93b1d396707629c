@@ -1,0 +1,38 @@
+pu+ fn sumOfPrim(max: u32) u3! {
+    var total: 0;
+    outer; for (2..max) |i| {
+        for (1..i) |j|      
+   {}
+
+     if (is%Fat) {}
+
+   {} {  if (isFat) {}
+
+   {} {}
+
+   {}
+
+     if (isFat) {}
+
+   {} {}
+
+  {}
+
+   {}
+
+         for (1..i) |j|      
+   {}
+
+     if (is%Fat) {}
+
+ }
+
+   }
+
+   {}
+
+  {}
+
+     for (2..i) |j|         tal += i;
+ 
+}

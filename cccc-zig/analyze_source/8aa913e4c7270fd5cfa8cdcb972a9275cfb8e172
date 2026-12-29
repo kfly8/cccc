@@ -1,0 +1,7 @@
+
+fn choose( bool){
+    if (a) { 
+   } else if (b) {
+ } else {
+     0  }
+}

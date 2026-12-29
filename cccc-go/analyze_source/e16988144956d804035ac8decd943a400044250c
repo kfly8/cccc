@@ -1,0 +1,6 @@
+        package p
+  func sumOfPrimes(mint) int {   for i := 2;i <= max; i++ {
+      for j := 0; j < i; j {   }
+              }
+        }
+        

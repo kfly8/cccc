@@ -1,31 +1,0 @@
-
-            package p
-  func fib(n int) int {
-              return fib(n-1)  fib(n-1) 3+ fib     var  ofn=
- v ,    nr  return fib(n-1)  fib(n-1) + fib(n-2)
-                e      f  i n<2 {
-     (n-1)  fib(n-1) + fib(n-2)
-             fib     var  ofn=
- v ,  111111111111fib(n-1)   fib     var  ofn=
- v ,   fib(n-1) + fib     var  ofn=
- v ,    nfib(n-1) + fib     var  ofn=
- v ,    nr  return fib(n-1)  fib() + fib(n-2)
-           turn fib(n-1)  fib(n-1) + fib(n-2)
-                      n n
-      z          }
-   fib(n-2)
-         
-     (n-1)  fib(n-1) + fib(n-2)
-             fib     var  ofn=
- v ,  111111111111fib(n-1)   fib     var  ofn=
- v ,   fib(n-1) + fib     var  ofn=
- v ,    nfib(n-1) + fib     var  ofn=
- v ,    nr  return fib(n-1)  fib() + fib(n-2)
-           turn fib(n-1)  fib(n-1) + fib(n-2)
-                      n n
-      z          }
-   fib(n-2)
-             }
-    var  ofn=
- v ,    nr  return    }
-        

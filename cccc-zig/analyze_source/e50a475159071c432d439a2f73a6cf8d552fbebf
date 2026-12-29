@@ -1,0 +1,15 @@
+
+fn classify(value: u6) []const u {
+    return switch (value) {//***
+inline
+ switch (value) {
+    
+
+//***
+inline
+//*****
+//
+  A ny..}**
+//
+  A ny>.};
+}

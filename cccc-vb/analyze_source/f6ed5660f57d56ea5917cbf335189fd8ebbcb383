@@ -1,9 +1,0 @@
-
-PucislMwuble
-    Public Property Name As Str    Get
-            Return _w
-        End Get
-        Private Set(valus Double)
-  Property
-    Public  S
-) p

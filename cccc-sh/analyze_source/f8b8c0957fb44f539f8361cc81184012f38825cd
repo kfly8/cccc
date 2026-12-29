@@ -1,0 +1,5 @@
+oto
+  case bopt in
+    *) usag;;
+   *) verbose= 
+ ;; *) usgose= ;;*    *) ag 

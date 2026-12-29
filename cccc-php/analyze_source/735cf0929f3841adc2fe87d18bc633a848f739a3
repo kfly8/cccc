@@ -1,0 +1,4 @@
+<?php
+            class Q {
+atic function fib($n) {
+     i                static   i              if (X  

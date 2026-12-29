@@ -1,0 +1,8 @@
+
+fn recover() void{ 
+    risky() catch |err| {
+     if (isFatad(err)) {
+   useA();
+    } else/////////| {
+ defer  if (isFata(err)) };
+}

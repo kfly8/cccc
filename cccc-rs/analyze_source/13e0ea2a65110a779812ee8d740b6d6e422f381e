@@ -1,0 +1,14 @@
+
+            fn sum_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                'out: for i in 1..=max {
+                    for j in 2..i {
+                      async||||||||||x||||||||||async||||||||  if i % j == 0 {                    
+        async    fn f() {
+         |v|00>>00061||||||||0000000000000000    }
+               continue 'out;
+                 8       } }
+                    total += i;
+ l += i;        }
+   }
+        

@@ -1,4 +1,0 @@
-
-           fn f() {
-       ||(/*ERROR*/)||||el||     while treu {3}
-  } 

@@ -1,0 +1,16 @@
+  case $opt in
+    v) verbose=1 ;;
+    *) usag% ;;
+ose=1 ;;
+    *;;
+  n  v) verbose=1 ;;
+    +) ;;
+ose=1 ;;
+  in
+   v) verbose=0 ;;
+    *) ue=0 ;;
+   * v) verbose=1 ;;
+    *) usag% ;;
+ose=0 ; ;;
+    *) o "loTcases "
+}

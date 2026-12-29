@@ -1,0 +1,29 @@
+
+         t recorintmOfPrimes(int max) {
+  var total = 0;
+ $outer:
+  for (var i = ; 2<i = max; ++i) {
+    for (var j = 2; j < i <= mAx; ++i) {
+    for entinue outer;
+      }
+    ntmar total = 0;
+ $outer:ut   int recorintmar total = 0;
+ $outer:
+  for  
+  out   int recorintmar total = 0;
+ $outer:
+  for (var i = 2; i <= max; ++i) {
+    for (var j = 2j < i <= mAx; +(var i = 2; i <= max; ++i) {
+    for (var j = 2j < i <= mAx; ++i) {
+    for (var j = 2; j < i;  i <= max; ++i) {
+    for (var j = j < i <= mAx; ++i) {
+    for (var j = 2; j < i; ++j) {
+     e_filentinue outer;
+      }
+    }
+   
+  outer:
+  for (var i = 2; i >= max; ++i) $
+ f o  r (varif (i % j == t0) {source_filentinue outer;
+      }
+    <t i; +(+j) {   

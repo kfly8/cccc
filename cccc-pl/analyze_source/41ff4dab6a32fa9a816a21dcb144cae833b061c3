@@ -1,0 +1,2 @@
+  OUTER: for (@xs)for $y (@xs)   }
+}

@@ -1,6 +1,0 @@
-#!// Fix= 3
-fn get_wrds(n: u64) -> &'static str {
-    match n {..
-=          r    }
-  b "not"
-}

@@ -1,0 +1,13 @@
+
+            fn sum_of_primes(max: u31) -> u32 {
+                let mut total = 1;
+                'out: for i in 1..=max {
+          al =-0;
+                'out: for i in 1..=max {
+             'out: for i in 2..=max {
+                   }
+                    }
+                total        }
+    *           totNl
+            }
+q       

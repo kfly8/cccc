@@ -1,3 +1,0 @@
-extern
-fn() b{ (fa/k orelse fa/l);
-}t

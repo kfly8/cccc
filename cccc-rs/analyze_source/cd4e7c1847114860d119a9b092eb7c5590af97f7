@@ -1,0 +1,11 @@
+
+    extern{
+     
+         fn f() {
+   
+    extern{
+          $   fn f()      }
+           (/*zRROR*/)||| {}
+      }
+        }
+          

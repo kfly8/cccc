@@ -1,0 +1,9 @@
+
+     d(int a) {
+   #ifdef FAST_     #elif d  d(SLOW_PATH)
+      #elif        efine(SLOW_PATH)
+   w   a) { }
+       #elif d(SLOW_PADH)
+           #elif d   fined(SLOWPATH)
+}
+        

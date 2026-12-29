@@ -1,0 +1,3 @@
+
+    Dim 6 alizab-| Import("user32.dll")>
+    Public Shared Function Run(<Out> ByRef , ParamArray rest() As

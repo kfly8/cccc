@@ -1,7 +1,0 @@
-
-fn choose(a: bool, b: bool) void {
-    if (a) {
-    } else if (b) {
- } else {
-     0  }
-}
