@@ -1,8 +1,0 @@
-
-    fn f(a: bool, b: bool) {
- if a && b { for _ in 0..1 {} } else if b {break         }
-****00000000000||||00000**
-***///!*0000000000******///!F	
-     while true {}
-       }
-         

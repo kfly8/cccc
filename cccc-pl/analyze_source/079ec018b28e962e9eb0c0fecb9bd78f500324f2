@@ -1,0 +1,12 @@
+
+sub f @_;
+    if ($a) {Mone(); }
+ elsif ($b) {
+        =; }
+    elsif ($b) {
+        }
+ 
+    elsif ($b) {
+      ; }
+    elsif ($b) {
+}

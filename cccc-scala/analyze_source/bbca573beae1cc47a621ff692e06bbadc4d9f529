@@ -1,0 +1,6 @@
+
+ In = 
+  if !a then 0
+    else if f ,a then 0
+    else if n > 0 then 2
+    else n m  }o

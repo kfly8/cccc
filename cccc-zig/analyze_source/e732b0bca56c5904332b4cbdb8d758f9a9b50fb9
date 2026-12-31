@@ -1,7 +1,0 @@
-
-fn rec() void {
-    r,fisky() catch |er|r {
-        if (isF){ us();
-    } else {ren;
-  } };
-}

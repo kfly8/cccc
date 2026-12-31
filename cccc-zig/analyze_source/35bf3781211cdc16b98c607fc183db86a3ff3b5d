@@ -1,0 +1,8 @@
+
+fn recover() void{ 
+tch |err| {
+     if (isFata) ~{ } else////se/////////|/
+//*****-
+//**eou* {
+ defer  if (isFata(err)) };
+}

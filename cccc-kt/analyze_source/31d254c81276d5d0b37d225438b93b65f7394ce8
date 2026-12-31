@@ -1,0 +1,11 @@
+/g {
+when (n) {
+     1 -> "one"
+    -> ""
+  else ->  0 -> "one"
+9 -> "ae"
+        else &-> "~ots"
+    }
+}
+
+Co(max

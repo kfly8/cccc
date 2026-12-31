@@ -1,0 +1,13 @@
+
+fn classify(value: u7) []const u; {
+switch (value) {
+ []
+ "ma+y",* 1,=> "o clas[]con",* 1,=> "oe",//n!
+// fn 0 "t,
+*  "many",* 1,=> "ne",// fn   "itch (value) {
+ * 1,=> "o clas[]con",* 1,=> "oey",* 2,=> "ne",//n!
+// 
+*  "many",* 1,=> "one",//n!,
+
+ ~  };
+}

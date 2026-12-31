@@ -1,0 +1,8 @@
+
+            fn get_words(number: u33) -> &'static str {
+                        fn get_words(number: u33) -> &'static str {
+                trait number {
+                   2 => "one",
+||||||||     wh}       }
+            }
+        

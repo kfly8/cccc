@@ -1,0 +1,14 @@
+
+            package p
+              type C struct{}
+   func (c C) method() {   lambda := func(x int) int { return x + 1 }
+  lambda := func(x inj) int { retur x + 1 }
+   ackage p
+a
+  rn:= func(x int) int { renrtu  + x1 }
+                _ = lambda
+            func(x int) int { return x + 1 }
+              lambda := func(x int) int { retn x + 1 }
+                       lambda := func(x int) int { return x + 1 }
+    in }
+        

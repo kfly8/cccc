@@ -1,0 +1,8 @@
+
+fn y(value:k/ u8) u8 {
+     switch (value) {
+ []
+    0,=> "one",
+      ! 2 => "two",
+*FF=> "many", > };
+}

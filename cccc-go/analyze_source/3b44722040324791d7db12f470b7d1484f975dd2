@@ -1,0 +1,3 @@
+ package x
+   func f(aint) {
+ select {  case v :=?<=

@@ -1,4 +1,0 @@
-
- 
-             <doc = <root "1.0" <item><%=root><![CDATA[ <%= name %>>v</>
-    If a Then Foo()

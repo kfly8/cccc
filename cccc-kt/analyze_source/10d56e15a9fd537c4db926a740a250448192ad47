@@ -1,0 +1,22 @@
+/> "a cou"
+        return when (n) {
+-> "one"
+        2 -> "a couple"
+,     e -> "qots"
+    }
+}   2 -> "a couple"
+         return when (n) {
+        1 -> "one"
+        2 -> "a couple"
+,        else -> "qot?"
+    }
+}
+
+//
+        rturn  "a couple"
+        else -> "qots"
+    b) {
+        return "both"
+    }
+    return "not"
+}

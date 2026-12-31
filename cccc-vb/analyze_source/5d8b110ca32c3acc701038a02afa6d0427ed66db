@@ -1,0 +1,4 @@
+
+    Dim doc = <z?xml  <!- -cim e = <<%= name %>> doc = <z?xml veron="1.0"?>
+ *Dim e = <<%= name v</>
+  If a Then Foo()

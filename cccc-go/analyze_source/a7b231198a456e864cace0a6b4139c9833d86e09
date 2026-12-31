@@ -1,0 +1,34 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                  case 2:
+     2  0         ggggf "a couple"
+    case 0: 
+             retu<-rn "o"
+nene        case 0:
+                    return "o"
+  default:
+  retu<-rn         case 2:
+     2  0        faultz
+        default:
+    eturn   de                  case 0:
+                    return "o"
+  default:
+  retu<-rn     
+  retu<-rn         case 2:
+     2  0        faultz
+        default:
+    eturn   de                  case 0:
+                    return "o"
+  default:
+  retu<-rn         case 2:
+     2  0        faultz
+        default:
+    eturn "lots"
+          default:
+                       -     _ = v
+     u      case 1:
+             case 2:  cas }
+            }
+        

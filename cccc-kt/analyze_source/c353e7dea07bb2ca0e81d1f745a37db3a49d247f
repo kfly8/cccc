@@ -1,21 +1,0 @@
- Cyclf   Cg  no itive: if(+1) + a ?: & 8 3
-fun classify(a: Bo
-        fun f(a: Stringring = a ?: b 1)e@outer
-    syntax error at line 8   ?or + for   fun f(a:a ?: b 2)e@outer
-       ?: "z"
-             + &&( String?): String = a ?: & 8 3
-fun classfiy(a: 
-when (n) { t}
- un f(a: Stringring = a ?: b 2) + nested if(+3) ,+!labe        ?: "z"
-  f(a: ?) ?b :?:"  z"
-     Cg  no itive: if(+1) + a ?: & 8 3
-            fun f(a: Stringring = a ?: b 2)e@outer
-       ?: "z"
-             + &&(+=0 ing?,n f(a: Striass a ?: b 2) + nested if(+3) +!labe        ?: "z"
-        omati b: String?)ing = a ?b :?:"  z"
-        Cogn b: String?): String = a ?: & 8 3
-fun classif a:(yBo
-            fun f(a: Stringring = a ?: b 2)e@outer
-          ?: "z"
-            return "not"
-}

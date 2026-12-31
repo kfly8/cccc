@@ -1,6 +1,0 @@
-
-        package p
-  func F(n int) int {
- n|0 {
-  ib     rn fib  fib(n-1)  } }
-       

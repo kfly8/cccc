@@ -1,0 +1,6 @@
+  package p
+   func f(an int) { select {
+ case v :         case v := <-ch:       default:
+     
+  }           }
+     

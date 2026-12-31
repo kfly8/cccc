@@ -1,0 +1,4 @@
+ #if d(A) &&efined(B)
+    #if ged() && ope(B)
+    #endif
+     

@@ -1,0 +1,14 @@
+
+      (defn classify [n]
+            (cond
+          cond
+                (< n 0) :e
+                (= n 0) :zend
+ R   d
+     (< n 0) :neg
+    (= n 0) :zer         :else :
+                (=  0) :zero         :else :pos ##       ` (= n 0) :zeffr
+oftim  :else :
+            (= n 0) :zero
+             :else :pos       (= n 0) :zero
+fffFfff 

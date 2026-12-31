@@ -1,9 +1,0 @@
-
- G   Dim q = In customeers
-;M()
-#If _
-Mp Ito()
-#If _
-MpIn productd Equals p.Mdub M()
-#If _
-Module M 

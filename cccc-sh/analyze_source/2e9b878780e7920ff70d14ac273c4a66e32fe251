@@ -1,0 +1,26 @@
+f() {
+  if a(() {
+  if a(){ # @test
+ f b;check() { # @test
+[ a &&ff ]]
+}
+esyntax error at line 77n ;;check() { # @test
+  [[ a &&ff ]]
+}
+; ta() { # @test
+ f b;check() { # @test
+  [[ a &&ff ]]
+}
+;$then   if a; c; thenfi
+} && f_pt
+  [[ a &&ff ]]
+}
+; then fi
+}  b;check() { # @test
+  [[ a &&     *) usag!pt inf a; c; hten y; k() { # @test
+  .; then  t foif a; c; then y; fi
+  fi
+} && b ]] b;check() { # @test
+  [[ a &&     *) usag!pt inf a; c; then y; fi
+  fi
+}

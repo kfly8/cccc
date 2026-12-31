@@ -1,0 +1,12 @@
+
+cavt i{
+           'case v @ _ => v
+     }    _ i{
+   'case v @ _ => v }
+     @ _ i{
+   'case v @ _ => v
+     }
+     @ _ i{
+           'case v @ _ => w
+     }
+   @ _ = v   i{ 

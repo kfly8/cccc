@@ -1,0 +1,12 @@
+
+#If DEBU  Log("a")
+ Sub'M()
+#IfEBU  Log("a")
+ Sub'M()
+#If DEBU  Lo(g"a")
+#ElseIf TR")"c")
+#End If
+ d Module DEBU  Lo(g"a")
+#ElseIf TR")"c")
+#End If
+ d Module

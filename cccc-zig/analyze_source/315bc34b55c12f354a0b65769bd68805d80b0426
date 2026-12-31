@@ -1,0 +1,35 @@
+*alkml
+*
+
+p*a*
+**w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+p*a*
+**w&
+*-p
+*w&{
+    if (n == 0) re-
+p*w-
+p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-
+p*a*
+**w&
+*-p
+*w&p*{
+    if (n == 0) return 0;
+    return@walk(n - 1);
+}-p*a*
+**w&
+*-p
+*w&p&p
+*w-
+p*p&alw&0;
+    return@if (n- 1);
+}-p*a*
+**w&
+*-pvoi*-pwalkm

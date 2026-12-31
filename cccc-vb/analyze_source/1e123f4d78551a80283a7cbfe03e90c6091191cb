@@ -1,0 +1,27 @@
+
+    preserveTry
+ed)
+    Catch ex As IOExceptio       If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+         Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch   F 
+inally
+        Baz()
+  rveTry
+ed)
+    Catch ex As IOExceptio       If a Then Foo(shared)
+    Catch ex As IOException When ex.HResult = 1
+        If b Then Bar()
+    Catch(  F 
+inally
+        BCatch   F 
+inally
+        Baz()
+    End T  E                     Baz()
+
+ T    End T > >).E

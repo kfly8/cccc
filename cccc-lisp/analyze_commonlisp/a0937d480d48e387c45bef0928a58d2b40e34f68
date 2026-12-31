@@ -1,0 +1,1 @@
+(defstruct f)+(defstruct tf))(defstruct  

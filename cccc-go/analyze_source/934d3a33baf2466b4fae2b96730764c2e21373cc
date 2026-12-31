@@ -1,0 +1,3 @@
+
+     package p   func f(a olnt) {;   select {
+  case v , E<-ch: {

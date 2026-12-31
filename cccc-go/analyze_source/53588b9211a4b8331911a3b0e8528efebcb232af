@@ -1,0 +1,38 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                case v := <-ch:
+   p          returf "a couple"
+    case 1:
+      e                case 2:
+             default:
+      retu<-rn "o"
+ne                case 2:
+             default:
+   rf "a couple"
+    case 1:
+      e                case 2:
+             default:
+      retu<-rn "o"case 2:
+             defau p                :
+   urf "a couple"
+    case 1:
+      e         case 2:
+             default:
+      retu<-rn "o"
+                case 2://F
+             default:
+        d    returf "a couple"
+    case 1:
+      e       case 1:
+      e                case 2:
+4             default:
+   case 1:
+      e                case 2:
+             default:
+      retu<-rn "o"
+ne                case 2:
+       ;    a default:
+        default:
+    ckageeturn "l /o

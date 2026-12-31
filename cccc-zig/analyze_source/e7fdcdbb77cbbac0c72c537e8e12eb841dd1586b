@@ -1,0 +1,9 @@
+
+fn recover() void{ 
+    risky() catch |err| {
+     if (iFata) { } else/////
+/////////|/
+//*****-
+//**eou* {
+ defer  if (isFata(err)) };
+}

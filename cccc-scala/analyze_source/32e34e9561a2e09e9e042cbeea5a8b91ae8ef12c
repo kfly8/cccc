@@ -1,7 +1,0 @@
-
-  n match {
-      case 1 =>            case i: Int if i > 0t S {
-    ear            case 1 => "one" case _ if p     case _ =>             case _ => "other"
-          }
-              }
-         

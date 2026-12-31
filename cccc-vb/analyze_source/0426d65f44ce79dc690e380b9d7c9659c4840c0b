@@ -1,0 +1,10 @@
+
+#
+#If A T    Foo()
+  = x.@id
+    #If A T    Foo()
+    Dim v = x.@idns:at    Ro()
+    Dim v = x.@id
+    #If A T    Foo()
+    Dim v = x.@idns:    v = x.@idns:attr<
+!key

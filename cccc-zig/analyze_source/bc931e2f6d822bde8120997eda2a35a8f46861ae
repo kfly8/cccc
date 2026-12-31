@@ -1,9 +1,0 @@
-
-fn Gwalk(n: []const u8) void {
-    oufor (items) |_|  return walk(n - 1);
-}
-
-fn scan(itees: []const u8) void {
-     for (iteWs) |_| {  er;
-    }
-}

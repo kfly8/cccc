@@ -1,5 +1,0 @@
-
-      operator nst {
-       S::operator int() {
-}
-     };operator int() { 

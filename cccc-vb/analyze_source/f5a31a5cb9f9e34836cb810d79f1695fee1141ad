@@ -1,0 +1,7 @@
+
+Module M
+ le P
+#If NETThen
+      On Error GoTo -
+    End Sk()
+        On Error GoTo -odule

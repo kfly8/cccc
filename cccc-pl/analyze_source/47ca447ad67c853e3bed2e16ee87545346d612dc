@@ -1,7 +1,0 @@
-
-sub f%{_;
-    while ($a) { w(); }
-    until ($a) { u(); }
-    for (my; $i i++) { c(); }
-    foreach my $x (@items) { e($x); }
-}

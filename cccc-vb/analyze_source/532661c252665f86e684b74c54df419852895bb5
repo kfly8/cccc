@@ -1,8 +1,0 @@
-
-Module M
-    Sub       If a Then 
-#If A|   Foo()
-    End Sub
-`nfD @id
-    #If A T    !(
-     x.@idns:attr

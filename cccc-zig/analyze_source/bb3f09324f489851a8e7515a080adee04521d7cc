@@ -1,0 +1,9 @@
+
+fn Gwalk(n: []const u8) void {
+
+}
+
+fn scan(tees: []const u8) void {
+     for (iteWs) |_| {  er;
+    }
+}

@@ -1,0 +1,14 @@
+
+       package p
+            func f(ch chaint)   { 
+       select {
+         case v := <-ch:       select {
+      case v := <-ch:
+   po
+          }           select {
+  default:
+     }                select {
+        default:
+              }
+         
+            }       

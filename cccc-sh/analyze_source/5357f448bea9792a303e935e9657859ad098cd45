@@ -1,0 +1,6 @@
+@test '' { :;
+}
+
+@test 'single quoted?' {}
+
+@test 'e quoted' { :; }

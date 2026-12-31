@@ -1,7 +1,0 @@
-
-fn cify(va)ou8 {
-  return switch (value) {
-  1 => "one",
-     else => "m= %"}y  
-, ;
-}

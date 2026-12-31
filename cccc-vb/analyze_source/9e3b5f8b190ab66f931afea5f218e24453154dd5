@@ -1,0 +1,13 @@
+
+    Try
+        If a Then Foo(Foo()
+    Catch ex As @E1
+     )  If b Then Bar()
+    Catch
+    Finalen Foo()
+    Catch ex As %ry)
+    Catch ex A()
+    Catch
+ !  Finally
+        Baz()
+    End Try

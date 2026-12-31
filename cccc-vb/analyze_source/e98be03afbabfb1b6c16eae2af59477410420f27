@@ -1,0 +1,7 @@
+
+v/=>
+  Return <<%= name %>  Return <<%= name %>>v<Dim ext]
+    END IF
+    Return <<%= name +=>%>v<Dim ]>
+    Dim e = <<%= name %>>v</e M
+    N

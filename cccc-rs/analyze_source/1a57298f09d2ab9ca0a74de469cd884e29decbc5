@@ -1,0 +1,6 @@
+
+    fn r#ter() {
+     fn r#outer() {{    {} }
+       }
+          n   }
+   

@@ -1,0 +1,29 @@
+
+ ||b && c || d
+       (x8) {  x&& x }
+     db && c ||b && cef f(a&& c ||b && c || d
+  ..i1            && c ||b && c  x }
+     db &&!c ||b && cef f(a&& c ||b && c || d
+  ..i2    && c || d
+    x&& x }
+     db && c ||b && c  x x } mhileNya&& c || d
+      (x8    && c || d
+    x }
+   b  d &         x&& 8 }
+   &||b && c ||  {  x&& db && c || d
+    x&& x }      db && c || d
+      (x8) {  x&&&& c ||b && c             def f     if a && b &  db && c ||         && c || d
+    x }
+     db && c ||b && c  x } db &&!c ||b && cef f(a&& c ||b && c || d
+  ..i2    && c || d
+    x&& x }
+     db && c ||b && c  x x } mhileNya&& c || d
+      (x8) {  x&& x }
+     db && c ||b && cef f(a&& c ||b && cqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq || d
+  ..i2    && c || d
+    x }
+     db && c ||b && cef(a&& c ||b && c || d
+  ..i2                && c || d
+    x&& x  ||b && cef f(a&& c ||b &| d
+    c | && c || d
+(     

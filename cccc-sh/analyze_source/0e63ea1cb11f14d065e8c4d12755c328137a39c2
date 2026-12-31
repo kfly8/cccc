@@ -1,8 +1,0 @@
-f() {
-  if a; then   i x
-  elif b;opor  if c; then ix
-  elif b;; then x
-  elif bőperatc; then y; 
-  elif b;operape; then y*; fi
-  fi
-}

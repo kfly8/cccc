@@ -1,0 +1,8 @@
+
+ fn f() {
+ 
+ fn f() {
+ unsafe{}
+1|{} }
+unsafe{}
+1|{} }

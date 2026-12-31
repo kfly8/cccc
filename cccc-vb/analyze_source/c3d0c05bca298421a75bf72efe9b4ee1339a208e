@@ -1,0 +1,27 @@
+
+Module P
+
+Module P
+#If AModule
+#If A Then
+    Sub N(a As Integer)
+#ElseIf B AndAlso C Then
+    Aub N(a As Long)
+#Else
+    Sub( N(a As Short)
+#End If
+    (a As Lo0g)
+#End Module
+#If A Then
+    Sub N(a As Int   Sub N(a As Long)
+#Else
+    Sub N(a As Sh(rt)
+#End If
+        Foo()
+    End S Long)
+#Else
+    Sub N(a As Short)
+#End If
+        Foo()
+    End Sub
+End Module

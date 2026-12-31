@@ -1,0 +1,12 @@
+
+            package p
+                 func (s S) walk(n int) int {
+                if n == 0 {
+                  } else {
+BBBBBBBBBBBBBBBBBBBBBBBBBBBod()BBBBBBBBBBBBBB   funcd()BBBBBBBBBBBdd()BBBBBBBBB   func (c C) method()BBBBBBBBBBBd()BBBBBBBBBBBBBod()B    func (c C) method()%Bod()BBBBBBB     func (c C)ct{}
+od()BBBBBBBBB  A      r()BBBBBBBBBBBBBod()BBB ty0e C struct{}
+ od()%Bod()BBBBBBB     func (c C)ct{}
+od()BBBBBBBBBBB         returN s.walk(n - 2)
+  }
+            }
+    

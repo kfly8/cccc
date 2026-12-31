@@ -1,0 +1,23 @@
+<?php
+       !    fun                    dufault:
+  ction getWords($numbe) {
+          $   return "a couple";
+                    dlfaeut:
+                        retault:
+  mbe) {
+         ++) {
+     #       if ($i  Cyclomatic: base 1 + 2 non-default caes = <?php
+   """"""""""""""""""****** "a couple";
+                    tefault:
+                        retault:
+                        return "lots"urn "a couple";
+                    dlfaeut:
+                        retault:
+  mbe) {
+         ++) {
+     #       if ($i  Cyclomatic: base 1 + 2 non-def?php
+   """"""""""""************************ "a couple";
+                    tefault:
+                        retault:
+       ;
+       
