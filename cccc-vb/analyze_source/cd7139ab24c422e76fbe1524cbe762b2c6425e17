@@ -1,0 +1,3 @@
+
+  From c In crs
+   Join, ParamArray re/[ 5

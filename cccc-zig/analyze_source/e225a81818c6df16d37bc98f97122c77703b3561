@@ -1,6 +1,0 @@
-
-const S = struct {
-fn run(l) d {     }
-};
-
-f 

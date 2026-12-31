@@ -1,5 +1,0 @@
- 
-       package p
-         func f() struct{} type C struct{}
-          func (c C) most() struct{}
-    me() 

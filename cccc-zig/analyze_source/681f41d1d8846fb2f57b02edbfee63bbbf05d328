@@ -1,0 +1,16 @@
+inline 
+
+
+fn cl(v)8{}
+
+inline 
+fn cl(v)8{}
+inline 
+fn cl(v)8{}
+
+
+fn cl(-v)8{}
+inline 
+fn cl(v)8{}
+ 
+fn  cl(v)8{}

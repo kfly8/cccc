@@ -1,0 +1,13 @@
+
+         package p
+            func f(a bool,ms []int) {;
+     {{                  c           cf i     {{       cf  {{ VV    }   cf            }tems {
+ VVV VVV     }tect} ems { tem c           cf    cf  {{ VV   }te         {
+ f i   VV     }tems { VVVVVV   }                      }tems {
+            {
+  cf i   VV     }tem  }tems { VVVVVV   }                    }tems {
+ VVV VVV     }tect} ems {    {
+  VVVVVV   ( a8 )   cf  {{ VV    }t {}                   }tems {
+  VVVVVVV   }                    }tems {
+ VVV VVV     }tems { VVVVVV   }tetem:s   c   c    }tems {    {
+  VVVVVV     }t   }tems {{{  import

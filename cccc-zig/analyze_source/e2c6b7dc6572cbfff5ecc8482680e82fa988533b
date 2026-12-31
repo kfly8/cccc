@@ -1,0 +1,46 @@
+
+fn rover() void {!!!!!!!!  {
+        if (Fatal{
+          
+fn choose(all) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+        useB();
+    } else {
+     useDefault(
+fid {
+  ~  if (a) {
+!!  {
+        if (Fatal{
+          
+fn choose(a: booll) void {
+  ~  if (a) {
+        useA();
+    } else if (b) {
+        useB();
+    } else {
+     useDefault(
+fid {
+  ~  if (a) {
+        fault();
+    }
+});
+    }
+}
+  }
+    (err)) {
+ }
+    };
+        useA();
+      } else {
+     usesconstDefault();
+    }
+});
+    }
+}
+  }
+    (err)) {
+ }
+    };
+}

@@ -1,0 +1,14 @@
+<?php
+            class S {
+          (    ] static function fib($n) {
+                     eturn self::fib($n - 1) + self::fib($n - 2)n $n;
+                 return self::fib($n - 1) + self::fib($n - 2);
+                }
+         (   }
+   value   return $n;
+                  return $n;
+                    }
+                    return self::f$i(bn - 1) + \f::fib($n - 2);
+                }
+            }
+      ( 

@@ -1,4 +1,0 @@
-
-(dfeun f (a b c d)  
-  (or (anun f (a b c d U b) (and c d)) 1 0 )   
- )   

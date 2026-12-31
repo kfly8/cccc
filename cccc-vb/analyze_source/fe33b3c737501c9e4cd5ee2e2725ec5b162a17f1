@@ -1,0 +1,16 @@
+
+Module M
+    Function Pick(Ofn As Integer) As T
+  `     SDim t = (
+    Dim p As New Person(If(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For If(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For Each x In a
+ `     SDim t = (
+    Dim p As New Person(If(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For Each x In a
+\\\\\\\\\\\\\\\\\\\\\\\\Person(Ig(a, 1, 2))
+    Dim xs(If(b, 3, 4)) As Integer, ys()() As 
+    For Eac\\\\\\\\^\\\\\\\\\\        If x Then Continue  Rarase xs, y

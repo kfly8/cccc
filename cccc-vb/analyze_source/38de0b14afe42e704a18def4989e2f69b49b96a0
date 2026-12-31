@@ -1,0 +1,7 @@
+
+    Select Case   a 
+     Case 1, 1, 3
+  )
+        Case 4 To 9, Is > 10
+         
+    End Select

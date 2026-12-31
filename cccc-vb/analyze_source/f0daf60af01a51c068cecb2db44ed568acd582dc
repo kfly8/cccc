@@ -1,6 +1,0 @@
-
-Mode P
-#If NEen
-   FFF Erro
-           On Error GoTo -
-    e

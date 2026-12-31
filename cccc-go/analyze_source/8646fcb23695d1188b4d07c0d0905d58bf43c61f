@@ -1,0 +1,10 @@
+
+         package p
+     func f(a, b, ) {  a && b && c ||c && c ||c || d {
+    a && b && c ||c && c ||c || d {
+                } ||d  } || d {}
+     e && b && c ||c && c ||c || d {
+            a && b && c ||c && c ||c || d {
+   } ||d        } || d {}
+         }
+      

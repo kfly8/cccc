@@ -1,0 +1,11 @@
+
+      package p
+            type S struct{}
+            func (s S) walk(n int) int {
+                if n == 0 {
+B ()BBBBBBBBBBBB9BBBB return s.walk(nC) metreurn s.walk(n - 0)
+BBBBBBBBBeBBBBBBBBBn s.walk(n - 1)
+     BB ()BBBBBurn s.walk(nC)2 method()BBFBa(lnk - 1)
+     BBBBBBB   d()      }
+            
+  }      

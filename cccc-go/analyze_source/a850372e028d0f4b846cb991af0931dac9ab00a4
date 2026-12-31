@@ -1,0 +1,8 @@
+
+          package p          func f(ch chan iet) {
+            A   select {
+          case v := <-c:
+  !      - +    _ select {   case v := <-ch:
+        def select
+{             case v := <-ch:
+g    methodB(B   

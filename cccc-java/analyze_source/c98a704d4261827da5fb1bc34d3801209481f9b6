@@ -1,0 +1,14 @@
+                Strig getWords(int numbEal@ternative) {
+                namecase 1 -> "one";
+       cae 2 -> "a couple"mber) {
+      !                 case 0 -> "one";
+                        case 2 ->oc "auple";       defaoper              };
+       }rd Point(ant x, int y) {
+5  
+     record Pnt(int x, int y) {
+      oint {
+           +   (x < 0)   throw new             }
+         oint {           + C {
+                 -> "one";
+ hile (a      case 2 -> "a couple";
+  

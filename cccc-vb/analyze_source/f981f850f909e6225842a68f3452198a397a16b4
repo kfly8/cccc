@@ -1,4 +1,0 @@
-FunctMMode P
-#If NET48or GoTo -
-           On Error GoTo -
-  lseif

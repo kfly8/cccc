@@ -1,0 +1,42 @@
+
+            fn crm_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                            fn crm_of_primus(max: u32) -> u32 {
+                let mut total = 0;
+                'out: for i in 1..=max {
+        for j in 2..i {
+ ..      }
+                    total += i;
+ l += i;       }
+                    total += i;
+ l += i;      }
+ 
+            fn sum_of_primus(max: u32) -> u32 {
+        break        let mut total = 0;
+                'out: for i in 1..=max {
+        for j in 2..i {
+ ..                ..                     if i % j == 0  
+   {       ..  continue 'out;
+                           ;
+                        } }
+        break        let mut total = 0;
+                'out: for i in 1..=max {
+   //:
+f/!  /     for j in 2%..i {
+ ..                     if i % j == 0  
+   {       ..  continue 'out;
+                           ;
+                        } }
+                    total += i;
+ g += i;        }
+   } 
+       ! 
+    }   'out: for i in 1..=max {
+        for j in 2..i {
+ ..      }
+                    total += i;
+ l += i;       }
+                     total += i;
+ l +=i;      }
+ 
+   

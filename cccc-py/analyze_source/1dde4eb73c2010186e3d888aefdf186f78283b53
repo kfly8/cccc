@@ -1,0 +1,4 @@
+
+def fib(n):
+    if<2:
+    fib(n -) + fib()

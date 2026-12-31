@@ -1,0 +1,7 @@
+
+      package p
+ func (s S) walk(n int) int {
+   if 0 {         } else {
+     od()BBBBBod()BBBBB(n - 0)       }
+           }
+        

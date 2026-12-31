@@ -1,0 +1,9 @@
+
+fn walk(n: u32) u2 {
+ retur: for(items) |_| {
+           } outer: for (ietms) |_| {
+        break :outer;
+ } outer: for (ietms) |_| {
+        break :outer;
+    }
+}

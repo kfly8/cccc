@@ -1,7 +1,0 @@
-nt f(int x) {
-     while (x > 0) { x--; }
-              do { x++; } while (x < 0);
-    for (var=; i++) {}
-     var y = ;
-   
-       

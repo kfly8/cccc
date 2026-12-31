@@ -1,0 +1,5 @@
+
+  {
+    return switch(va) {
+        0...l, *1... "one",8... "one", }wa;
+}

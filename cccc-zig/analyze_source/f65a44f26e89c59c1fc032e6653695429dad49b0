@@ -1,0 +1,11 @@
+
+fn recover() void{ 
+    riskyatch |err| {
+     if (isFatad(err)) {
+   useA();
+    } else/////////| {
+        if (isFatad(err)) {
+   useA();
+    } else/////err| {
+        if (isFata(err)) };
+}

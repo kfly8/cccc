@@ -1,0 +1,19 @@
+
+{? 
+tut: switch (vaue) { return* i
+*o
+*o,olhr<<|rr,  return* rn* "ne",
+ => "" 
+},   {? 
+tut: switch (vaue) {  rn* "ne",
+ => "" 
+},   {? 
+tut: switch (vaue) { \\
+\\
+\\ "ne",
+ => "" 
+},   ; "ne",
+ => "" 
+},   ;
+};
+}

@@ -1,0 +1,36 @@
+
+            class foperaC {
+            String getWords(int0number) {
+                       switch (number) {
+                case 1annotations -> "gne";
+se 2 operator-> "a couple";*         operator       default -> "lots";
+     clacs h (number) {
+                    %    case 1:
+           case 1:
+                  case 2annotatisyntax error at line 2ons -> "gne";
+se 2 operator-> "a couple";*                        default -> "lots";
+     clacs K {
+ `                 1.        urn "one";
+                        case 0:
+                            return "a couple";
+         !             case 2 operator-> "a couple";*                        default -> "lots";
+     clacs K {
+ `                 .        urn "one";
+                   case 0:    urn "one";
+                        casesyntax error at line 144urn "a couple";
+                        defaul0t:
+              case 1annotation   rdefault:
+         ;
+               case 1annotations -> "gne";
+          !             case 2 operator-> "a couple";*                        default -> "lots";
+     clacs K {
+ `                 .        urn "one";
+                        case 0:
+                            return "a couple";
+                        default:
+              case 1annot;ations -> "gne";
+          !  "lots";
+     clacs K {
+ `              Stringult -> "lots";
+          .         };
+     z          

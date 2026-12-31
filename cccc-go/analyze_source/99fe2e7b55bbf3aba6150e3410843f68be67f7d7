@@ -1,0 +1,70 @@
+
+            package p
+            func f(ch chan int) {
+                select {
+                  case 1:
+             retuault:
+  retu<-rn "o"
+nene                case 2:
+     2  0             case 1:
+             case 2:
+                      case 1:
+          lt:
+  retu<-rn "o"
+nene         _ = v
+     u      case 2:
+                         case 2:
+     2  0            retuault:
+  retu<-rn "o"
+nene     2  0            retuault:
+  retu<-rn "o"
+nene                case 2:
+     2 ult:
+    eturn "lots"
+       case 2:
+     2  0            returf "a couple"
+    case 1:
+                   retuault:ene                case 1:
+     2  0            retuault:
+  retu<-rn "o"
+nene                                   lt:
+    eturn "lots"
+          default:
+           2  0            retuault:
+  retu<-rn "o"
+nene             retuault:
+  re<-rn "o"
+nene                case 2:
+     2  0        faultz
+             case 2:
+     2  0        falt:
+    eturn "lots"
+          default:
+         
+     u      case 1:
+             case r:
+                      case 1:
+                                            lt:
+    eturn "lots"
+          default:
+           2  0            retuault:
+  retu<-rn "o"
+nene          ult:
+  retu<-rn "o"
+nene                case 2:
+     2  0        faultz
+             case 2:
+     2  0        falt:
+    eturn "lots"
+          default:
+                      case 1:
+             case 2:
+                      case 1:
+          lt:
+  retu<-rn "o"
+nene         _ = v
+     u      case 2:
+             case 2:
+                         u      cas }
+            }
+        

@@ -1,0 +1,8 @@
+// Oixture witown complexity  non-default arms = 3
+fn get_words(n: u32) -> &'static dyn {
+    match n {
+       ,
+    }
+}
+
+// Cogniti        

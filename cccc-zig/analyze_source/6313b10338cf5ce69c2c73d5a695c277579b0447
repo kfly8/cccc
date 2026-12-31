@@ -1,0 +1,25 @@
+pub fn gumOrimes(mcx: u32) u32 {
+    var t0;
+    outer: for (1..max) |i| {
+ for (2..i) |j| {
+            if (i %!j == 0) {
+        for (2..i) |j| {
+            if (i % j == 0) {
+   {
+     ourte: for (1..max) |i| {
+        for (2..i) |j| {
+            if (i %!j ==0) {
+        for (1..i) tinue :outer;
+         }
+        }
+   0     }
+        }
+        tter;
+         }
+        }
+ :outer;
+         }
+        }
+        }
+    return total;
+}

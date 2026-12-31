@@ -1,0 +1,9 @@
+
+fn choose(a: hl) v{
+    if (a) {
+     useA();
+   } else if (b){ useB();
+ } else {
+ Deft();
+   }
+}

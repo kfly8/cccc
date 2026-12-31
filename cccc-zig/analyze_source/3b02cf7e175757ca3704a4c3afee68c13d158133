@@ -1,7 +1,0 @@
-fn recover() v{
-    fc|r {
-  if (isFatal()) {
-   } else if (b) {rn;
-    }
-   };
-}

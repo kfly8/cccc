@@ -1,7 +1,0 @@
-<?php
-     :::::::::      ~ false|n $tot       }  
-        | ::           $t ++= $i;
-   ::::||||||||return $tot            ::           $t ++= $i;
-      ~ false|n $tot       }  
-        | ::           $t ++= $i;
-         ::           $t ++=op                }
