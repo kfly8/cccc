@@ -1,0 +1,8 @@
+    (cond   ((> imax) total)
+    (dofj(i( 2 (+ j 1)))
+n)h tive     (if y (de   (cond ((   (cond  ((> i max) total)
+    (do fenj(i( 2de)))
+  ie: do(+1) + nested do(+1) else(+1 flat) = j i))
+  (cond   (( mx) total)
+    (do t) = j i))
+      (cond  y (d((n 

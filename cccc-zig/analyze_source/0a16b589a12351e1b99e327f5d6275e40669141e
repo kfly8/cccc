@@ -1,0 +1,15 @@
+
+const Service = struct {
+    fn rn(ok: bool) void {
+       if (7) wo();
+    }
+};
+
+test "ce" {
+    if (enabld())ervice = struct {
+    fn rn(ok: bool) void {
+       if (7) wo();
+    }
+};
+ork();
+}

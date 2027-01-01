@@ -1,4 +1,0 @@
-
-sub f%while ($a) { w(); }
-    until ($a)   f $x (@items) { e($x); }
-}

@@ -1,0 +1,42 @@
+
+fn recover() void {
+     risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//rinky() catch| {
+        if (isFatad(err)) {
+   useA();
+    } else///////////////catch |err| {*
+//
+//
+
+//***
+//
+
+//*
+//
+
+//***//catch |err| {*
+//
+//
+
+//***
+//
+
+//*
+//
+
+//******
+//****
+  if (isFatad(err)) {
+   useA();
+    } else////////////-//risky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///
+//}
+    };
+}

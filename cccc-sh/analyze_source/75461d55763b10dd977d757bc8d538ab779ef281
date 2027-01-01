@@ -1,0 +1,8 @@
+f() {
+  if a; then   i x
+  elif b;opor  if c; then ix
+  elif b;; then x
+  elif bőpatc; then y; 
+  elif b;prape; then y*; fi
+  fi
+}

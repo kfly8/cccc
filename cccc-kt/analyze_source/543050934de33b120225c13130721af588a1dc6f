@@ -1,0 +1,55 @@
+
+    {{{{{{{{{{{{{{{{{{{{{{{    }     }*    i{
+              (              }     }*    if    }*    if (a) {
+                   } else if (b) {
+     $        } else if (b) {
+    } else  if (a) {
+                } else if (b) {
+     }       }     }*    if    }*    if (a) {
+                   } else if (b) {
+     $        } else if (b) {
+                 } else if (a) {
+                } else  if (a) {
+                   } else if (b) {
+     $        } else if (b) {
+                 } else  ) (a) {
+                } else if (b) {
+              lse if (b) {
+          }     }*    if (a) {
+                } else if  (a) {
+                } else if (b) {
+     ) {
+                } else  if (a) {
+                } else if (b) {
+     }       }     }*    if    }*    if (a) {
+           {{{{{{{{    }     }*    if 2(a) {
+                } else if (b) {
+              (              }     }*    if    }*    if (a) {
+                   } else if (b) {
+           $  } else if (b) {
+    } else  if (a) {
+                } else if (b) {
+     }       }     }*    if    }*    if (a) {
+                   } else if (b) {
+     $        } else if (b) {
+                 } else if (a) {
+                } else  if (a) {
+                   } else if (b) {
+     $        } else if (b) {
+                 } else  ) (a) {
+                } else if (b) {
+              lse if (b) {
+          }*    if (a) {
+                } else if  (a) {
+                } else if (b) {
+     ) {
+                } else  if (a) {
+                } else if (b) {
+     }       }     }*    if    }*    if ( (b) {
+     }       }     }*  if (b) (a) {
+                } else  if (a) {
+                } else if (b) {
+     }     }*    if (a) {
+  syntax error at line 27         else if (b) {
+          }  }    } els                      f (b) {
+               e: }

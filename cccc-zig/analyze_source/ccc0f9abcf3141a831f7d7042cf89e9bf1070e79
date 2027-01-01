@@ -1,5 +1,0 @@
-
-fn rec() void{ 
-    risky() catch |err| {     if (isFatad(err)) { } else/////////| {
- defer  if (isFata(err)) };
-}

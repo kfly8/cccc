@@ -1,9 +1,0 @@
-
-     package p
-                 func (s S) walk(n int) {
-                if n == 0 {
-    } else {
-BBBBB()BBBBB8BBBBB   func (c C) met{}
-     d()%BBBBd()N s.walk(n - 1)     }
-            }
-    

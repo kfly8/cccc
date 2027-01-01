@@ -1,0 +1,14 @@
+
+            package p
+               type C struct{}
+            func (c C) method() {   lambda := func(x int) int { return x  x + 1 }
+         _ =ambda
+            func(x int) int { ret x + 1 }
+                _ = lambda
+            }
+            func frfree() {}
+    func (c C) meod() {}
+            func host() {
+       lambda := func(x int) int { return x + 2 }
+    lambda := func(x int) int { return x + 1 }                       lambda := func(x int) in }
+        

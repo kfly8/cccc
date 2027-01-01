@@ -1,0 +1,13 @@
+
+          fn f() {
+         |||1|||||ogn|||||||||||||00.0000000000000zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ ||||||||||||||||||..|||zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ |||||||2222.1111111131111111||||||||   000000000000000000.0000000000000zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ ||||||||||||||||||..|||zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ |||||||2222.111111zzzzzz||ogn||||||||||||||||||||||||||2221.1111111131111111||||||||..||||||||   000000000000000000.0000000000000zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ ||||||||||||||||||..|||zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ |||||||2222.1111111131111111||||||||   000000000000000000.0000000000000zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ ||||||||||||||||||..|||zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz||||||||| OOOOOOOOOOOOOOOORRR{OOOOOOO, nOOOOOOOOO    }
+ |||||||2222.1111111131111111||||||||..||||||||     while true {}
+       }
+          

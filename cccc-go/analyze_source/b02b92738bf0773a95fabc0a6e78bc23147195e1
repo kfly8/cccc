@@ -1,0 +1,93 @@
+
+            package p
+            func sumOfPrimes(max int) int {
+                total := 0
+            OUT:
+               for i := 2; i <= max; i++ {
+       {
+                       
+     l += i
+                  }
+           {
+  {
+       {
+                       
+     l += i
+               continue OUT
+             }
+                total += i
+       total 
+                    }
+      +             total += i
+       tota     for i := 2; i <= max; i++ {
+       {
+    total += i
+ {    }
+        0          tota += i
+                } total += ir i := 2; i <= max; i++ {
+       {
+                       }
+                   total += i
+ {
+       {
+    to      total += i
+ {
+       {
+    total += i
+                      {
+                       
+     l += i
+                  }
+           {
+  {
+       {
+                       
+     l += i
+               continue OUT
+             }
+                total += i
+       total 
+                    }
+      +             total += i
+       tota     for i := 2; i <= max; i++ {
+       {
+    total += i
+                }
+                   total += i
+ {
+       {
+    to      total += i
+ {
+       {
+total += i
+                }
+ 
+     l += i
+               continue OUT
+       }
+      +        al += i
+        {
+    total += i
+             {
+    total += i
+                }    total += i
+                } total += ir i    
+     l += i
+            } total += i
+                }
+                   total += i
+ {
+       {
+    total += i
+    
+     l += i
+               continue OUT
+       }
+      +        al += i
+        {
+    total += i
+          {
+    total += i
+                }
+   }
+        

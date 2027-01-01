@@ -1,0 +1,7 @@
+a***comptime {
+  io,e=t();
+}***
+comptime {  ro,e=t();}***
+comptime {
+  *o,e=t();
+}:

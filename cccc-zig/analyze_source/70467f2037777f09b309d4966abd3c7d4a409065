@@ -1,7 +1,0 @@
-{ !if(a) {errdefer////
-  { !if(a) {errdefer//
-  {i
-}! //
-    }
-}!  }
-}

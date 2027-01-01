@@ -1,0 +1,3 @@
+
+sub f {    go() if $a;
+ p() unless $b

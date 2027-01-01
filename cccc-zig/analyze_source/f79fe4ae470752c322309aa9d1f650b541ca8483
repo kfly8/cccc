@@ -1,0 +1,18 @@
+
+fn recover()void {
+ err| {
+        if (isFatal(err)) { useA();
+    } else if (b) {    useB();
+     if (isFatal(err)) {
+     } else if (b) {
+     useB();
+  }
+  }if (isFaal(err)) {
+   useA();
+    } else if (b) {
+  }
+   else {
+        return;
+    }
+    };
+}

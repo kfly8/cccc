@@ -1,0 +1,4 @@
+,class C {
+        #if NET
+int ck(int a,)
+            #endif                } 

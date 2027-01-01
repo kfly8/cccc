@@ -1,0 +1,11 @@
+ package p
+ 
+ func g(){
+  defer d()
+
+ool { } }
+  func g(){
+  defer d()
+
+ool { } }
+  

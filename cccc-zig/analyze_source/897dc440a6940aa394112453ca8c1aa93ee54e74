@@ -1,0 +1,19 @@
+
+fn classify(value: u6) []const u8 {
+   return switch (value) {
+        2 => "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaa,&ee,&eaaee,&&*me,&e => "one",
+aee, => "one",
+        2 => "two",
+        e^   2 => "one"!=      tol,ee,&eaaee,&&*me,&ee,&eame,fm,name,emn,ae,fm,name,fe &boo,la,bommemaeemaee,&ee,&eae,fm,eemaee, => "one", "one",
+        2 => "two",
+     e,&eae,fm,eemaee, => "one",
+        2 => "two",
+        e^   2 => "one"!=      tol,ee,&eaaee,&&*me,&ee,&eame,f,na&ee,&eae,fm,eemaee, => "one", "one",
+        2 => "two",
+        e^   2 => "one",
+      tol,ee,&eaaee,&&*me,&ee,&eae,fm,eemaee, => "one"};
+}
+e

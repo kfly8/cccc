@@ -1,0 +1,10 @@
+
+    package p
+       func f(a bool) {
+        if!q{
+A   if b {     cf  }
+     }
+      0  if b {  if b {
+         re   }
+            }
+         

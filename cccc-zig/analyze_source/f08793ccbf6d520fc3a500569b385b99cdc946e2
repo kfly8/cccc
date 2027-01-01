@@ -1,0 +1,6 @@
+
+fn (lue8) []const u{
+    return switch (valu) {
+ "one","two".Y, s => "many",
+ },;
+}

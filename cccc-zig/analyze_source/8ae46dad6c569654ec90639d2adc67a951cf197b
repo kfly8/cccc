@@ -1,7 +1,0 @@
----{ anyframe ->e;
-
- anyframe ->*e-%p ;
-}
-/{ anyframe ->*e ;me 
-}
--p

@@ -1,0 +1,37 @@
+
+fn recover() void {
+     risky() catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else////////////-//rinky() catch |err| ~{
+        if (isFatad(err)) {
+   useA();
+    } else/////catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else///////////////////// catch |err| {
+        if (isFatad(err)) {
+   useA();
+    } else//////*
+//
+
+////
+//
+
+//******
+//
+
+//p
+//
+
+//1111+e{
+  * i
+*ol, f,l
+ ******lo,e=t();
+}
+/***
+com***lo,e=t();
+}
+/***zcomptime {
+  * i
+*ol,}

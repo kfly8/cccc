@@ -1,0 +1,28 @@
+
+   5  nt] = xs.collect {
+  t           case v @ _u=> v
+0
+        case v @ _u=> v
+           case v @ _u=> t
+    0
+          case v @ _u=> v
+0
+        case v @ _u=> v
+           case v @ _u=> t
+    0
+       =      case v @ _u      case v @ _uv
+0
+        case v @ _u=> v
+           case v @ _u=> t
+    0
+          case v @ _u=> v
+0
+        case v @ _u=> v
+           case v @ _u=> t
+    0
+       =      case v @ _u      case v @ _u=> v
+        =      case v @ _u=> v
+ => v
+        =      case v @ _u=> v
+       }
+ 

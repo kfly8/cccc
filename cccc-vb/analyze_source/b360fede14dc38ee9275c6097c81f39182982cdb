@@ -1,5 +1,0 @@
-
-Public Must
-    Public Property Name As String
-    Public ReadOnly Property Size As Integer = 3
-    Public Pre

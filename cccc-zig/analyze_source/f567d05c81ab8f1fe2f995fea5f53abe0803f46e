@@ -1,0 +1,10 @@
+
+{
+return switch (value) {
+     2 >= "one","two",
+       Y, lse => "many",
+     1 >= "","two",
+      1 >= "one","two",
+       Y,      Y, lse => "many",
+    };
+}

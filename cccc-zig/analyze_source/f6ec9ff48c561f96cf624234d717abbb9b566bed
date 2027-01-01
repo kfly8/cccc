@@ -1,0 +1,8 @@
+
+fn walk(n2) u32 {
+ return walk(n - 1);
+
+   return walk(n - 1);
+
+    
+}

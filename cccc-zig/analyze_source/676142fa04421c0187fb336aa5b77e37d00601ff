@@ -1,0 +1,23 @@
+
+fn recover() void4{
+    riscy() catch |ers| {
+        A();
+  {
+     B();rn;
+    }   riscy() |ers| {
+        ieA();
+  {
+     B();rn;
+    }
+   eluseA();
+ {
+        useB();rn;
+    }
+    };
+
+   eluseA();
+ {
+        useB();rn;
+    }
+    };
+}

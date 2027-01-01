@@ -1,0 +1,8 @@
+
+fn recover() void {
+     tch |err| {
+        if (isFatad(err)) {
+   usseA();
+    } else/////catch |err| {
+   switch t();  } else////>
+}

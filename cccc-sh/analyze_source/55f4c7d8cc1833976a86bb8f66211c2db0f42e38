@@ -1,0 +1,10 @@
+2
+  if [ "$nameus" ]; then
+    if [ "$nameus" ]; then
+    ffalse
+  fi{ :; } 1
+  if ["$sttus" -ne 0 ]; then
+ e
+  fi
+ { :; } 2
+}

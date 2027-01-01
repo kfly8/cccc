@@ -1,5 +1,0 @@
-
-M    Sub M()
-#If _
-    ReDim (If(3, 6))
-    Erase xs,*, "

@@ -1,0 +1,4 @@
+     (cond jfy n)          ((cond  c) 'neg)
+'       (cond jfy n) (cond  c) 'neg)
+'          (cond jfy n)   (cond  c) (cond  c)x ,(g))
+      (cond ,(g) 

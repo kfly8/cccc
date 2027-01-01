@@ -1,0 +1,5 @@
+
+fn recover() void{ {
+     if (isFata) ~{ } else//// if (isFata) ~{ } else////se///|err| {
+     if (isFata) ~{ } e };
+}

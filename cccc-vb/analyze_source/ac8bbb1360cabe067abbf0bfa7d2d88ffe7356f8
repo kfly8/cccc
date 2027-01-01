@@ -1,0 +1,5 @@
+
+Public Must
+    Public Property Name As String
+    Public ReadOnly Property Size As ger = 3
+    Public Pre

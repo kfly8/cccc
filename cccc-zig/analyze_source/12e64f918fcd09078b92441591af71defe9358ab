@@ -1,0 +1,6 @@
+
+fn (alue: u6) []const {
+    return switch (value) {
+    "one","two",Y, ls =>* "many",
+  },;
+}

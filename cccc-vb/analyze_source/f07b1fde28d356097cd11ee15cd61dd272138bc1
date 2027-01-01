@@ -1,0 +1,10 @@
+
+ Foo()
+        #If NET
+   Do
+    Catch
+ Click,
+        Loop
+    Do
+    Catch
+    F= 0Foo F

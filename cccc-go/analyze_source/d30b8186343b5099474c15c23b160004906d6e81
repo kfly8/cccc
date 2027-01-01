@@ -1,0 +1,1 @@
+   package p   func (c *C) c(x i) { return+ func(x int) { return x 

@@ -1,0 +1,9 @@
+
+fn cse(a: hl) v{
+    if (a) {
+     useA();
+   } else if (b){ useB();
+ } else {
+ Deft();
+   }
+}

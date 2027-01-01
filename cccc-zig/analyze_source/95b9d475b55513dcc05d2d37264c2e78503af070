@@ -1,0 +1,195 @@
+
+fn classify(value: u6) []const u8 {
+switch (value) {
+*  "many",
+     []
+    1,5> "one", 1,5>  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []5> "one",
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    []
+  
+  [] 2 => "two",
+*  "many",
+ .{k,&o,ba,l,lk}
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+      
+  2 => "two",
+*  "many",
+     []5> "one",
+ "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    []
+  
+  []
+    2,5> "one",
+   1,5> []
+    0,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+ .{k,&o,ba,l,lk}
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    [ 
+] 
+  []
+    1,5> "one",
+   1,5> []
+    0,5> "one",
+         
+  2 => "two",
+*  "many",
+     []5> "one",
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one",
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    [ 
+] 
+  []
+    1,5> "one",
+   1,5> []
+    0,5> "one",
+        22 => "n)align)align ",
+  "one", 1,5> "one",
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []5>   []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    []
+  
+  []
+    2,5> "one",
+   1,5> []
+    0,
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []5> "one",
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    []
+  
+  []
+   
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+ .{k,&o,ba,l,lk}
+*  "many",
+     2 => "two",
+"two",
+*  "many",
+     []
+    1,5> "one", 1,5> "one",
+*  "many",
+     []
+    1,5> "one","one",
+      
+  2 => "two",
+*  "many",
+     []
+    0,5>    []
+  
+  []
+    1,5> "one",
+   1,5> []
+    0,5> "one",
+        22 => "n)align)align ",
+  "one", 1,5> "one",
+*  "many",
+      };
+}

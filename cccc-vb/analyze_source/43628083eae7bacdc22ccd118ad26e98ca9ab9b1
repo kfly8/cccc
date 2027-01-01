@@ -1,0 +1,9 @@
+
+#If Aa,
+#If DEBUG TheNothing Then
+            Dim q = From x In items
+                    Order By x.Name Descending
+              Select 
+Module M
+ ar()
+#End If

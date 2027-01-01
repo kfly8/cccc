@@ -1,0 +1,32 @@
+
+ ::::: Dd       2end
+  H  |=    UUUUUUU         Dde   if b
+      H  |=    (enif     H  |=         H  |=     if b
+      H  |=         H  |=         0   H  |=             Dde   if b
+      H  |=    (enif     H  |=         H  |=     if b
+      H  |=         H  |=         0    H  |=  b
+      o  H  |=  H  |=         o  H  |=  H  |=               d
+  H  |=      case
+when   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=       2end
+  H  |=             Dde   if b
+      H  |=   H  |=         H  |=     if b
+     0H  |=         H  |=         0   H  |=             Dde   if b
+      H  |=    (enif     H  |=         H  |=     if b
+      H  |=         H  |=         0    H  |=          if b
+      o  H  |=  H  |=          H  |=  H  |=     H  |=         H  |=         H     H  |=    H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=        Dde   if b
+      H  |=    (enif     H  |=         H  |=     if b
+      H  |=         H  |=         0   H  |=             Dde   if b
+      H  |=    (enif     H  |=         H  |=     if b
+      H  |=         H  |=         0    H  |=          if b
+      o  H  |=  H  |=          H  |=  H  |=     H  |=         H  |=         H     H  |=    H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=      case
+when   H  |=            0    H  |=           b
+   H   |=         H  |=  H  |=      case
+when a  H  |=            0    H  |=           b
+        H  |=         H  |=  H  |=       H  |=    H  |=      H  |=         H  |=         H      if b
+      o  H  |=  H  |=         o  H  |=  H  |=               d
+  H  |=   case
+when   H  |=    `        0    H  |=           b
+   H  |=          |=  H  |=         o  H  |=`   classAA     0    H  |=           b
+   H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |,=     H  |=         H  |=         H     H  |=    H  |=         H  |=  H  |=     H  |=         H  |=         H  |=  H  |=       H  |=         H  |=  H  |=      case
+when   H  |=            0    H  |=           b
+   H  |=         H  |=         H  |=  H  |=       H  |=         

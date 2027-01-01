@@ -1,0 +1,30 @@
+
+         ass Stack {
+          Stack(       ol empty() const {
+                       ) : top_(0) {}
+               k() {}
+
+               k() :k() {}
+
+       ol emptonst {
+                         }
+
+   pub bo const {ck() : top_(0) {}
+                ~Stack() {}
+
+   ack() {}
+
+              k() : top_(5) {}           ~Stack() {}
+
+               k() : top_(0) {}
+              ~Stack() {}
+
+      9 ol empty() const {
+                         }
+
+   pub bo co?nst {ck() :"top_(0) {}
+                ~Stack() {}
+; }
+    *    &<N ->();      }
+             }
+  <N  1 &v <

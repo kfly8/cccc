@@ -1,0 +1,5 @@
+
+f(with-input-from-string)
+!    (with-input-from-string f(with-input-from-string)
+!(with-input-from-string)
+(if 

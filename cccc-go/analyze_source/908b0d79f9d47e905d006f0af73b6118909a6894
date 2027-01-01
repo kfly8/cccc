@@ -1,0 +1,2 @@
+   package p
+func f( t) { goto  f  goto f 5;0  

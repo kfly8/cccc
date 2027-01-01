@@ -1,0 +1,14 @@
+
+          switch n {
+                case 2:
+  "one"
+                case 2, 3:
+                    return "a couple"
+       ing        case 0:
+        r      case 1:
+  & case 2,          default:
+ nc f(n             default:
+ nc f(n: Int) ->tring        case 0:
+                    r      case 1:
+  & case 2, 3:
+      {        

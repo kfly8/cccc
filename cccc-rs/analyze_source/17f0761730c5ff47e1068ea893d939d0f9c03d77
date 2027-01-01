@@ -1,0 +1,11 @@
+
+
+   union C               {}
+ union C   {}
+        union C2               {}
+ union C   {}struct CC         {}
+ union C               {}
+ union C   {}
+        union C2               {}
+ union C   {}
+        f  

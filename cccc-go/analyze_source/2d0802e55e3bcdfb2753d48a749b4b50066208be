@@ -1,0 +1,17 @@
+
+         package p     func f( t) {;
+        goto  f 4; i < 3; l++ 
+{
+  goto f 5;  3; goto  f 5;  ;    goto  f  f 5;   goto  f 5;    goto  f 4; i;  
+{
+  goto f 5;  3; l  goto  f 5;  ;    goto  f  f 5;   goto  f 5;    goto  f 4; i; l+ i   goto  f 4; i < 3; l++ 
+{
+  goto f 5;  3; l+ i <l++goto  f 4{
+  goto f 5; __   goto  f 5;    goto  f  f 5;   goto  f 5;  l++ 
+{
+  goto f 5;  3; l+5;    goto  f  f 5;   goto  f 5;    goto  f 4;  goto  f  f 5;   goto  f 5 goto  f 4; i < 3; l++ 
+{
+  goto f 5;  3; l+ i <l++goto  f 4; fc< 3; l++ 
+{
+  goto f 5; _   goto  f 5;    goto  f  f 5;   goto  f 5;    goto  f 4;l+ i <l++p
+ac 

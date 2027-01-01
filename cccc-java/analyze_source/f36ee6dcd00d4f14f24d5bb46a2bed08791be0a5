@@ -1,2 +1,0 @@
- it fib(in){
- fib(fib() + fib(nm);  

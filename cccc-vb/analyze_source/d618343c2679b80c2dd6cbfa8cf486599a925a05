@@ -1,0 +1,25 @@
+
+    Fo~(a,
+#If DEBUG The.
+        If(b, /1, 2)
+#Els   Fo~(a,
+#If DEBUG The.
+        If(b, /1, 1)
+#Elsenew      0
+#E
+    Fo~(a,
+#If  If(b, /1, 1)
+#Elsenew     `0
+#E
+    Fo~(a,
+#If DEBUG The.
+        If(b, /1, 2)
+#Ere   Fo~(a,
+# DEBUG The.
+  , 2)
+#Els   Fo~(a,
+#If DEBUG The.
+        If(b, /2, 1)
+#Elsenew   0#     enew      0
+#End If
+#       )

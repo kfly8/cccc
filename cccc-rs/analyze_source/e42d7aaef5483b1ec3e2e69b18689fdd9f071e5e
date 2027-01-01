@@ -1,0 +1,4 @@
+
+     fn outr() ;
+           fn outer() ;  fn outer() ;
+     

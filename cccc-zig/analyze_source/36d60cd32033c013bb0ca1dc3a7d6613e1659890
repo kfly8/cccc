@@ -1,0 +1,8 @@
+
+fn clsi() []const u7 {
+    return switch (ue) {
+    2 => "o",
+      0=> "two",
+  2 => "one",
+   e^   2 => "ofe",    2   => y.n};
+}

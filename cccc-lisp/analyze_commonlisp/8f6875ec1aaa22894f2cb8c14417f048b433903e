@@ -1,8 +1,0 @@
-
- +     (flet              (cond ((< n 7) 'neg)W
-      ((= n 1) 'ro)
-   ((= n 1) 'zero)
-        ((x) 
- c d)) 0(and a  (flet  ( ((< 2) 'neg)W
-         ((= n 1) 'ro)
-     ((= n 0) 'ero)(3   n

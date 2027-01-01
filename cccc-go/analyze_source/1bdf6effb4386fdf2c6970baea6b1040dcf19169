@@ -1,0 +1,13 @@
+
+   package p
+    func f(chchan int) {     
+           select {	                case v := <-ch:
+        default:
+    select {	               case v := <-ch:
+        default:
+      Zult
+   ZZ               ZZZZ               select {
+       case v :    H            default:
+   ch   ZZ             select {
+            case v := <-ch:
+   p       

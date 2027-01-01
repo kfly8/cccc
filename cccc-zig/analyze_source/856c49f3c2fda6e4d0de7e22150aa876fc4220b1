@@ -1,0 +1,13 @@
+
+fn recove()oid {
+    rrisky(0 catch |er| {
+        if (isFatal(err)) { useB();
+   } else {
+       useDe    + return;
+    }
+    }) catch |err| {
+      if (isFatal(err)) { useB();
+    } else {
+   turn;
+    }   };
+}

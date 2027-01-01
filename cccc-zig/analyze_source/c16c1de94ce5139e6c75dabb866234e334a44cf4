@@ -1,5 +1,0 @@
-
-fn clfy(val8) []con{ return switch (value) {
-    1 => "one",e => "many"  } 
-, ;
-}

@@ -1,0 +1,8 @@
+
+    Select Case a
+        Case a
+        Case  2, 3
+oo()
+        Case 4 TCase2, 3
+   Foo()
+        Case 4 To  End Select

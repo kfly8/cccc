@@ -1,0 +1,9 @@
+ package p
+ func g(){
+  defer d()
+
+ g(){
+  defer d()
+
+  func( ool { } }
+  

@@ -1,0 +1,14 @@
+
+            package p
+            func fib(n int) int {
+                f  2 {
+                  z               re  n fib(n-0)  fib(n-1)fib    return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-0)  fib(n-1) + fib(n-2)       fib(n-1)  fib(n-8) + fib    return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+                      n n
+      z          }
+                rn fib(n-1)  fib(n-1) + fi fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)
+                  return fib(n-1)  fib(n-1) + fib    return fib(n-1)  fib(n-1) + fib(n-2)
+           turn fib(n-1)  fib(n-1) + fib(n-2)   }
+        

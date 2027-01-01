@@ -1,0 +1,6 @@
+
+comptime {2;
+}
+comptime {2
+ ;
+} O

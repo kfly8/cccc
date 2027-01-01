@@ -1,0 +1,2 @@
+  
+ package p  func f(i) {for i = range s {} 

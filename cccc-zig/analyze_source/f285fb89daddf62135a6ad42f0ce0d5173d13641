@@ -1,0 +1,3 @@
+r= struct(3)  { struct(ena_())  {
+   struct(enad())  { struct(enad())}  f;9
+}}

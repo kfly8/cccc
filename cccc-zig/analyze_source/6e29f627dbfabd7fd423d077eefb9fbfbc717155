@@ -1,0 +1,4 @@
+
+fn clfy() []c{ return switch (value) {1 => "one",e => "mn~"  } 
+, ;
+}

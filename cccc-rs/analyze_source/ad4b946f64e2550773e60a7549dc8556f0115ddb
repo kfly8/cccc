@@ -1,0 +1,22 @@
+
+      fn f(a: bool, b: bool) {
+      {}    if a {} else if b {} else
+          if a {} else if b {} else if b {} else
+           if a {}      fn f(a: bool, b: bool) {
+      {}    if a {} else if b {} else
+       if a {} else if b {} else if b {} else
+           if a {}      fn f(a: bool, b: bool) {
+      {}    if a {} else if b {} else
+          if a {} else if b {} else if b {} else
+           if a {} else if b {} else if b {} else
+  if a {} else if b 
+            }
+ else if b {} else if b {} else
+  if a         if a {} else if b {} else if b {} else
+           if a {} else if b {} else if b {} else
+  if a {} else if b 
+            }
+ else if b {} else if b {} else
+  if a {} else if b 
+            }
+   *     

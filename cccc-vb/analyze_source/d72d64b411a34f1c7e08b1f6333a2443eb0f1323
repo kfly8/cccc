@@ -1,0 +1,5 @@
+
+    RaiseEvent Changed(If(a, 2, 2))
+    AddHandler bSuChanged 1, 2
+    AddHandler ick,impleme SuChanged 1, 2))
+    AddHandler btnemoick, AddressOf Handler
